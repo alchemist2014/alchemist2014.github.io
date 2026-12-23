@@ -1,0 +1,775 @@
+{
+ "generated": "2026-12-23",
+ "author": "Jamar Johnson",
+ "orcid": "https://orcid.org/0009-0006-2122-6991",
+ "publications": [
+  {
+   "title": "When the most accurate infrastructure audit never reports two failures",
+   "doi": "10.5281/zenodo.24723713",
+   "url": "https://doi.org/10.5281/zenodo.24723713",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 0
+  },
+  {
+   "title": "When safeguards make a compliant decision impossible",
+   "doi": "10.5281/zenodo.24732201",
+   "url": "https://doi.org/10.5281/zenodo.24732201",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 0
+  },
+  {
+   "title": "When one deletion fails for generalized Sidon sets",
+   "doi": "10.5281/zenodo.25132458",
+   "url": "https://doi.org/10.5281/zenodo.25132458",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 2
+  },
+  {
+   "title": "When nearly maximal weighted sumsets fill arithmetic progressions",
+   "doi": "10.5281/zenodo.25138699",
+   "url": "https://doi.org/10.5281/zenodo.25138699",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 2
+  },
+  {
+   "title": "When a shared reservoir budget hides which bank can still meet its allocation",
+   "doi": "10.5281/zenodo.24725212",
+   "url": "https://doi.org/10.5281/zenodo.24725212",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 0
+  },
+  {
+   "title": "What historical water-point inventories establish in Liberia and Sierra Leone",
+   "doi": "10.5281/zenodo.24723962",
+   "url": "https://doi.org/10.5281/zenodo.24723962",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 0
+  },
+  {
+   "title": "Weighted four-variable counts in three classical cyclic Sidon constructions",
+   "doi": "10.5281/zenodo.24766074",
+   "url": "https://doi.org/10.5281/zenodo.24766074",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 2
+  },
+  {
+   "title": "Uniquely represented pair sums in automatic sets",
+   "doi": "10.5281/zenodo.24787345",
+   "url": "https://doi.org/10.5281/zenodo.24787345",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 0
+  },
+  {
+   "title": "Unique representations of products and sums under bounded multiplicity",
+   "doi": "10.5281/zenodo.24766785",
+   "url": "https://doi.org/10.5281/zenodo.24766785",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 0
+  },
+  {
+   "title": "Unique pair sums in bounded sumsets of smooth numbers",
+   "doi": "10.5281/zenodo.24786532",
+   "url": "https://doi.org/10.5281/zenodo.24786532",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 1
+  },
+  {
+   "title": "Uniform pair sums of multisets on finite abelian groups",
+   "doi": "10.5281/zenodo.24777650",
+   "url": "https://doi.org/10.5281/zenodo.24777650",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 2
+  },
+  {
+   "title": "Two fixed routes through a planned-closure calendar",
+   "doi": "10.5281/zenodo.24696331",
+   "url": "https://doi.org/10.5281/zenodo.24696331",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 0
+  },
+  {
+   "title": "Tripartite triple systems with zero or two disjoint decompositions",
+   "doi": "10.5281/zenodo.24785633",
+   "url": "https://doi.org/10.5281/zenodo.24785633",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 0
+  },
+  {
+   "title": "Trimming and recutting near-maximum Sidon rulers",
+   "doi": "10.5281/zenodo.24752113",
+   "url": "https://doi.org/10.5281/zenodo.24752113",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 0
+  },
+  {
+   "title": "Three occurrences of a difference in a quasi-Sidon set",
+   "doi": "10.5281/zenodo.24760158",
+   "url": "https://doi.org/10.5281/zenodo.24760158",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 0
+  },
+  {
+   "title": "The two-sided coloring is the unique good coloring of the doubled triangle with the minimum number of folds",
+   "doi": "10.5281/zenodo.24653302",
+   "url": "https://doi.org/10.5281/zenodo.24653302",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 1
+  },
+  {
+   "title": "The sign of \u03c1(4n+2) \u2212 \u03c1(4n) for the reduced abelian complexity of the Thue\u2013Morse word",
+   "doi": "10.5281/zenodo.24652304",
+   "url": "https://doi.org/10.5281/zenodo.24652304",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 0
+  },
+  {
+   "title": "The optimal coin radius for subset sums modulo a power of two plus one",
+   "doi": "10.5281/zenodo.24758150",
+   "url": "https://doi.org/10.5281/zenodo.24758150",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 0
+  },
+  {
+   "title": "The maximum number of stable matchings in an eight-by-eight market",
+   "doi": "10.5281/zenodo.24682704",
+   "url": "https://doi.org/10.5281/zenodo.24682704",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 3
+  },
+  {
+   "title": "The largest antiprimitive coset leaders in even degree",
+   "doi": "10.5281/zenodo.24756867",
+   "url": "https://doi.org/10.5281/zenodo.24756867",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 1
+  },
+  {
+   "title": "The growth of automatic sets with bounded additive representations",
+   "doi": "10.5281/zenodo.24779914",
+   "url": "https://doi.org/10.5281/zenodo.24779914",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 1
+  },
+  {
+   "title": "The first exceptions to a digit rule for binary cyclotomic coset leaders",
+   "doi": "10.5281/zenodo.24759262",
+   "url": "https://doi.org/10.5281/zenodo.24759262",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 0
+  },
+  {
+   "title": "The first ambiguity in reconstructing distinct modular subset sums",
+   "doi": "10.5281/zenodo.24752843",
+   "url": "https://doi.org/10.5281/zenodo.24752843",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 0
+  },
+  {
+   "title": "The arrow patterns (12;3\u21923) and (23;1\u21921) are arrow-Wilf-equivalent",
+   "doi": "10.5281/zenodo.24651810",
+   "url": "https://doi.org/10.5281/zenodo.24651810",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 1
+  },
+  {
+   "title": "Sums with one or three representations among binary integers of weight at most two",
+   "doi": "10.5281/zenodo.24780516",
+   "url": "https://doi.org/10.5281/zenodo.24780516",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 1
+  },
+  {
+   "title": "Subsets avoiding 2x+2y+z=w in three classical cyclic Sidon constructions",
+   "doi": "10.5281/zenodo.24766865",
+   "url": "https://doi.org/10.5281/zenodo.24766865",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 0
+  },
+  {
+   "title": "Structure, radius and enumeration of exact modular subset sums with a dyadic chain",
+   "doi": "10.5281/zenodo.24753659",
+   "url": "https://doi.org/10.5281/zenodo.24753659",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 0
+  },
+  {
+   "title": "Straight segments in the planar Gaussian average-distance problem",
+   "doi": "10.5281/zenodo.24691355",
+   "url": "https://doi.org/10.5281/zenodo.24691355",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 1
+  },
+  {
+   "title": "Stability of three-sum-free subsets in three classical cyclic Sidon constructions",
+   "doi": "10.5281/zenodo.24767011",
+   "url": "https://doi.org/10.5281/zenodo.24767011",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 1
+  },
+  {
+   "title": "Singleton sums for sets of integers with at most three binary ones",
+   "doi": "10.5281/zenodo.24785297",
+   "url": "https://doi.org/10.5281/zenodo.24785297",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 1
+  },
+  {
+   "title": "Sidon transversals of reflection pairs with a square-root gain outside the fiber",
+   "doi": "10.5281/zenodo.25128824",
+   "url": "https://doi.org/10.5281/zenodo.25128824",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 2
+  },
+  {
+   "title": "Sidon subsets of sets with at most two representations of each difference",
+   "doi": "10.5281/zenodo.24765947",
+   "url": "https://doi.org/10.5281/zenodo.24765947",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 3
+  },
+  {
+   "title": "Sidon sets, nearly complete subset sums, and progression-free reciprocal sums",
+   "doi": "10.5281/zenodo.24733041",
+   "url": "https://doi.org/10.5281/zenodo.24733041",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 1
+  },
+  {
+   "title": "Short doubling runs in distinct modular subset sums at even shifts",
+   "doi": "10.5281/zenodo.24760784",
+   "url": "https://doi.org/10.5281/zenodo.24760784",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 1
+  },
+  {
+   "title": "Sharp decay of a binary carry and smaller coins for almost-distinct modular subset sums",
+   "doi": "10.5281/zenodo.24751405",
+   "url": "https://doi.org/10.5281/zenodo.24751405",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 1
+  },
+  {
+   "title": "Selecting the best offer under pairwise independence and a majority cycle with independent voter priorities",
+   "doi": "10.5281/zenodo.24726206",
+   "url": "https://doi.org/10.5281/zenodo.24726206",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 0
+  },
+  {
+   "title": "Rigidity of integer lifts of cyclic sets with zero or two sum representations",
+   "doi": "10.5281/zenodo.24775938",
+   "url": "https://doi.org/10.5281/zenodo.24775938",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 1
+  },
+  {
+   "title": "Radius separation for exact modular subset sums and the exact radius at shift nine",
+   "doi": "10.5281/zenodo.24755647",
+   "url": "https://doi.org/10.5281/zenodo.24755647",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 0
+  },
+  {
+   "title": "Quadratically many arithmetic blocks in low-deficit sumsets",
+   "doi": "10.5281/zenodo.24751350",
+   "url": "https://doi.org/10.5281/zenodo.24751350",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 0
+  },
+  {
+   "title": "Quadratic phases and the zeros of high derivatives in Erd\u0151s problem 906",
+   "doi": "10.5281/zenodo.25123476",
+   "url": "https://doi.org/10.5281/zenodo.25123476",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 0
+  },
+  {
+   "title": "Prescribed periodic supports for the positive differences of a Sidon sequence",
+   "doi": "10.5281/zenodo.24765453",
+   "url": "https://doi.org/10.5281/zenodo.24765453",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 0
+  },
+  {
+   "title": "Optimal generalized Sidon subsets of nearly symmetric integer sets",
+   "doi": "10.5281/zenodo.25131729",
+   "url": "https://doi.org/10.5281/zenodo.25131729",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 2
+  },
+  {
+   "title": "Local difference patterns and square gaps in cyclic Sidon sets",
+   "doi": "10.5281/zenodo.24765308",
+   "url": "https://doi.org/10.5281/zenodo.24765308",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 2
+  },
+  {
+   "title": "Largest subsets avoiding Lx+y+z=w in three classical cyclic Sidon constructions",
+   "doi": "10.5281/zenodo.24766451",
+   "url": "https://doi.org/10.5281/zenodo.24766451",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 3
+  },
+  {
+   "title": "Large multiplicities in sums of two elements of a sparse automatic set",
+   "doi": "10.5281/zenodo.25124825",
+   "url": "https://doi.org/10.5281/zenodo.25124825",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 0
+  },
+  {
+   "title": "Isolated sums and local patterns in Ruzsa's modular Sidon sets",
+   "doi": "10.5281/zenodo.24765562",
+   "url": "https://doi.org/10.5281/zenodo.24765562",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 0
+  },
+  {
+   "title": "Isolated elements of sumsets with a small collision energy",
+   "doi": "10.5281/zenodo.24752157",
+   "url": "https://doi.org/10.5281/zenodo.24752157",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 0
+  },
+  {
+   "title": "Infrastructure verification under incomplete reporting: pooled audits, disaster triggers and fleet schedules",
+   "doi": "10.5281/zenodo.24723264",
+   "url": "https://doi.org/10.5281/zenodo.24723264",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 0
+  },
+  {
+   "title": "Infinitely occupied residue classes and uniquely represented sums",
+   "doi": "10.5281/zenodo.24780039",
+   "url": "https://doi.org/10.5281/zenodo.24780039",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 0
+  },
+  {
+   "title": "How small can the largest coin be when almost all modular subset sums are distinct?",
+   "doi": "10.5281/zenodo.24734897",
+   "url": "https://doi.org/10.5281/zenodo.24734897",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 3
+  },
+  {
+   "title": "How many blocks can the sums of a nearly Sidon set form?",
+   "doi": "10.5281/zenodo.24734216",
+   "url": "https://doi.org/10.5281/zenodo.24734216",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 0
+  },
+  {
+   "title": "Hereditary gap bounds for Sidon subsets and reflection symmetry in nearly Sidon sumsets",
+   "doi": "10.5281/zenodo.24751138",
+   "url": "https://doi.org/10.5281/zenodo.24751138",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 2
+  },
+  {
+   "title": "Grid step densities for sums of dilates of one probability law",
+   "doi": "10.5281/zenodo.25140470",
+   "url": "https://doi.org/10.5281/zenodo.25140470",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 0
+  },
+  {
+   "title": "Grid network lengths for fixed cells and translated unit squares",
+   "doi": "10.5281/zenodo.24696310",
+   "url": "https://doi.org/10.5281/zenodo.24696310",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 0
+  },
+  {
+   "title": "Graphs of unbounded average degree with arbitrarily small chord ratios",
+   "doi": "10.5281/zenodo.25123337",
+   "url": "https://doi.org/10.5281/zenodo.25123337",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 0
+  },
+  {
+   "title": "Frobenius multipliers and positive differences in two cyclic Sidon constructions",
+   "doi": "10.5281/zenodo.24765359",
+   "url": "https://doi.org/10.5281/zenodo.24765359",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 0
+  },
+  {
+   "title": "Fourier uniformity and biased residue classes for almost distinct pair sums",
+   "doi": "10.5281/zenodo.24752262",
+   "url": "https://doi.org/10.5281/zenodo.24752262",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 0
+  },
+  {
+   "title": "Four-variable equation counts in integer lifts of planar Singer difference sets",
+   "doi": "10.5281/zenodo.24764974",
+   "url": "https://doi.org/10.5281/zenodo.24764974",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 2
+  },
+  {
+   "title": "Exact modular subset sums outside two binary perturbation models at even shifts",
+   "doi": "10.5281/zenodo.24755783",
+   "url": "https://doi.org/10.5281/zenodo.24755783",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 1
+  },
+  {
+   "title": "Exact maximizing windows for degree discrepancy in five binary registers",
+   "doi": "10.5281/zenodo.24685098",
+   "url": "https://doi.org/10.5281/zenodo.24685098",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 1
+  },
+  {
+   "title": "Exact largest coins for the binary perturbations at modular shifts five and seven",
+   "doi": "10.5281/zenodo.24754361",
+   "url": "https://doi.org/10.5281/zenodo.24754361",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 0
+  },
+  {
+   "title": "Exact binary subset sums modulo 2^n+7",
+   "doi": "10.5281/zenodo.24754113",
+   "url": "https://doi.org/10.5281/zenodo.24754113",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 1
+  },
+  {
+   "title": "Exact binary subset sums modulo 2^n+5",
+   "doi": "10.5281/zenodo.24753737",
+   "url": "https://doi.org/10.5281/zenodo.24753737",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 1
+  },
+  {
+   "title": "Exact Brier regret for anonymous categorical forecasts with coordinated arbitrary reports",
+   "doi": "10.5281/zenodo.24691360",
+   "url": "https://doi.org/10.5281/zenodo.24691360",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 0
+  },
+  {
+   "title": "Even lengths of uniform sum sequences on finite abelian 2-groups",
+   "doi": "10.5281/zenodo.24778757",
+   "url": "https://doi.org/10.5281/zenodo.24778757",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 1
+  },
+  {
+   "title": "Enumeration of permutations avoiding the arrow pattern (32;1\u21923)",
+   "doi": "10.5281/zenodo.24652082",
+   "url": "https://doi.org/10.5281/zenodo.24652082",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 0
+  },
+  {
+   "title": "Endpoint harmonic mass and gaps in Sidon differences and sums",
+   "doi": "10.5281/zenodo.24759765",
+   "url": "https://doi.org/10.5281/zenodo.24759765",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 1
+  },
+  {
+   "title": "Empty windows and a convex comparison law for gaps in dense Sidon sumsets",
+   "doi": "10.5281/zenodo.24751523",
+   "url": "https://doi.org/10.5281/zenodo.24751523",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 0
+  },
+  {
+   "title": "Electricity access in eight East African countries, 2015 to 2024",
+   "doi": "10.5281/zenodo.24725755",
+   "url": "https://doi.org/10.5281/zenodo.24725755",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 0
+  },
+  {
+   "title": "Eight-by-eight Latin matching markets have at most 268 stable assignments",
+   "doi": "10.5281/zenodo.24672144",
+   "url": "https://doi.org/10.5281/zenodo.24672144",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 0
+  },
+  {
+   "title": "Effective rank bounds for distinct modular subset sums at fixed odd shifts",
+   "doi": "10.5281/zenodo.24757926",
+   "url": "https://doi.org/10.5281/zenodo.24757926",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 0
+  },
+  {
+   "title": "Dyadic rigidity and stable counts for distinct subset sums of small total",
+   "doi": "10.5281/zenodo.24734451",
+   "url": "https://doi.org/10.5281/zenodo.24734451",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 0
+  },
+  {
+   "title": "Downward variation of the prime ratio in fixed-width bands",
+   "doi": "10.5281/zenodo.24685102",
+   "url": "https://doi.org/10.5281/zenodo.24685102",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 0
+  },
+  {
+   "title": "Distinct subset sums modulo a power of two plus ten",
+   "doi": "10.5281/zenodo.25126008",
+   "url": "https://doi.org/10.5281/zenodo.25126008",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 0
+  },
+  {
+   "title": "Cycles with few chords through 18 vertices, a sharp remainder inequality and three restricted bounds",
+   "doi": "10.5281/zenodo.25121115",
+   "url": "https://doi.org/10.5281/zenodo.25121115",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 0
+  },
+  {
+   "title": "Counting unions of Schreier sets with prescribed minimum and maximum",
+   "doi": "10.5281/zenodo.24652163",
+   "url": "https://doi.org/10.5281/zenodo.24652163",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 0
+  },
+  {
+   "title": "Counting one-deletion obstructions for generalized Sidon sets",
+   "doi": "10.5281/zenodo.25133061",
+   "url": "https://doi.org/10.5281/zenodo.25133061",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 0
+  },
+  {
+   "title": "Counting antiprimitive cyclotomic cosets subject to interval constraints",
+   "doi": "10.5281/zenodo.24759305",
+   "url": "https://doi.org/10.5281/zenodo.24759305",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 0
+  },
+  {
+   "title": "Counting and ranking the exceptions to a digit rule for binary cyclotomic coset leaders",
+   "doi": "10.5281/zenodo.24759595",
+   "url": "https://doi.org/10.5281/zenodo.24759595",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 0
+  },
+  {
+   "title": "Classification, count and optimal radius for distinct subset sums modulo a power of two plus four",
+   "doi": "10.5281/zenodo.24756449",
+   "url": "https://doi.org/10.5281/zenodo.24756449",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 0
+  },
+  {
+   "title": "Classification of distinct subset sums modulo a power of two plus six",
+   "doi": "10.5281/zenodo.24756182",
+   "url": "https://doi.org/10.5281/zenodo.24756182",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 0
+  },
+  {
+   "title": "Classification and enumeration of distinct subset sums at fixed odd modular shifts",
+   "doi": "10.5281/zenodo.24754920",
+   "url": "https://doi.org/10.5281/zenodo.24754920",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 2
+  },
+  {
+   "title": "Bounded unions of progressions cannot approximate nearly maximal sums of prime dilates",
+   "doi": "10.5281/zenodo.25153087",
+   "url": "https://doi.org/10.5281/zenodo.25153087",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 1
+  },
+  {
+   "title": "Auditing megaproject procurement with bid records and independent measurements",
+   "doi": "10.5281/zenodo.24726731",
+   "url": "https://doi.org/10.5281/zenodo.24726731",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 0
+  },
+  {
+   "title": "An upper bound for the density of quasi-Sidon sets from autoconvolution",
+   "doi": "10.5281/zenodo.24760299",
+   "url": "https://doi.org/10.5281/zenodo.24760299",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 1
+  },
+  {
+   "title": "An exact polynomial count for distinct modular subset sums at fixed odd shifts",
+   "doi": "10.5281/zenodo.24755583",
+   "url": "https://doi.org/10.5281/zenodo.24755583",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 0
+  },
+  {
+   "title": "Almost-distinct subset sums for a varying modulus",
+   "doi": "10.5281/zenodo.24760890",
+   "url": "https://doi.org/10.5281/zenodo.24760890",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 0
+  },
+  {
+   "title": "Almost universality for four sums of a fourth power and three weighted squares",
+   "doi": "10.5281/zenodo.24688932",
+   "url": "https://doi.org/10.5281/zenodo.24688932",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 0
+  },
+  {
+   "title": "A sharp parity threshold for projected powers in distinct modular subset sums",
+   "doi": "10.5281/zenodo.25127936",
+   "url": "https://doi.org/10.5281/zenodo.25127936",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 0
+  },
+  {
+   "title": "A sharp one-deletion criterion for generalized Sidon sets",
+   "doi": "10.5281/zenodo.25138454",
+   "url": "https://doi.org/10.5281/zenodo.25138454",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 0
+  },
+  {
+   "title": "A sharp difference threshold for generalized Sidon subsets of symmetric sets",
+   "doi": "10.5281/zenodo.25128415",
+   "url": "https://doi.org/10.5281/zenodo.25128415",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 2
+  },
+  {
+   "title": "A negative answer to the modular subset-sum counting question of Cambie, Gao, Kim and Liu",
+   "doi": "10.5281/zenodo.24753023",
+   "url": "https://doi.org/10.5281/zenodo.24753023",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 2
+  },
+  {
+   "title": "A logarithmic gap between consecutive positive differences of a finite Sidon set",
+   "doi": "10.5281/zenodo.24733173",
+   "url": "https://doi.org/10.5281/zenodo.24733173",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 1
+  },
+  {
+   "title": "A Walsh congruence for uniform pair sums in groups of exponent four",
+   "doi": "10.5281/zenodo.24779442",
+   "url": "https://doi.org/10.5281/zenodo.24779442",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 0
+  },
+  {
+   "title": "A Fourier gap bound for the block count of nearly maximal sumsets",
+   "doi": "10.5281/zenodo.25169534",
+   "url": "https://doi.org/10.5281/zenodo.25169534",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 0
+  },
+  {
+   "title": "Distributed Ledger Technologies in Megaproject Delivery: Opportunities, Barriers, and Pathways to Implementation",
+   "doi": "10.2139/ssrn.5857542",
+   "url": "https://doi.org/10.2139/ssrn.5857542",
+   "year": "2025",
+   "venue": "SSRN",
+   "cited_by_openalex": 0
+  }
+ ]
+}

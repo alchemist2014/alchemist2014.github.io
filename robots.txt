@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://alchemist2014.github.io/sitemap.xml

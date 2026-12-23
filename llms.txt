@@ -1,0 +1,9 @@
+Jamar Johnson - independent researcher.
+
+Research: computational mathematics, additive combinatorics (Sidon sets, subset sums, sumsets), AI-assisted scientific discovery.
+ORCID: https://orcid.org/0009-0006-2122-6991
+Google Scholar: https://scholar.google.com/citations?user=DAL8p6wAAAAJ
+GitHub: https://github.com/alchemist2014
+OpenAlex: https://openalex.org/A5165068269
+Publications: https://alchemist2014.github.io/publications.html (17 Zenodo preprints + 1 SSRN working paper)
+Independent acknowledgement: https://itsdavis.com/solved-conjectures/results/johnson-nearly-sidon-blocks/
