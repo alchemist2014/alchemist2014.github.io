@@ -4,6 +4,14 @@
  "orcid": "https://orcid.org/0009-0006-2122-6991",
  "publications": [
   {
+   "title": "Forbidden transitions and complete-support sectors in periodic diamond-lattice ice transfer matrices",
+   "doi": "10.5281/zenodo.25585345",
+   "url": "https://doi.org/10.5281/zenodo.25585345",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 0
+  },
+  {
    "title": "When the most accurate infrastructure audit never reports two failures",
    "doi": "10.5281/zenodo.24723713",
    "url": "https://doi.org/10.5281/zenodo.24723713",
