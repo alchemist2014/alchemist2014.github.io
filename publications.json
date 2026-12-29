@@ -4,6 +4,14 @@
  "orcid": "https://orcid.org/0009-0006-2122-6991",
  "publications": [
   {
+   "title": "Small extremal values and affine classification of S_h-sets in finite abelian groups",
+   "doi": "10.5281/zenodo.25736164",
+   "url": "https://doi.org/10.5281/zenodo.25736164",
+   "year": "2026",
+   "venue": "Zenodo",
+   "cited_by_openalex": 0
+  },
+  {
    "title": "Radius and enumeration of modular subset-sum sets near powers of two",
    "doi": "10.5281/zenodo.25733837",
    "url": "https://doi.org/10.5281/zenodo.25733837",
