@@ -7,7 +7,7 @@ GitHub: https://github.com/alchemist2014
 OpenAlex: https://openalex.org/A5165068269
 OSF: https://osf.io/8mrf7/
 SciProfiles: https://sciprofiles.com/profile/jamar-johnson
-Profiles: https://alchemist2014.github.io/research-profiles.html (ORCID, Google Scholar, OpenAlex, Semantic Scholar, SSRN, Zenodo, GitHub, OEIS, Academia.edu, LinkedIn, OpenReview, Loop, Synapse, OSF, SciProfiles, HAL)
+Profiles: https://alchemist2014.github.io/research-profiles.html (ORCID, Google Scholar, OpenAlex, Semantic Scholar, SSRN, Zenodo, GitHub, OEIS, Academia.edu, LinkedIn, OpenReview, Loop, Synapse, OSF, SciProfiles, HAL, Figshare)
 Publications: https://alchemist2014.github.io/publications.html (98 Zenodo preprints + 1 SSRN working paper)
 Citations: https://alchemist2014.github.io/citations.html (14 independent citing works, verified)
 Research impact: https://alchemist2014.github.io/research-impact.html
