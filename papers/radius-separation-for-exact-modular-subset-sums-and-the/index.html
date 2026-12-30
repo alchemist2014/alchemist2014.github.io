@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Radius separation for exact modular subset sums and the exact radius at shift nine — Jamar Johnson</title>
-<meta name="description" content="Preprint by Jamar Johnson: Radius separation for exact modular subset sums and the exact radius at shift nine">
+<meta name="description" content="At every fixed odd shift a coin exceeds one third of the modulus; at shift nine the exact minimum is 11 * 2^n/32 + 3.">
 <link rel="canonical" href="https://alchemist2014.github.io/papers/radius-separation-for-exact-modular-subset-sums-and-the/">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Radius separation for exact modular subset sums and the exact radius at shift nine — Jamar Johnson">
-<meta property="og:description" content="Preprint by Jamar Johnson: Radius separation for exact modular subset sums and the exact radius at shift nine">
+<meta property="og:description" content="At every fixed odd shift a coin exceeds one third of the modulus; at shift nine the exact minimum is 11 * 2^n/32 + 3.">
 <meta property="og:url" content="https://alchemist2014.github.io/papers/radius-separation-for-exact-modular-subset-sums-and-the/">
 <meta name="author" content="Jamar Johnson">
 <meta name="citation_author" content="Jamar Johnson">
@@ -43,8 +43,19 @@
 <p class="crumbs"><a href="https://alchemist2014.github.io/">Home</a> / <a href="https://alchemist2014.github.io/papers/">Manuscripts</a> / Radius separation for exact modular subset sums and the exac</p><h1>Radius separation for exact modular subset sums and the exact radius at shift nine</h1>
 <p class="mut">Jamar Johnson · Independent researcher · 2026-12-02 · Preprint (Zenodo) · DOI <a href="https://doi.org/10.5281/zenodo.24755647">10.5281/zenodo.24755647</a></p>
 
+<h2>Plain summary</h2>
+<p>For an exact modular subset-sum system modulo N = 2^n + t, at least one coin must be far from zero: the paper shows that for every fixed odd shift t &gt; 1 and large rank some coin exceeds one third of the modulus by a positive fraction depending on t. At shift nine the minimum possible largest centered coin is exactly 11 * 2^n / 32 + 3 for all sufficiently large ranks.</p>
+<p><strong>Main result.</strong> For every fixed odd shift t &gt; 1 and every sufficiently large rank at least one coin of an exact modular subset-sum system has centered absolute value at least (1/3 + delta_t)N; at t = 9 the minimum possible largest centered coin is eventually exactly 11 * 2^n / 32 + 3.</p>
 <h2>Abstract</h2>
 <p>For every fixed odd shift greater than one and every sufficiently large rank, at least one coin of an exact modular subset-sum system exceeds one third of the modulus by a positive fraction depending on the shift. At shift nine the minimum possible largest centered coin is exactly 11 times 2 to the n divided by 32, plus 3, for all sufficiently large ranks. Two independent finite interval calculations accompany the proof. OpenAI Codex developed the arguments and computations under the author&#x27;s direction. The preprint has not been peer reviewed. Source and verification files: https://github.com/alchemist2014/left-to-solve-research/tree/7125bd8796440ad5d06096341e94a0848f6a5d95/additive/odd-shift-radius-gap</p>
+<h2>Data</h2>
+<table>
+<tr><th>Quantity</th><th>Value</th></tr>
+<tr><td>exact minimum largest centered coin at shift nine</td><td>11 * 2^n / 32 + 3</td></tr>
+<tr><td>ranks covered by the companion enumeration</td><td>6 through 23</td></tr>
+<tr><td>asymptotic lower bound for the largest centered coin at fixed odd t</td><td>(1/3 + delta_t)N</td></tr>
+</table>
+<p class="mut">Values reported in the paper.</p>
 <h2>Access</h2>
 <ul class="plain">
 <li>Full text: <a href="manuscript.pdf">manuscript.pdf</a> (PDF, CC BY 4.0)</li>
@@ -66,6 +77,7 @@
 </table>
 <h2>How to check</h2>
 <ul class="plain">
+<li><strong>This paper:</strong> The companion enumeration scanned every signed unit in every short head and every two-block split for ranks 6 through 23; independent search over arbitrary small sets appears with the data.</li>
 <li>The PDF above is the full text; the proof or the argument is in the text.</li>
 <li>The Zenodo record <a href="https://doi.org/10.5281/zenodo.24755647">https://doi.org/10.5281/zenodo.24755647</a> keeps the version history and any deposited code or data.</li>
 <li>The <a href="https://alchemist2014.github.io/verification.html">Verification</a> page says which results in the corpus are machine-checked in Lean 4 and which rest on computation.</li>

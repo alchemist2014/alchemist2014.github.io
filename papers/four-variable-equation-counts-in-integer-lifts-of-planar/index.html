@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Four-variable equation counts in integer lifts of planar Singer difference sets — Jamar Johnson</title>
-<meta name="description" content="Preprint by Jamar Johnson: Four-variable equation counts in integer lifts of planar Singer difference sets">
+<meta name="description" content="For affine planar Singer difference sets x+y+z-w=t has (1/6 + o(1))v solutions at zero; removing every solution costs at least 1/18 of the marks.">
 <link rel="canonical" href="https://alchemist2014.github.io/papers/four-variable-equation-counts-in-integer-lifts-of-planar/">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Four-variable equation counts in integer lifts of planar Singer difference sets — Jamar Johnson">
-<meta property="og:description" content="Preprint by Jamar Johnson: Four-variable equation counts in integer lifts of planar Singer difference sets">
+<meta property="og:description" content="For affine planar Singer difference sets x+y+z-w=t has (1/6 + o(1))v solutions at zero; removing every solution costs at least 1/18 of the marks.">
 <meta property="og:url" content="https://alchemist2014.github.io/papers/four-variable-equation-counts-in-integer-lifts-of-planar/">
 <meta name="author" content="Jamar Johnson">
 <meta name="citation_author" content="Jamar Johnson">
@@ -43,8 +43,19 @@
 <p class="crumbs"><a href="https://alchemist2014.github.io/">Home</a> / <a href="https://alchemist2014.github.io/papers/">Manuscripts</a> / Four-variable equation counts in integer lifts of planar Sin</p><h1>Four-variable equation counts in integer lifts of planar Singer difference sets</h1>
 <p class="mut">Jamar Johnson · Independent researcher · 2026-12-02 · Preprint (Zenodo) · DOI <a href="https://doi.org/10.5281/zenodo.24764974">10.5281/zenodo.24764974</a></p>
 
+<h2>Plain summary</h2>
+<p>Take an affine image of a planar Singer difference set (a cyclic Sidon set of size q+1 modulo q^2+q+1). This paper counts integer solutions to x+y+z-w = t uniformly over the offset and over all unit dilations and cyclic shifts. At zero the ordered count is asymptotic to one sixth of the modulus, and removing every such solution requires omitting at least (1/18 - o(1)) of the marks.</p>
+<p><strong>Main result.</strong> For every affine image of a planar Singer difference set, the ordered count of solutions to x+y+z-w = t is (1/6 + o(1))v at zero, uniformly in the offset and dilations, and omitting marks to remove every solution requires at least (1/18 - o(1)) of the marks.</p>
 <h2>Abstract</h2>
 <p>For every affine image of a planar Singer difference set at order q, this paper estimates the number of ordinary integer solutions to x+y+z-w=t, uniformly over the integer offset and over all unit dilations and cyclic shifts. At zero the ordered count is asymptotic to one sixth of the modulus. Eliminating every such solution requires deleting at least one eighteenth of the marks asymptotically. The theorem uses the classical Singer character formula and the hypergeometric bound of Katz. An exact census includes 3,642,798 affine parameter pairs through order 32. The paper applies to a specific family within the reflected branch of Erdős problem 864; the unrestricted extremal question remains open. OpenAI Codex developed the arguments and computations under the author&#x27;s direction. The preprint has not been peer reviewed. Source and verification files: https://github.com/alchemist2014/left-to-solve-research/tree/9647ba34c841c3d908b75ad65381898aad6939ec/additive/singer-four-variable-counts</p>
+<h2>Data</h2>
+<table>
+<tr><th>Quantity</th><th>Value</th></tr>
+<tr><td>unit dilation and shift pairs in the exact census</td><td>3,642,798 (eighteen prime powers through 32)</td></tr>
+<tr><td>parameter pairs with no solution at q = 19</td><td>21</td></tr>
+<tr><td>minimum ordered counts at orders 23, 25, 27, 29, 31, 32</td><td>3, 6, 9, 12, 15, 24</td></tr>
+</table>
+<p class="mut">The census and minima reported in the paper.</p>
 <h2>Access</h2>
 <ul class="plain">
 <li>Full text: <a href="manuscript.pdf">manuscript.pdf</a> (PDF, CC BY 4.0)</li>
@@ -66,6 +77,7 @@
 </table>
 <h2>How to check</h2>
 <ul class="plain">
+<li><strong>This paper:</strong> The exact census covers all 3,642,798 pairs of unit dilation and shift for the eighteen prime powers through 32; a second program tests the congruence identity.</li>
 <li>The PDF above is the full text; the proof or the argument is in the text.</li>
 <li>The Zenodo record <a href="https://doi.org/10.5281/zenodo.24764974">https://doi.org/10.5281/zenodo.24764974</a> keeps the version history and any deposited code or data.</li>
 <li>The <a href="https://alchemist2014.github.io/verification.html">Verification</a> page says which results in the corpus are machine-checked in Lean 4 and which rest on computation.</li>

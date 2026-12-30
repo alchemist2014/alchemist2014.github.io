@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Frobenius multipliers and positive differences in two cyclic Sidon constructions — Jamar Johnson</title>
-<meta name="description" content="Preprint by Jamar Johnson: Frobenius multipliers and positive differences in two cyclic Sidon constructions">
+<meta name="description" content="Positive differences in two cyclic Sidon constructions follow the base-p carry Markov chain at Frobenius multiples.">
 <link rel="canonical" href="https://alchemist2014.github.io/papers/frobenius-multipliers-and-positive-differences-in-two-cyclic-sidon/">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Frobenius multipliers and positive differences in two cyclic Sidon constructions — Jamar Johnson">
-<meta property="og:description" content="Preprint by Jamar Johnson: Frobenius multipliers and positive differences in two cyclic Sidon constructions">
+<meta property="og:description" content="Positive differences in two cyclic Sidon constructions follow the base-p carry Markov chain at Frobenius multiples.">
 <meta property="og:url" content="https://alchemist2014.github.io/papers/frobenius-multipliers-and-positive-differences-in-two-cyclic-sidon/">
 <meta name="author" content="Jamar Johnson">
 <meta name="citation_author" content="Jamar Johnson">
@@ -43,8 +43,20 @@
 <p class="crumbs"><a href="https://alchemist2014.github.io/">Home</a> / <a href="https://alchemist2014.github.io/papers/">Manuscripts</a> / Frobenius multipliers and positive differences in two cyclic</p><h1>Frobenius multipliers and positive differences in two cyclic Sidon constructions</h1>
 <p class="mut">Jamar Johnson · Independent researcher · 2026-12-02 · Preprint (Zenodo) · DOI <a href="https://doi.org/10.5281/zenodo.24765359">10.5281/zenodo.24765359</a></p>
 
+<h2>Plain summary</h2>
+<p>In normalized planar Singer and quadratic Bose-Chowla Sidon constructions, the positive differences follow the classical two-addend Markov chain of base-p carries when sampled at successive Frobenius multiples. The paper gives relative word frequencies on logarithmically growing strings, and an explicit formula for the covariance at every multiplier lag up to a uniform vanishing error.</p>
+<p><strong>Main result.</strong> At successive Frobenius multiples the positive differences of normalized planar Singer and quadratic Bose-Chowla constructions follow the two-addend base-p carry chain; the covariance at every multiplier lag has an explicit formula up to a uniform vanishing error.</p>
 <h2>Abstract</h2>
 <p>The positive differences in normalized planar Singer and quadratic Bose-Chowla constructions follow the classical two-addend Markov chain of base-p carries when sampled at successive Frobenius multiples. A prefix-cell estimate gives relative word frequencies on logarithmically growing strings. For arbitrary translates, an explicit formula determines the covariance at every multiplier lag up to a uniform vanishing error. Holte and Diaconis and Fulman developed the underlying carry-chain theory. This manuscript concerns its occurrence in deterministic finite-field Sidon constructions. In the quadratic family the sample is uniform over represented nonzero differences. OpenAI Codex developed the arguments and computations under the author&#x27;s direction. The preprint has not been peer reviewed. Source and verification files: https://github.com/alchemist2014/left-to-solve-research/tree/2b10eb69cd1eb39ba18989281298154ebfe6bef2/additive/singer-frobenius-carries</p>
+<h2>Data</h2>
+<table>
+<tr><th>Check</th><th>Size</th></tr>
+<tr><td>finite ordered grid pairs compared with the positive-representative prefix rule</td><td>13,830</td></tr>
+<tr><td>exact Markov word probabilities / rationally shifted two-point areas</td><td>90 / 162</td></tr>
+<tr><td>quadratic-field checker: pair transports / inverse-lag comparisons</td><td>15,032 / 832</td></tr>
+<tr><td>affine lifts / orders / small fields</td><td>201 / 9 / 11</td></tr>
+</table>
+<p class="mut">The verification reported in the paper.</p>
 <h2>Access</h2>
 <ul class="plain">
 <li>Full text: <a href="manuscript.pdf">manuscript.pdf</a> (PDF, CC BY 4.0)</li>
@@ -66,6 +78,7 @@
 </table>
 <h2>How to check</h2>
 <ul class="plain">
+<li><strong>This paper:</strong> A first checker tests multiplier transport in eleven small fields and integrates comparison regions with rational triangles; a second compares 13,830 grid pairs and verifies 90 exact Markov word probabilities.</li>
 <li>The PDF above is the full text; the proof or the argument is in the text.</li>
 <li>The Zenodo record <a href="https://doi.org/10.5281/zenodo.24765359">https://doi.org/10.5281/zenodo.24765359</a> keeps the version history and any deposited code or data.</li>
 <li>The <a href="https://alchemist2014.github.io/verification.html">Verification</a> page says which results in the corpus are machine-checked in Lean 4 and which rest on computation.</li>

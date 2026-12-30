@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Effective rank bounds for distinct modular subset sums at fixed odd shifts — Jamar Johnson</title>
-<meta name="description" content="Preprint by Jamar Johnson: Effective rank bounds for distinct modular subset sums at fixed odd shifts">
+<meta name="description" content="An explicit rank beyond which every exact modular subset-sum system at a fixed odd shift contains a signed doubling run of units.">
 <link rel="canonical" href="https://alchemist2014.github.io/papers/effective-rank-bounds-for-distinct-modular-subset-sums-at/">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Effective rank bounds for distinct modular subset sums at fixed odd shifts — Jamar Johnson">
-<meta property="og:description" content="Preprint by Jamar Johnson: Effective rank bounds for distinct modular subset sums at fixed odd shifts">
+<meta property="og:description" content="An explicit rank beyond which every exact modular subset-sum system at a fixed odd shift contains a signed doubling run of units.">
 <meta property="og:url" content="https://alchemist2014.github.io/papers/effective-rank-bounds-for-distinct-modular-subset-sums-at/">
 <meta name="author" content="Jamar Johnson">
 <meta name="citation_author" content="Jamar Johnson">
@@ -43,8 +43,19 @@
 <p class="crumbs"><a href="https://alchemist2014.github.io/">Home</a> / <a href="https://alchemist2014.github.io/papers/">Manuscripts</a> / Effective rank bounds for distinct modular subset sums at fi</p><h1>Effective rank bounds for distinct modular subset sums at fixed odd shifts</h1>
 <p class="mut">Jamar Johnson · Independent researcher · 2026-12-02 · Preprint (Zenodo) · DOI <a href="https://doi.org/10.5281/zenodo.24757926">10.5281/zenodo.24757926</a></p>
 
+<h2>Plain summary</h2>
+<p>Exact modular subset-sum systems modulo 2^n + t. This paper gives an explicit rank beyond which every such system contains a signed doubling run of units, for every fixed odd shift and run length. At shift five the three families constructed by Cambie, Gao, Kim and Liu exhaust every rank at least 14,000.</p>
+<p><strong>Main result.</strong> For every fixed positive odd shift and every prescribed run length there is an explicit rank beyond which every exact modular subset-sum system contains a signed doubling run of units; at shift five the three known families exhaust every rank at least 14,000.</p>
 <h2>Abstract</h2>
 <p>For every fixed positive odd shift and every prescribed run length, the paper gives an explicit rank beyond which every exact modular subset-sum system contains a signed doubling run of units. At shift five the three families constructed by Cambie, Gao, Kim and Liu exhaust every rank at least 14,000, up to independent signs and multiplication by a unit. The proof gives a sufficient bound. The smallest sufficient rank remains open. OpenAI Codex developed the arguments and computations under the author&#x27;s direction. The preprint has not been peer reviewed. Source and verification files: https://github.com/alchemist2014/left-to-solve-research/tree/af68b2d65657ec19e54630199021cc11f6cf9b2d/additive/effective-odd-shift-cutoffs</p>
+<h2>Data</h2>
+<table>
+<tr><th>Quantity</th><th>Value</th></tr>
+<tr><td>shift at which the three families exhaust all ranks at least 14,000</td><td>5</td></tr>
+<tr><td>exhaustion threshold at that shift</td><td>14,000</td></tr>
+<tr><td>checks</td><td>finite tests of the five-hole power sums, the inequalities and small lattice determinants; signed variation compared with direct enumeration through rank six</td></tr>
+</table>
+<p class="mut">The scope reported in the paper.</p>
 <h2>Access</h2>
 <ul class="plain">
 <li>Full text: <a href="manuscript.pdf">manuscript.pdf</a> (PDF, CC BY 4.0)</li>
@@ -66,6 +77,7 @@
 </table>
 <h2>How to check</h2>
 <ul class="plain">
+<li><strong>This paper:</strong> The independent exact checks verify the five-hole power sums by Newton recursion and by traces of companion matrices; the analytic proof does not enumerate the systems at rank 14,000.</li>
 <li>The PDF above is the full text; the proof or the argument is in the text.</li>
 <li>The Zenodo record <a href="https://doi.org/10.5281/zenodo.24757926">https://doi.org/10.5281/zenodo.24757926</a> keeps the version history and any deposited code or data.</li>
 <li>The <a href="https://alchemist2014.github.io/verification.html">Verification</a> page says which results in the corpus are machine-checked in Lean 4 and which rest on computation.</li>
