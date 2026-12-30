@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Counting unions of Schreier sets with prescribed minimum and maximum — Jamar Johnson</title>
-<meta name="description" content="Preprint by Jamar Johnson: Counting unions of Schreier sets with prescribed minimum and maximum">
+<meta name="description" content="Unions of at most k Schreier sets with minimum a and maximum n have generating function (1-x)(x^a - Phi^k(x)^a)/(1-2x).">
 <link rel="canonical" href="https://alchemist2014.github.io/papers/counting-unions-of-schreier-sets-with-prescribed-minimum-and/">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Counting unions of Schreier sets with prescribed minimum and maximum — Jamar Johnson">
-<meta property="og:description" content="Preprint by Jamar Johnson: Counting unions of Schreier sets with prescribed minimum and maximum">
+<meta property="og:description" content="Unions of at most k Schreier sets with minimum a and maximum n have generating function (1-x)(x^a - Phi^k(x)^a)/(1-2x).">
 <meta property="og:url" content="https://alchemist2014.github.io/papers/counting-unions-of-schreier-sets-with-prescribed-minimum-and/">
 <meta name="author" content="Jamar Johnson">
 <meta name="citation_author" content="Jamar Johnson">
@@ -44,8 +44,20 @@
 <p class="mut">Jamar Johnson · Independent researcher · 2026-11-29 · Preprint (Zenodo) · DOI <a href="https://doi.org/10.5281/zenodo.24652163">10.5281/zenodo.24652163</a></p>
 <p class="mut">Version v2 (2026-11-29)</p>
 
+<h2>Plain summary</h2>
+<p>A finite set X of positive integers is a Schreier set if |X| &lt;= min X; a second-order Schreier set is a union of at most min X Schreier sets. D. Kim counted the second-order Schreier sets with minimum 2 and maximum n and asked for the count when the minimum is a &gt; 2. This note answers for every a with the generating function (1-x)(x^a - Phi^k(x)^a)/(1-2x), where Phi^k is the k-fold iterate of Phi(u) = u^2/(1-u).</p>
+<p><strong>Main result.</strong> The number of sets with minimum a and maximum n that are unions of at most k Schreier sets has generating function (1-x)(x^a - Phi^k(x)^a)/(1-2x); second-order Schreier sets are the case k = a.</p>
 <h2>Abstract</h2>
 <p>A finite set X of positive integers is a Schreier set if |X| ≤ min X, and a second-order Schreier set if it is a union of at most min X Schreier sets. D. Kim (arXiv:2611.17371) counted the second-order Schreier sets with minimum 2 and maximum n by a convolution of Fibonacci numbers and asked for the count when the minimum is a &gt; 2. This note answers the question for every a: the number of sets with minimum a and maximum n that are unions of at most k Schreier sets has generating function (1-x)(x^a - Φ^k(x)^a)/(1-2x), where Φ^k is the k-fold iterate of Φ(u) = u^2/(1-u); second-order Schreier sets are the case k = a. For a = 3 the answer is not a double convolution of Fibonacci numbers: a new quartic factor 1 - 2x + x^3 - x^4 appears. Summing over a recovers the recurrences of Beanland, Gorovoy, Hodor and Homza (arXiv:2211.01049). Verification: checked against exhaustive enumeration and an independent dynamic-programming count (n ≤ 95); the proof is not yet formalized in a proof assistant (a Lean formalization is planned as a later version). Source and programs: https://github.com/alchemist2014/schreier-unions. AI disclosure: the result, its proof and the text were produced with the AI system Claude Mythos 5.2 (Anthropic) under the author&#x27;s direction. Version 2 (2026-11-29): corrected the AI-use statement in the paper (the question was found by an automated screen of recent arXiv papers, not selected by the author). No mathematical changes.</p>
+<h2>Data</h2>
+<table>
+<tr><th>Quantity</th><th>Value</th></tr>
+<tr><td>generating function</td><td>(1-x)(x^a - Phi^k(x)^a)/(1-2x), Phi(u) = u^2/(1-u)</td></tr>
+<tr><td>second-order Schreier sets</td><td>the case k = a</td></tr>
+<tr><td>a = 3: new quartic factor</td><td>1 - 2x + x^3 - x^4</td></tr>
+<tr><td>exhaustive check</td><td>all subsets for a &lt;= 5, n &lt;= 24</td></tr>
+</table>
+<p class="mut">The answer and the check.</p>
 <h2>Access</h2>
 <ul class="plain">
 <li>Full text: <a href="manuscript.pdf">manuscript.pdf</a> (PDF, CC BY 4.0)</li>
@@ -67,6 +79,7 @@
 </table>
 <h2>How to check</h2>
 <ul class="plain">
+<li><strong>This paper:</strong> Theorem 1 was checked against an enumeration of all subsets for a &lt;= 5, n &lt;= 24.</li>
 <li>The PDF above is the full text; the proof or the argument is in the text.</li>
 <li>The Zenodo record <a href="https://doi.org/10.5281/zenodo.24652163">https://doi.org/10.5281/zenodo.24652163</a> keeps the version history and any deposited code or data.</li>
 <li>The <a href="https://alchemist2014.github.io/verification.html">Verification</a> page says which results in the corpus are machine-checked in Lean 4 and which rest on computation.</li>

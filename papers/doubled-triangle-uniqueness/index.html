@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The two-sided coloring is the unique good coloring of the doubled triangle with the minimum number of folds — Jamar Johnson</title>
-<meta name="description" content="Preprint by Jamar Johnson: The two-sided coloring is the unique good coloring of the doubled triangle with the minimum number of folds">
+<meta name="description" content="The two-sided coloring is the unique good coloring of the doubled triangle T(n) with 3n folds, up to swapping colors.">
 <link rel="canonical" href="https://alchemist2014.github.io/papers/doubled-triangle-uniqueness/">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="The two-sided coloring is the unique good coloring of the doubled triangle with the minimum number of folds — Jamar Johnson">
-<meta property="og:description" content="Preprint by Jamar Johnson: The two-sided coloring is the unique good coloring of the doubled triangle with the minimum number of folds">
+<meta property="og:description" content="The two-sided coloring is the unique good coloring of the doubled triangle T(n) with 3n folds, up to swapping colors.">
 <meta property="og:url" content="https://alchemist2014.github.io/papers/doubled-triangle-uniqueness/">
 <meta name="author" content="Jamar Johnson">
 <meta name="citation_author" content="Jamar Johnson">
@@ -44,8 +44,19 @@
 <p class="mut">Jamar Johnson · Independent researcher · 2026-11-30 · Preprint (Zenodo) · DOI <a href="https://doi.org/10.5281/zenodo.24653302">10.5281/zenodo.24653302</a></p>
 <p class="mut">Version v2 (2026-11-30)</p>
 
+<h2>Plain summary</h2>
+<p>Fernando, Dhananjaya, Ranasinghe and Priyadarshani proved that every good coloring of the doubled equilateral triangle T(n) has at least 3n folds and that the two-sided coloring B_n attains this bound, and asked whether B_n is the only one. This note proves that it is: for every n &gt;= 1, a good coloring of T(n) with exactly 3n folds is B_n or its color swap.</p>
+<p><strong>Main result.</strong> For every n &gt;= 1 a good coloring of the doubled triangle T(n) with exactly 3n folds is B_n or its color swap; B_n is the unique minimizer of Schwartz&#x27;s Eisenstein isoperimetric ratio on T(n) up to swapping colors.</p>
 <h2>Abstract</h2>
 <p>Fernando, Dhananjaya, Ranasinghe and Priyadarshani (arXiv:2611.12065) proved that every good coloring of the doubled equilateral triangle T(n) has at least 3n folds and that the two-sided coloring B_n attains this bound, and asked whether B_n is the only good coloring of T(n) with 3n folds, up to the symmetries of T(n) and swapping colors. This note proves that it is, in a stronger form: for every n ≥ 1, a good coloring of T(n) with exactly 3n folds is B_n or its color swap. Hence B_n is the unique minimizer of Schwartz&#x27;s Eisenstein isoperimetric ratio on T(n), up to swapping colors. Verification: a written proof (two pages) that uses Lemmas 4.2 and 4.3 of the cited paper, and an exhaustive computer search confirming the statement for n ≤ 12; the proof has not been formalized in a proof assistant. Source and check code: https://github.com/alchemist2014/doubled-triangle-uniqueness (commit 835213e). AI disclosure: the question was found by an automated screen of recent arXiv papers; the proof was produced by the AI model Kimi K3.1 Pro (Moonshot AI), checked step by step against the definitions of the cited paper and by an independently written exhaustive search, and written up by the AI system Claude Mythos 5.2 (Anthropic), under the author&#x27;s direction. Version 2 (2026-11-30): added a note on earlier work. The result is not new: the Omega Institute&#x27;s trureturing project proved and formalized it in Lean two days earlier (blueprint Minimum-fold colorings of doubled triangles, Theorem 1.26, last changed November 27, 2026). This note is an independent written proof.</p>
+<h2>Data</h2>
+<table>
+<tr><th>Quantity</th><th>Value</th></tr>
+<tr><td>folds in a minimum-fold good coloring of T(n)</td><td>3n</td></tr>
+<tr><td>exhaustive computer search confirms the statement for</td><td>n &lt;= 12</td></tr>
+<tr><td>unique minimizer up to swapping colors</td><td>B_n</td></tr>
+</table>
+<p class="mut">The statement and the check.</p>
 <h2>Access</h2>
 <ul class="plain">
 <li>Full text: <a href="manuscript.pdf">manuscript.pdf</a> (PDF, CC BY 4.0)</li>
@@ -67,6 +78,7 @@
 </table>
 <h2>How to check</h2>
 <ul class="plain">
+<li><strong>This paper:</strong> A two-page written proof uses Lemmas 4.2 and 4.3 of the cited paper, and an exhaustive computer search confirms the statement for n &lt;= 12; the proof is not formalized in a proof assistant.</li>
 <li>The PDF above is the full text; the proof or the argument is in the text.</li>
 <li>The Zenodo record <a href="https://doi.org/10.5281/zenodo.24653302">https://doi.org/10.5281/zenodo.24653302</a> keeps the version history and any deposited code or data.</li>
 <li>The <a href="https://alchemist2014.github.io/verification.html">Verification</a> page says which results in the corpus are machine-checked in Lean 4 and which rest on computation.</li>

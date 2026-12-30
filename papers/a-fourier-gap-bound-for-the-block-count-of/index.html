@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>A Fourier gap bound for the block count of nearly maximal sumsets — Jamar Johnson</title>
-<meta name="description" content="Preprint by Jamar Johnson: A Fourier gap bound for the block count of nearly maximal sumsets">
+<meta name="description" content="Nearly maximal sumsets need at least a constant times log n / log log n arithmetic progressions even after small changes.">
 <link rel="canonical" href="https://alchemist2014.github.io/papers/a-fourier-gap-bound-for-the-block-count-of/">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="A Fourier gap bound for the block count of nearly maximal sumsets — Jamar Johnson">
-<meta property="og:description" content="Preprint by Jamar Johnson: A Fourier gap bound for the block count of nearly maximal sumsets">
+<meta property="og:description" content="Nearly maximal sumsets need at least a constant times log n / log log n arithmetic progressions even after small changes.">
 <meta property="og:url" content="https://alchemist2014.github.io/papers/a-fourier-gap-bound-for-the-block-count-of/">
 <meta name="author" content="Jamar Johnson">
 <meta name="citation_author" content="Jamar Johnson">
@@ -44,8 +44,19 @@
 <p class="mut">Jamar Johnson · Independent researcher · 2026-12-14 · Preprint (Zenodo) · DOI <a href="https://doi.org/10.5281/zenodo.25169534">10.5281/zenodo.25169534</a></p>
 <p class="mut">Version 2.0.0 (2026-12-14)</p>
 
+<h2>Plain summary</h2>
+<p>For a set A of n integers whose pair sumset A+A is within O(n^(2-eta)) of its counting maximum, changing at most O(n^(2-eta)) entries still leaves a set requiring at least a constant times log n / log log n arithmetic progressions. The progressions may have different steps.</p>
+<p><strong>Main result.</strong> For all sufficiently large n, if A + A is within O(n^(2-eta)) of its maximum then changing at most O(n^(2-eta)) entries still leaves a set requiring at least a constant (depending on eta) times log n / log log n arithmetic progressions.</p>
 <h2>Abstract</h2>
 <p>For a set A of n integers whose pair sumset A+A is within O(n^(2−η)) of its counting maximum, with η&gt;0 fixed, changing at most O(n^(2−η)) entries still leaves a set requiring at least a constant times log n / log log n arithmetic progressions. The progressions may have different steps. The first version established this bound for signed sums of any fixed order and fixed integer linear forms for which the multiplicities of the distinct absolute coefficients have a common divisor greater than one. Cinna Davis constructed examples with arbitrarily slow block growth when the deficit is only required to be of smaller order than the maximum. Version 2 gives stronger estimates for balanced signs, including A−A. Let a nonnegative finitely supported positive-definite sequence on the integers have total mass V, and let B≥1 bound its total absolute difference from the indicator of a union of K progressions. Then V≤304 K² B. With arbitrary steps, V is at most an absolute constant times K B [log(K+2) log log(K+3)]². With a common step, V≤256 K B. The proof compares prime dilates of a union of progressions and counts prime valuation patterns on short pieces of each progression. For a finite Sidon set with n elements, the strictly positive differences form at least a constant times n blocks at any one common step. Even with unrelated steps, covering the positive differences exactly requires at least a constant times n / (log n log log n)² progressions for large n. For the same Sidon sets, every arithmetic progression contained in the positive differences has length O(n^(5/3)), with arbitrary location and positive integer step. The paper also gives an explicit asymptotic leading upper constant when each of d, 2d, …, Ld has a unique representation as a difference, allowing other differences to have any multiplicity. Plasma AI previously obtained the exponent 5/3 for the initial interval of uniquely represented positive differences. These results address the count and length questions asked by Sárközy and Sós. For every sufficiently large n the construction realizes an initial interval of length at least (2/(3√3) − o(1)) n^(3/2) with diameter O(n³). The sharp exponent remains open in this work. A further consequence bounds how negative a cosine sum must become when its positive frequency set is close to a union of progressions. The bound depends on the number of progressions and the number of edits. The archive includes 44 Lean theorem declarations in six files and four finite verification suites. Given a perfect cyclic difference set, the formalization proves the finite cardinality bound for prescribing arbitrary positive integer distances. Singer’s existence theorem, the diameter estimate and the asymptotic arguments remain outside the formalization. The author directed the research and publication. OpenAI Codex developed the proofs, implemented the checks and Lean lemmas, and drafted the manuscript under the author’s direction. No independent human review has been confirmed.</p>
+<h2>Data</h2>
+<table>
+<tr><th>Quantity</th><th>Value</th></tr>
+<tr><td>Lean theorems in the verification archive</td><td>44 in six files</td></tr>
+<tr><td>bound on the number of arithmetic progressions required</td><td>a constant times log n / log log n</td></tr>
+<tr><td>deficit</td><td>O(n^(2-eta))</td></tr>
+</table>
+<p class="mut">The verification archive reported in the paper.</p>
 <h2>Access</h2>
 <ul class="plain">
 <li>Full text: <a href="manuscript.pdf">manuscript.pdf</a> (PDF, CC BY 4.0)</li>
@@ -67,6 +78,7 @@
 </table>
 <h2>How to check</h2>
 <ul class="plain">
+<li><strong>This paper:</strong> The accompanying verification archive includes 44 Lean theorems in six files.</li>
 <li>The PDF above is the full text; the proof or the argument is in the text.</li>
 <li>The Zenodo record <a href="https://doi.org/10.5281/zenodo.25169534">https://doi.org/10.5281/zenodo.25169534</a> keeps the version history and any deposited code or data.</li>
 <li>The <a href="https://alchemist2014.github.io/verification.html">Verification</a> page says which results in the corpus are machine-checked in Lean 4 and which rest on computation.</li>

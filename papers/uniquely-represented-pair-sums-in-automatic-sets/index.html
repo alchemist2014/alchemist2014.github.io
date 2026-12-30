@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Uniquely represented pair sums in automatic sets — Jamar Johnson</title>
-<meta name="description" content="Preprint by Jamar Johnson: Uniquely represented pair sums in automatic sets">
+<meta name="description" content="Automatic sets with quadratically many marks: odd-multiplicity pair sums grow like log^3 or log^4 with a computable rational leading coefficient.">
 <link rel="canonical" href="https://alchemist2014.github.io/papers/uniquely-represented-pair-sums-in-automatic-sets/">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Uniquely represented pair sums in automatic sets — Jamar Johnson">
-<meta property="og:description" content="Preprint by Jamar Johnson: Uniquely represented pair sums in automatic sets">
+<meta property="og:description" content="Automatic sets with quadratically many marks: odd-multiplicity pair sums grow like log^3 or log^4 with a computable rational leading coefficient.">
 <meta property="og:url" content="https://alchemist2014.github.io/papers/uniquely-represented-pair-sums-in-automatic-sets/">
 <meta name="author" content="Jamar Johnson">
 <meta name="citation_author" content="Jamar Johnson">
@@ -44,8 +44,19 @@
 <p class="mut">Jamar Johnson · Independent researcher · 2026-12-12 · Preprint (Zenodo) · DOI <a href="https://doi.org/10.5281/zenodo.24787345">10.5281/zenodo.24787345</a></p>
 <p class="mut">Version 2.1.0 (2026-12-12)</p>
 
+<h2>Plain summary</h2>
+<p>For every automatic set with quadratically many marks on the logarithmic scale, the number of targets with odd multiplicity as unordered pair sums has cubic or quartic logarithmic growth, with a computable positive rational leading coefficient. Both orders occur in every integer base. A particular odd multiplicity already attains the full order.</p>
+<p><strong>Main result.</strong> For every automatic set with quadratically many marks on the logarithmic scale the number of targets with odd multiplicity as unordered pair sums has cubic or quartic logarithmic growth, with a computable positive rational leading coefficient.</p>
 <h2>Abstract</h2>
 <p>For every automatic set with quadratically many marks on the logarithmic scale, the number of targets with odd multiplicity as unordered pair sums has cubic or quartic logarithmic growth, with a computable positive rational leading coefficient. Both orders occur in every integer base. A particular odd multiplicity already attains the full order. This theorem allows arbitrarily large representation counts. A second result gives an automatic ternary example with global representation cap three and exactly two singleton targets. Sándor previously established the failure of the cap-three analogue without automaticity. Write H for integers of ternary digit sum two. Among infinite sets C with only finitely many marks outside H, precisely the sets obtained by multiplying H by a nonnegative power of three and adjoining zero have finitely many singleton targets. Their two singleton targets are determined explicitly. The packet includes the earlier cap-two result, proof source, finite computations and a four-state binary automaton census. The general cap-two question for arbitrary infinite sets remains open. OpenAI Codex developed the arguments, software, and computational checks under the author’s direction. The preprint has not been peer reviewed. Source and verification files are at https://github.com/alchemist2014/left-to-solve-research/tree/59b211b96adf1625a9c9d165555443c78e2ee25f/additive/automatic-unique-pair-sums This version adds a historical companion and a Lean 4.33.1 formalization of the singleton-to-double frequency ratio in the construction of Erdős (1980), for the frequency question in Sárközy and T. Sós (1997, Problem 4.2). Lean checks the cap of two, the exact counts at every power-of-four cutoff, and the real zero limit over all integer cutoffs. The supplement includes the historical attribution, exact enumeration, sources, frozen statements and a checker receipt. OpenAI Codex developed the formalization under the contributor’s direction. The prior paper and source archive are retained. Source commit: https://github.com/alchemist2014/left-to-solve-research/tree/5b139d82dcca1fa3c670c839aa40a10dac5f4495/additive/automatic-unique-pair-sums/supplements/sarkozy-sos-frequency-ratio</p>
+<h2>Data</h2>
+<table>
+<tr><th>Check</th><th>Size</th></tr>
+<tr><td>integer counts checked both tables for</td><td>2 &lt;= n &lt;= 13 in bases 2, 3, 5</td></tr>
+<tr><td>growth orders</td><td>cubic or quartic, both occurring in every integer base</td></tr>
+<tr><td>second result</td><td>automatic ternary example with global cap three and exactly two singleton targets</td></tr>
+</table>
+<p class="mut">The checks reported in the paper.</p>
 <h2>Access</h2>
 <ul class="plain">
 <li>Full text: <a href="manuscript.pdf">manuscript.pdf</a> (PDF, CC BY 4.0)</li>
@@ -67,6 +78,7 @@
 </table>
 <h2>How to check</h2>
 <ul class="plain">
+<li><strong>This paper:</strong> Direct integer counts checked both tables for 2 &lt;= n &lt;= 13 in bases b = 2, 3, 5.</li>
 <li>The PDF above is the full text; the proof or the argument is in the text.</li>
 <li>The Zenodo record <a href="https://doi.org/10.5281/zenodo.24787345">https://doi.org/10.5281/zenodo.24787345</a> keeps the version history and any deposited code or data.</li>
 <li>The <a href="https://alchemist2014.github.io/verification.html">Verification</a> page says which results in the corpus are machine-checked in Lean 4 and which rest on computation.</li>

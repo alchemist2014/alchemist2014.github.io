@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bounded unions of progressions cannot approximate nearly maximal sums of prime dilates — Jamar Johnson</title>
-<meta name="description" content="Preprint by Jamar Johnson: Bounded unions of progressions cannot approximate nearly maximal sums of prime dilates">
+<meta name="description" content="Bounded unions of progressions cannot approximate nearly maximal weighted sumsets unless r divides b and N^r &lt;= Q.">
 <link rel="canonical" href="https://alchemist2014.github.io/papers/bounded-unions-of-progressions-cannot-approximate-nearly-maximal-sums/">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Bounded unions of progressions cannot approximate nearly maximal sums of prime dilates — Jamar Johnson">
-<meta property="og:description" content="Preprint by Jamar Johnson: Bounded unions of progressions cannot approximate nearly maximal sums of prime dilates">
+<meta property="og:description" content="Bounded unions of progressions cannot approximate nearly maximal weighted sumsets unless r divides b and N^r &lt;= Q.">
 <meta property="og:url" content="https://alchemist2014.github.io/papers/bounded-unions-of-progressions-cannot-approximate-nearly-maximal-sums/">
 <meta name="author" content="Jamar Johnson">
 <meta name="citation_author" content="Jamar Johnson">
@@ -44,8 +44,20 @@
 <p class="mut">Jamar Johnson · Independent researcher · 2026-12-13 · Preprint (Zenodo) · DOI <a href="https://doi.org/10.5281/zenodo.25153087">10.5281/zenodo.25153087</a></p>
 <p class="mut">Version 8.0.0 (2026-12-13)</p>
 
+<h2>Plain summary</h2>
+<p>Version 8 gives two tests for when a nearly maximal weighted sumset cannot be approximated by a bounded union of finite arithmetic progressions, each with its own step. The coefficients are products P^i Q^j with i in F, j in G, P = p^a and Q = p^b B. When G is consecutive from 0 to s-1, a bounded approximation with vanishing relative losses requires r to divide b and N^r &lt;= Q.</p>
+<p><strong>Main result.</strong> When G = {0, ..., s-1}, a bounded approximation with vanishing relative losses requires r | b and N^r &lt;= Q for both choices of N, namely min(p^(sb/r), m q^h) and p^(b/r) m; failure of either test gives an obstruction.</p>
 <h2>Abstract</h2>
 <p>Version 8 gives two tests for when a nearly maximal weighted sumset cannot be approximated by a bounded union of finite arithmetic progressions. Each progression may have its own step. The coefficients are all products P^i Q^j with i and j drawn from finite sets F and G of nonnegative integers containing zero. Write r and s for their respective sizes, each at least two. Take P = p^a and Q = p^b B, where a and b are positive integers, p is prime, and B &gt; 1 is coprime to p. Choose a prime q dividing B and write h for its exponent in B. When G consists of the consecutive integers from 0 through s−1, a bounded approximation with vanishing relative losses requires r to divide b. Write m = min(p,q). The approximation also requires N^r ≤ Q for both choices of N, namely min(p^(sb/r), m q^h) and p^(b/r)m. Failure of either test gives an obstruction. The manuscript gives a related criterion when G has gaps. The proof constructs sets of digits whose nonzero differences yield orthogonal exponentials. The pair (P,Q) = (3,72) gives nine digits in base 5184, (5,200) gives sixteen in base 40000, and (5,150) gives fifteen in base 22500. Theorem 24 gives a separate obstruction for bases supported on the same two primes. It applies to (72,108), using nine digits in base 5184. Eight additional pairs satisfy the obstruction among the multiplicatively independent bases with 2 ≤ P &lt; Q ≤ 256. The combined tests cover 32,324 of the 32,334 pairs in this survey. The remaining 10 are undecided by these tests. The paper retains earlier results, including the squared-prime family P = p^a and Q = p^b q² for distinct primes p &gt; q and all positive integers a and b. The general classification remains open. The 40-page paper is accompanied by an archive containing 73 partial Lean declarations and 17 finite verification suites. Eight declarations added in this version check selected statements on digit differences, residue classes and a numerical threshold. The general theorems use written proofs. The manuscript credits Konyagin and Łaba for the one-prime tiling test, Matolcsi and Ruzsa for related finite-group Fourier duality, and Davis for answering the earlier linear-block question. The four-dilate proposal and this paper arose in the same research programme. The author directed the research. OpenAI Codex (GPT-6) developed the arguments, programs, Lean files and manuscript. Separate AI passes reviewed the proofs. No independent human review has been confirmed.</p>
+<h2>Data</h2>
+<table>
+<tr><th>Quantity</th><th>Value</th></tr>
+<tr><td>coefficient family</td><td>P^i Q^j, i in F, j in G, P = p^a, Q = p^b B</td></tr>
+<tr><td>necessary condition on sizes</td><td>r divides b</td></tr>
+<tr><td>second necessary condition</td><td>N^r &lt;= Q for N = min(p^(sb/r), m q^h) and N = p^(b/r) m</td></tr>
+<tr><td>independent pairs settled (survey with r = s = 2)</td><td>32,324 of 32,334</td></tr>
+</table>
+<p class="mut">The tests in the paper.</p>
 <h2>Access</h2>
 <ul class="plain">
 <li>Full text: <a href="manuscript.pdf">manuscript.pdf</a> (PDF, CC BY 4.0)</li>
@@ -67,6 +79,7 @@
 </table>
 <h2>How to check</h2>
 <ul class="plain">
+<li><strong>This paper:</strong> The source and verification archive contains twelve Lean theorems for the case p = 2, q = 3, r = s = 2.</li>
 <li>The PDF above is the full text; the proof or the argument is in the text.</li>
 <li>The Zenodo record <a href="https://doi.org/10.5281/zenodo.25153087">https://doi.org/10.5281/zenodo.25153087</a> keeps the version history and any deposited code or data.</li>
 <li>The <a href="https://alchemist2014.github.io/verification.html">Verification</a> page says which results in the corpus are machine-checked in Lean 4 and which rest on computation.</li>

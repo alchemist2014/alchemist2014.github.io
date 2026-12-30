@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Grid step densities for sums of dilates of one probability law — Jamar Johnson</title>
-<meta name="description" content="Preprint by Jamar Johnson: Grid step densities for sums of dilates of one probability law">
+<meta name="description" content="Five arithmetic progressions of one common step cannot approximate A + 2A + 3A + 6A without losing at least delta n^4.">
 <link rel="canonical" href="https://alchemist2014.github.io/papers/grid-step-densities-for-sums-of-dilates-of-one/">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Grid step densities for sums of dilates of one probability law — Jamar Johnson">
-<meta property="og:description" content="Preprint by Jamar Johnson: Grid step densities for sums of dilates of one probability law">
+<meta property="og:description" content="Five arithmetic progressions of one common step cannot approximate A + 2A + 3A + 6A without losing at least delta n^4.">
 <meta property="og:url" content="https://alchemist2014.github.io/papers/grid-step-densities-for-sums-of-dilates-of-one/">
 <meta name="author" content="Jamar Johnson">
 <meta name="citation_author" content="Jamar Johnson">
@@ -44,8 +44,19 @@
 <p class="mut">Jamar Johnson · Independent researcher · 2026-12-13 · Preprint (Zenodo) · DOI <a href="https://doi.org/10.5281/zenodo.25140470">10.5281/zenodo.25140470</a></p>
 <p class="mut">Version 3.0.0 (2026-12-13)</p>
 
+<h2>Plain summary</h2>
+<p>How many arithmetic progressions can approximate A + 2A + 3A + 6A when nearly all n^4 ordered input tuples give different integers? Version 3 proves a positive fractional obstruction for five progressions: for every sufficiently large n, the loss from n^4 distinct outputs plus the additions and removals needed to reach a union of at most five progressions of one common step is at least delta n^4 for some delta &gt; 0.</p>
+<p><strong>Main result.</strong> For every n-element integer set A and every choice of signs on the four dilates, and for all sufficiently large n, reaching a union of at most five arithmetic progressions of one common step costs at least delta n^4 for some delta &gt; 0.</p>
 <h2>Abstract</h2>
 <p>How many arithmetic progressions can approximate A + 2A + 3A + 6A when nearly all n⁴ ordered input tuples produce different integers? Version 3 proves a positive fractional obstruction for five progressions. For every sufficiently large n, the loss from n⁴ distinct outputs plus the number of additions and removals needed to obtain a union of at most five arithmetic progressions of one common step is at least δn⁴ for some δ &gt; 0. This holds for any n-element integer set A and every choice of signs on the four dilates. The endpoints and common step may vary. The proof gives no numerical value for δ. For six or more progressions with arbitrary endpoints, the bounded-block question remains open in this work. A separate Fourier theorem applies to every integer m ≥ 2. For independent copies of one compactly supported real input law with the same four signed weights, the output cannot have the law of a uniform interval plus an independent uniform choice among m equally spaced points of positive spacing, even up to translation. For irrational spacing relative to the interval length, the proof uses a six-cell decomposition of positive measures into opposite pairs and triples. Lam and Leung’s work on vanishing sums of roots of unity provides context. The commensurable case uses the earlier grid theorem and the Furstenberg intersection theorem of Shmerkin and Wu. Cinna Davis’s earlier work motivated the common-step block question. The release includes 22 Lean declarations. Nine new declarations cover the scalar six-cell decomposition, the diameter implication from a support recursion, the cosine inequalities and a base-nine digit exclusion. The full Fourier and sumset theorems use written proofs. The new computational checks cover 117,649 six-cell vectors, 447,840 frequency samples and 12,319 reciprocal five-term polynomials. A separate moment calculation supplies an exact certificate on 12 intervals. The author directed the research. OpenAI Codex (GPT-6) developed the proofs, formalization, programs and manuscript. Separate AI passes reviewed the arguments. No independent human review has been confirmed.</p>
+<h2>Data</h2>
+<table>
+<tr><th>Check</th><th>Size</th></tr>
+<tr><td>exponent sets containing zero with maximum 1 through 8</td><td>255</td></tr>
+<tr><td>cycles found among ternary states</td><td>3,190 of 1,007,769</td></tr>
+<tr><td>progressions in the obstruction</td><td>five</td></tr>
+</table>
+<p class="mut">The computation reported in the paper.</p>
 <h2>Access</h2>
 <ul class="plain">
 <li>Full text: <a href="manuscript.pdf">manuscript.pdf</a> (PDF, CC BY 4.0)</li>
@@ -67,6 +78,7 @@
 </table>
 <h2>How to check</h2>
 <ul class="plain">
+<li><strong>This paper:</strong> A finite directed-graph check covers all 255 exponent sets containing zero with maximum 1 through 8 and found 3,190 cycles among 1,007,769 ternary states.</li>
 <li>The PDF above is the full text; the proof or the argument is in the text.</li>
 <li>The Zenodo record <a href="https://doi.org/10.5281/zenodo.25140470">https://doi.org/10.5281/zenodo.25140470</a> keeps the version history and any deposited code or data.</li>
 <li>The <a href="https://alchemist2014.github.io/verification.html">Verification</a> page says which results in the corpus are machine-checked in Lean 4 and which rest on computation.</li>

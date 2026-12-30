@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>A sharp parity threshold for projected powers in distinct modular subset sums — Jamar Johnson</title>
-<meta name="description" content="Preprint by Jamar Johnson: A sharp parity threshold for projected powers in distinct modular subset sums">
+<meta name="description" content="An odd last marked coin is the only odd coin exactly when s &lt; 2^(h-2); above the cutoff three odd coins occur.">
 <link rel="canonical" href="https://alchemist2014.github.io/papers/a-sharp-parity-threshold-for-projected-powers-in-distinct/">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="A sharp parity threshold for projected powers in distinct modular subset sums — Jamar Johnson">
-<meta property="og:description" content="Preprint by Jamar Johnson: A sharp parity threshold for projected powers in distinct modular subset sums">
+<meta property="og:description" content="An odd last marked coin is the only odd coin exactly when s &lt; 2^(h-2); above the cutoff three odd coins occur.">
 <meta property="og:url" content="https://alchemist2014.github.io/papers/a-sharp-parity-threshold-for-projected-powers-in-distinct/">
 <meta name="author" content="Jamar Johnson">
 <meta name="citation_author" content="Jamar Johnson">
@@ -43,8 +43,20 @@
 <p class="crumbs"><a href="https://alchemist2014.github.io/">Home</a> / <a href="https://alchemist2014.github.io/papers/">Manuscripts</a> / A sharp parity threshold for projected powers in distinct mo</p><h1>A sharp parity threshold for projected powers in distinct modular subset sums</h1>
 <p class="mut">Jamar Johnson · Independent researcher · 2026-12-12 · Preprint (Zenodo) · DOI <a href="https://doi.org/10.5281/zenodo.25127936">10.5281/zenodo.25127936</a></p>
 
+<h2>Plain summary</h2>
+<p>For integers n &gt;= h &gt;= 3 and positive odd s, let M = 2^(n-1) + s. Suppose an n-element set modulo 2M omits M and has distinct subset sums. Mark h distinct coins whose projections modulo M are consecutive powers of two times one unit, up to independent signs. An odd last marked coin is necessarily the only odd coin exactly when s &lt; 2^(h-2).</p>
+<p><strong>Main result.</strong> An odd last marked coin is necessarily the only odd coin in the set exactly when s &lt; 2^(h-2); at every admissible choice above the cutoff an explicit counterexample has three odd coins.</p>
 <h2>Abstract</h2>
 <p>For integers n ≥ h ≥ 3 and a positive odd integer s, set M = 2^(n−1) + s. Suppose an n-element set modulo 2M omits M and all its subset sums are distinct. Mark h distinct coins whose projections modulo M are consecutive powers of two multiplied by one unit, up to independent signs. An odd last marked coin is necessarily the only odd coin in the set exactly when s &lt; 2^(h−2). At every admissible parameter choice above this cutoff, an explicit counterexample has three odd coins. For modulus 2^n + 10 this forces every marked position from the fifth onward to be even in the presence of at least two odd coins. The fourth position can be odd. Lean 4 verifies both directions of the exact threshold. The written proof counts the three odd coins in the counterexample. The source archive includes the formal proof, its axiom inventory and reproducible finite checks. This is a marked restriction of the even-shift question of Cambie, Gao, Kim and Liu, whose stronger classification applies at s = 1. The research director oversaw the project. OpenAI Codex (GPT-6) developed the proofs, wrote the manuscript and software, and performed separate adversarial and computational checks. Independent human review is pending. The code and source release is https://github.com/alchemist2014/left-to-solve-research/releases/tag/last-marked-power-v1</p>
+<h2>Data</h2>
+<table>
+<tr><th>Quantity</th><th>Value</th></tr>
+<tr><td>threshold</td><td>s &lt; 2^(h-2)</td></tr>
+<tr><td>odd coins in the counterexample above the cutoff</td><td>three</td></tr>
+<tr><td>modulus 2^n + 10: marked positions forced even (with at least two odd coins)</td><td>from the fifth onward</td></tr>
+<tr><td>position that can be odd</td><td>the fourth</td></tr>
+</table>
+<p class="mut">The threshold and consequences.</p>
 <h2>Access</h2>
 <ul class="plain">
 <li>Full text: <a href="manuscript.pdf">manuscript.pdf</a> (PDF, CC BY 4.0)</li>
@@ -66,6 +78,7 @@
 </table>
 <h2>How to check</h2>
 <ul class="plain">
+<li><strong>This paper:</strong> Lean 4.33.1 verifies both directions of the threshold (MarkedPower.threshold) and the counterexample; the count of three follows by inspection.</li>
 <li>The PDF above is the full text; the proof or the argument is in the text.</li>
 <li>The Zenodo record <a href="https://doi.org/10.5281/zenodo.25127936">https://doi.org/10.5281/zenodo.25127936</a> keeps the version history and any deposited code or data.</li>
 <li>The <a href="https://alchemist2014.github.io/verification.html">Verification</a> page says which results in the corpus are machine-checked in Lean 4 and which rest on computation.</li>
