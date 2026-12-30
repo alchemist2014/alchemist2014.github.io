@@ -33,6 +33,14 @@
 <p>A permutation pattern is a smaller permutation that appears as a subsequence of a permutation. Two patterns are Wilf-equivalent when the same number of permutations of length n avoid each; &#x27;arrow&#x27; patterns are a generalised family of patterns on three letters.</p>
 <p>Zhou and Yu (arXiv:2609.29392) enumerated the arrow patterns (12;3-&gt;3) and (23;1-&gt;1) by two double sums and left their equality open. One preprint here proves the equality and gives a closed form (both equal d_n + sum_k (n-1-k)!/k!, with d_n the derangement number), with a Lean 4 formalisation in Mathlib. A second preprint solves their remaining open case (32;1-&gt;3), showing its generating function satisfies A(z) = H(zA(z)) with H(x) = 1 + x + x^2 C(x), C the Catalan generating function.</p>
 <p>Preprints; not peer reviewed.</p>
+<h2>Data</h2>
+<table>
+<tr><th>Pattern</th><th>Result</th></tr>
+<tr><td>(12;3-&gt;3) and (23;1-&gt;1)</td><td>arrow-Wilf-equivalent; both enumerated by d_n + sum_k (n-1-k)!/k!, d_n the derangement number</td></tr>
+<tr><td>(32;1-&gt;3)</td><td>generating function A(z) = H(zA(z)) with H(x) = 1 + x + x^2 C(x), C the Catalan generating function</td></tr>
+<tr><td>formalisation</td><td>Lean 4 proof in Mathlib for the arrow-Wilf equivalence</td></tr>
+</table>
+<p class="mut">What the two papers prove about the open cases of Zhou and Yu.</p>
 <h2>Papers on this topic (2)</h2>
 <ul class="plain">
 <li><a href="https://alchemist2014.github.io/papers/the-arrow-patterns-12-33-and-23-11-are/">The arrow patterns (12;3→3) and (23;1→1) are arrow-Wilf-equivalent</a> <span class="mut">(2026-11-29 · DOI 10.5281/zenodo.24651810)</span></li>
