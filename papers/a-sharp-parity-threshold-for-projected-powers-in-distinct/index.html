@@ -51,7 +51,7 @@
 <h2>Known values</h2>
 <table>
 <tr><th>Check</th><th>Value</th></tr>
-<tr><td>exact marked configurations below the threshold (h = 3..5, n &lt;= h+2, s in {1,3,5,7,9,11})</td><td>2,702 of 1,131,424</td></tr>
+<tr><td>exact marked configurations below the threshold (3 &lt;= h &lt;= 5, h &lt;= n &lt;= h + 2, s in {1,3,5,7,9,11})</td><td>2,702 of 1,131,424</td></tr>
 <tr><td>those with odd top coin: all had a unique odd coin</td><td>135</td></tr>
 <tr><td>exact configurations above the threshold</td><td>10,524 of 847,536</td></tr>
 <tr><td>above the threshold with odd top coin and another odd coin</td><td>843</td></tr>
@@ -59,7 +59,7 @@
 </table>
 <p class="mut">Exact configuration counts reported in the verification section.</p>
 <h2>A worked example</h2>
-<p>Below the cutoff: n = h = 3, s = 1 &lt; 2^(h-2) = 2, M = 2^2 + 1 = 5, modulus 10, set {1, 2, 6}; the marked coins 6, 2, 1 project to 1, 2, 4 = -4 (mod 5) and the only odd coin is the last marked one, 1. Check: the eight subset sums 0, 1, 2, 3, 6, 7, 8, 9 are distinct modulo 10 and 5 is omitted. Above it: n = h = 3, s = 3, M = 7, modulus 14, set {1, 9, 11} with projections 1, 2, 4 (mod 7); the sums 0, 1, 6, 7, 9, 10, 11, 12 are distinct and the odd coins are 1, 9, 11, three of them.</p>
+<p>Below the cutoff: n = h = 3, s = 1 &lt; 2^(h-2) = 2, M = 2^2 + 1 = 5, modulus 10, set {1, 2, 6}; the marked coins 6, 2, 1 project to 1, 2, 1 (mod 5); up to independent signs the projection class is 1, 2, 4 because 4 = -1 (mod 5), and the only odd coin is the last marked one, 1. Check: the eight subset sums 0, 1, 2, 3, 6, 7, 8, 9 are distinct modulo 10 and 5 is omitted. Above it: n = h = 3, s = 3, M = 7, modulus 14, set {1, 9, 11} with projections 1, 2, 4 (mod 7); the sums 0, 1, 6, 7, 9, 10, 11, 12 are distinct and the odd coins are 1, 9, 11, three of them.</p>
 <h2>Abstract</h2>
 <p>For integers n ≥ h ≥ 3 and a positive odd integer s, set M = 2^(n−1) + s. Suppose an n-element set modulo 2M omits M and all its subset sums are distinct. Mark h distinct coins whose projections modulo M are consecutive powers of two multiplied by one unit, up to independent signs. An odd last marked coin is necessarily the only odd coin in the set exactly when s &lt; 2^(h−2). At every admissible parameter choice above this cutoff, an explicit counterexample has three odd coins. For modulus 2^n + 10 this forces every marked position from the fifth onward to be even in the presence of at least two odd coins. The fourth position can be odd. Lean 4 verifies both directions of the exact threshold. The written proof counts the three odd coins in the counterexample. The source archive includes the formal proof, its axiom inventory and reproducible finite checks. This is a marked restriction of the even-shift question of Cambie, Gao, Kim and Liu, whose stronger classification applies at s = 1. The research director oversaw the project. OpenAI Codex (GPT-6) developed the proofs, wrote the manuscript and software, and performed separate adversarial and computational checks. Independent human review is pending. The code and source release is https://github.com/alchemist2014/left-to-solve-research/releases/tag/last-marked-power-v1</p>
 <h2>Data</h2>
