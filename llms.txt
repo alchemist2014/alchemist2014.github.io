@@ -9,8 +9,8 @@ OSF: https://osf.io/8mrf7/
 SciProfiles: https://sciprofiles.com/profile/jamar-johnson
 Profiles: https://alchemist2014.github.io/research-profiles.html (ORCID, Google Scholar, OpenAlex, Semantic Scholar, SSRN, Zenodo, GitHub, OEIS, Academia.edu, LinkedIn, OpenReview, Loop, Synapse, OSF, SciProfiles, HAL, Figshare)
 Publications: https://alchemist2014.github.io/publications.html (98 Zenodo preprints + 1 SSRN working paper)
-Citations: https://alchemist2014.github.io/citations.html (14 independent citing works, verified)
+Citations: https://alchemist2014.github.io/citations.html (14 independent citing works, verified December 30, 2026)
 Research impact: https://alchemist2014.github.io/research-impact.html
 Manuscript pages: https://alchemist2014.github.io/papers/
-Topics: https://alchemist2014.github.io/topics/ (modular subset sums, Sidon sets, sumsets and dilates, programme management and audit, stable matchings, permutation patterns, ice transfer matrices, S_h-sets)
+Topics: https://alchemist2014.github.io/topics/ (modular subset sums, Sidon sets, sumsets and dilates, program management and audit, stable matchings, permutation patterns, ice transfer matrices, S_h-sets)
 Independent acknowledgement: https://itsdavis.com/solved-conjectures/results/johnson-nearly-sidon-blocks/
