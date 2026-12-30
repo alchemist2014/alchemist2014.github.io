@@ -44,8 +44,21 @@
 <p class="mut">Jamar Johnson · Independent researcher · 2026-12-28 · Preprint (Zenodo) · DOI <a href="https://doi.org/10.5281/zenodo.25736164">10.5281/zenodo.25736164</a></p>
 <p class="mut">Version v1 (2026-12-28)</p>
 
+<h2>Plain summary</h2>
+<p>An S_h-set of size k in an abelian group is a k-element subset whose sums of h distinct elements are all different, and v_h(k) is the least order of a finite abelian group containing one. This note determines v_3(6) = 20, v_3(7) = v_4(7) = 39, v_4(8) = 76 and v_4(9) = 140, and shows that the least cyclic order for h = 4, k = 9 is 147.</p>
+<p><strong>Main result.</strong> v_3(6) = 20, v_3(7) = v_4(7) = 39, v_4(8) = 76, v_4(9) = 140; the least cyclic order for h = 4, k = 9 is 147, and 140 is attained only by Z_2 x Z_2 x Z_5 x Z_7.</p>
 <h2>Abstract</h2>
 <p>An S_h-set of size k in an abelian group is a k-element subset whose sums of h distinct elements are all different, and v_h(k) is the least order of a finite abelian group containing one (Goswami and Mistri, arXiv:2609.12480).</p><p>This note determines v_3(6) = 20, v_3(7) = v_4(7) = 39, v_4(8) = 76 and v_4(9) = 140, and shows that the least cyclic order for h = 4, k = 9 is 147. The value 140 is attained only by Z_2 x Z_2 x Z_5 x Z_7. The minimising sets are classified up to affine equivalence: one orbit at orders 20, 39, 76 and 140, and two at 147. Complementation gives v_h(k) = v_(k-h)(k), so the smaller cases reduce to known results for h at most 2, which are cited and not claimed.</p><p>Lower bounds are by exhaustive computer search over all abelian groups of the relevant orders, checked by a second program; orders 35 to 38 also have short proofs with small finite checks. A third program recounted all minimising sets at orders 39, 76, 140 and 147. Code, solution lists and reproduction commands: github.com/alchemist2014/small-extremal-values-of-sh-sets.</p><p>This work has not been peer reviewed. AI use: DeepSeek V4.1 Flash (Hermes Agent) wrote the first two search programs, the checking scripts, the hand proofs and the first draft. Claude (Anthropic) wrote the third program and reviewed and corrected the draft.</p>
+<h2>Data</h2>
+<table>
+<tr><th>Quantity</th><th>Value</th></tr>
+<tr><td>v_3(6)</td><td>20</td></tr>
+<tr><td>v_3(7) = v_4(7)</td><td>39</td></tr>
+<tr><td>v_4(8)</td><td>76</td></tr>
+<tr><td>v_4(9)</td><td>140</td></tr>
+<tr><td>least cyclic order for h = 4, k = 9</td><td>147</td></tr>
+</table>
+<p class="mut">The exact values.</p>
 <h2>Access</h2>
 <ul class="plain">
 <li>Full text: <a href="manuscript.pdf">manuscript.pdf</a> (PDF, CC BY 4.0)</li>
@@ -67,6 +80,7 @@
 </table>
 <h2>How to check</h2>
 <ul class="plain">
+<li><strong>This paper:</strong> Lower bounds are by exhaustive computer search over all abelian groups of the relevant orders, checked by a second program; a third program recounted all minimising sets at orders 39, 76, 140 and 147.</li>
 <li>The PDF above is the full text; the proof or the argument is in the text.</li>
 <li>The Zenodo record <a href="https://doi.org/10.5281/zenodo.25736164">https://doi.org/10.5281/zenodo.25736164</a> keeps the version history and any deposited code or data.</li>
 <li>The <a href="https://alchemist2014.github.io/verification.html">Verification</a> page says which results in the corpus are machine-checked in Lean 4 and which rest on computation.</li>

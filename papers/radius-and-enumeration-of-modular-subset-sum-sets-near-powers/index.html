@@ -43,8 +43,19 @@
 <p class="crumbs"><a href="https://alchemist2014.github.io/">Home</a> / <a href="https://alchemist2014.github.io/papers/">Manuscripts</a> / Radius and enumeration of modular subset-sum sets near power</p><h1>Radius and enumeration of modular subset-sum sets near powers of two</h1>
 <p class="mut">Jamar Johnson · Independent researcher · 2026-12-28 · Preprint (Zenodo) · DOI <a href="https://doi.org/10.5281/zenodo.25733837">10.5281/zenodo.25733837</a></p>
 
+<h2>Plain summary</h2>
+<p>Let N = 2^n + t for fixed t. For every fixed A &gt; 0 the smallest possible largest positive element among sets with at least (1 - n^(-A)) 2^n distinct sums has order N sqrt(log(n)/n); the same order holds when that fraction of subsets must have a uniquely represented sum. With exact distinctness the minimum at shift three is 3 * 2^(n-3) + 1.</p>
+<p><strong>Main result.</strong> For N = 2^n + t and fixed A &gt; 0 the smallest possible largest positive element with at least (1 - n^(-A)) 2^n distinct sums has order N sqrt(log(n)/n); with exact distinctness the shift-three minimum is 3 * 2^(n-3) + 1.</p>
 <h2>Abstract</h2>
 <p>Let N = 2^n + t for a fixed integer t. This paper studies two questions of Cambie, Gao, Kim and Liu (arXiv:2308.03748) about the subset sums of n elements modulo N.</p><li>For every fixed A &gt; 0, the smallest possible largest positive element among sets with at least (1 - n^(-A)) 2^n distinct sums has order N sqrt(log(n)/n). The same order holds when this fraction of all subsets must have a uniquely represented sum. The leading constant is not determined.</li><li>With exact distinctness, the minimum at shift three is 3 times 2^(n-3) plus 1 for n at least 3.</li><li>For every positive shift t with composite odd part, the number of exact sets divided by N^(2+v_2(t)) tends to infinity.</li><p>This article combines two earlier preprints into one and adds a comparison with a 2026 preprint of Chakraborty. It does not claim results beyond those two records, which hold the verification programs and data: 10.5281/zenodo.24755348 (radius) and 10.5281/zenodo.24753024 (counting).</p><p>This work has not been peer reviewed. AI use: the author directed the research and its verification. OpenAI Codex (GPT-6) developed the statements and proofs, the verification programs and the text. Claude (Anthropic) added the comparison with Chakraborty and the itemized disclosure in the paper. Four subsidiary statements have Lean 4 proofs; the main theorems have written proofs.</p>
+<h2>Data</h2>
+<table>
+<tr><th>Quantity</th><th>Value</th></tr>
+<tr><td>smallest largest positive element, (1 - n^(-A)) 2^n distinct sums</td><td>order N sqrt(log(n)/n)</td></tr>
+<tr><td>exact distinctness at shift three</td><td>3 * 2^(n-3) + 1, n &gt;= 3</td></tr>
+<tr><td>exact sets at shifts with composite odd part</td><td>count / N^(2+v_2(t)) tends to infinity</td></tr>
+</table>
+<p class="mut">The three results of the article.</p>
 <p class="mut">This article combines two earlier preprints into one: <a href="https://alchemist2014.github.io/papers/how-small-can-the-largest-coin-be-when-almost/">How small can the largest coin be when almost all modular subset sums are distinct?</a> (Zenodo 24734897) and <a href="https://alchemist2014.github.io/papers/a-negative-answer-to-the-modular-subset-sum-counting/">A negative answer to the modular subset-sum counting question of Cambie, Gao, Kim and Liu</a> (Zenodo 24753023). It does not claim results beyond those two records.</p>
 <h2>Access</h2>
 <ul class="plain">
@@ -67,6 +78,7 @@
 </table>
 <h2>How to check</h2>
 <ul class="plain">
+<li><strong>This paper:</strong> The article combines two earlier preprints and adds a comparison with Chakraborty; the verification programs and data are in the two Zenodo records it cites (24755348, 24753024).</li>
 <li>The PDF above is the full text; the proof or the argument is in the text.</li>
 <li>The Zenodo record <a href="https://doi.org/10.5281/zenodo.25733837">https://doi.org/10.5281/zenodo.25733837</a> keeps the version history and any deposited code or data.</li>
 <li>The <a href="https://alchemist2014.github.io/verification.html">Verification</a> page says which results in the corpus are machine-checked in Lean 4 and which rest on computation.</li>
