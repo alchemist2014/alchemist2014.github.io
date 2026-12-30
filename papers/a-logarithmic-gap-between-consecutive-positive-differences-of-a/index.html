@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>A logarithmic gap between consecutive positive differences of a finite Sidon set — Jamar Johnson</title>
-<meta name="description" content="Preprint by Jamar Johnson: A logarithmic gap between consecutive positive differences of a finite Sidon set">
+<meta name="description" content="For every finite integer Sidon set with n marks the largest gap between consecutive positive differences is at least (1/4 - o(1)) log n.">
 <link rel="canonical" href="https://alchemist2014.github.io/papers/a-logarithmic-gap-between-consecutive-positive-differences-of-a/">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="A logarithmic gap between consecutive positive differences of a finite Sidon set — Jamar Johnson">
-<meta property="og:description" content="Preprint by Jamar Johnson: A logarithmic gap between consecutive positive differences of a finite Sidon set">
+<meta property="og:description" content="For every finite integer Sidon set with n marks the largest gap between consecutive positive differences is at least (1/4 - o(1)) log n.">
 <meta property="og:url" content="https://alchemist2014.github.io/papers/a-logarithmic-gap-between-consecutive-positive-differences-of-a/">
 <meta name="author" content="Jamar Johnson">
 <meta name="citation_author" content="Jamar Johnson">
@@ -43,8 +43,19 @@
 <p class="crumbs"><a href="https://alchemist2014.github.io/">Home</a> / <a href="https://alchemist2014.github.io/papers/">Manuscripts</a> / A logarithmic gap between consecutive positive differences o</p><h1>A logarithmic gap between consecutive positive differences of a finite Sidon set</h1>
 <p class="mut">Jamar Johnson · Independent researcher · 2026-12-01 · Preprint (Zenodo) · DOI <a href="https://doi.org/10.5281/zenodo.24733173">10.5281/zenodo.24733173</a></p>
 
+<h2>Plain summary</h2>
+<p>For every finite integer Sidon set with n marks, the largest gap between consecutive positive differences is at least (1/4 - o(1)) log n, uniformly as n grows. The proof answers the final question in section 12, Problem 6 of the 1994 paper On Sum Sets of Sidon Sets, I by Erdos, Sarkozy and Sos.</p>
+<p><strong>Main result.</strong> For every finite integer Sidon set with n marks the largest gap between consecutive positive differences is at least (1/4 - o(1)) log n.</p>
 <h2>Abstract</h2>
 <p>For every finite integer Sidon set with n marks, the largest gap between consecutive positive differences is at least (1/4 − o(1)) log n, uniformly as n grows. The proof answers the final question in section 12, Problem 6, on page 346 of the 1994 paper On Sum Sets of Sidon Sets, I by Erdős, Sárközy and Sós. A checker tested the finite inequality on all 18,690 normalized Sidon sets with at least three marks through diameter 28. Priority remains unestablished. The work has not been peer reviewed. OpenAI Codex developed the proof and verification code under the author’s direction. Manuscript and source at https://github.com/alchemist2014/left-to-solve-research/tree/e4dbff19342a4aa8dd1835697f0627f1e2d5adbd/additive/positive-difference-gaps</p>
+<h2>Data</h2>
+<table>
+<tr><th>Check</th><th>Size</th></tr>
+<tr><td>normalized Sidon sets with at least three marks through diameter 28</td><td>18,690</td></tr>
+<tr><td>admissible choices of the set and bin width checked</td><td>225,500</td></tr>
+<tr><td>independent recomputation</td><td>through diameter 23</td></tr>
+</table>
+<p class="mut">The finite checks reported in the paper.</p>
 <h2>Access</h2>
 <ul class="plain">
 <li>Full text: <a href="manuscript.pdf">manuscript.pdf</a> (PDF, CC BY 4.0)</li>
@@ -60,12 +71,13 @@
 <tr><td>DOI</td><td><a href="https://doi.org/10.5281/zenodo.24733173">10.5281/zenodo.24733173</a></td></tr>
 <tr><td>Date</td><td>2026-12-01</td></tr>
 <tr><td>Subject</td><td>Additive Combinatorics of Sidon Sets</td></tr>
-<tr><td>Versions</td><td>1</td></tr>
+<tr><td>Versions</td><td>1.0.0</td></tr>
 <tr><td>OpenAlex citations</td><td>1</td></tr>
 <tr><td>Code repository</td><td>none linked</td></tr>
 </table>
 <h2>How to check</h2>
 <ul class="plain">
+<li><strong>This paper:</strong> The exact checker enumerated all 18,690 Sidon sets and checked the finite inequality for all 225,500 admissible set and bin-width choices.</li>
 <li>The PDF above is the full text; the proof or the argument is in the text.</li>
 <li>The Zenodo record <a href="https://doi.org/10.5281/zenodo.24733173">https://doi.org/10.5281/zenodo.24733173</a> keeps the version history and any deposited code or data.</li>
 <li>The <a href="https://alchemist2014.github.io/verification.html">Verification</a> page says which results in the corpus are machine-checked in Lean 4 and which rest on computation.</li>

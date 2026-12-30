@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The first ambiguity in reconstructing distinct modular subset sums — Jamar Johnson</title>
-<meta name="description" content="Preprint by Jamar Johnson: The first ambiguity in reconstructing distinct modular subset sums">
+<meta name="description" content="The least odd modulus above 2^n+1 with two n-coin sets sharing all subset sums is (1+2^floor(n/2))(1+2^ceil(n/2)).">
 <link rel="canonical" href="https://alchemist2014.github.io/papers/the-first-ambiguity-in-reconstructing-distinct-modular-subset-sums/">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="The first ambiguity in reconstructing distinct modular subset sums — Jamar Johnson">
-<meta property="og:description" content="Preprint by Jamar Johnson: The first ambiguity in reconstructing distinct modular subset sums">
+<meta property="og:description" content="The least odd modulus above 2^n+1 with two n-coin sets sharing all subset sums is (1+2^floor(n/2))(1+2^ceil(n/2)).">
 <meta property="og:url" content="https://alchemist2014.github.io/papers/the-first-ambiguity-in-reconstructing-distinct-modular-subset-sums/">
 <meta name="author" content="Jamar Johnson">
 <meta name="citation_author" content="Jamar Johnson">
@@ -43,8 +43,18 @@
 <p class="crumbs"><a href="https://alchemist2014.github.io/">Home</a> / <a href="https://alchemist2014.github.io/papers/">Manuscripts</a> / The first ambiguity in reconstructing distinct modular subse</p><h1>The first ambiguity in reconstructing distinct modular subset sums</h1>
 <p class="mut">Jamar Johnson · Independent researcher · 2026-12-02 · Preprint (Zenodo) · DOI <a href="https://doi.org/10.5281/zenodo.24752843">10.5281/zenodo.24752843</a></p>
 
+<h2>Plain summary</h2>
+<p>For n at least seven this paper determines the least odd modulus strictly above 2^n + 1 admitting two different n-coin sets with exactly the same 2^n subset sums. It is the product of 1 + 2^floor(n/2) and 1 + 2^ceil(n/2). A divisor criterion and a formula for the number of reconstructions apply at every odd modulus.</p>
+<p><strong>Main result.</strong> For n &gt;= 7 the least odd modulus above 2^n + 1 with two different n-coin sets having the same subset sums is (1 + 2^floor(n/2))(1 + 2^ceil(n/2)).</p>
 <h2>Abstract</h2>
 <p>For n at least seven this paper determines the least odd modulus strictly above 2^n+1 admitting two different n-coin sets with exactly the same 2^n subset sums. It is the product of one plus two to the floor of n/2 and one plus two to the ceiling of n/2. A divisor criterion and a formula for the number of reconstructions apply at every odd modulus. The proof specializes the general theorem of Glaudo and Kravitz. An explicit example with five coins modulo 51 distinguishes proper subgroup moves from ambient unit dilations. OpenAI Codex developed the arguments and computations under the author&#x27;s direction. The preprint has not been peer reviewed. Source and verification files: https://github.com/alchemist2014/left-to-solve-research/tree/4ec03f1ed3992f2dcb98b7b5ae29d47226724800/additive/subset-sum-reconstruction-threshold</p>
+<h2>Data</h2>
+<table>
+<tr><th>Check</th><th>Size</th></tr>
+<tr><td>signed lists compared with the formula, sizes one through five</td><td>odd moduli through 55 with 2^n &lt;= N</td></tr>
+<tr><td>explicit witnesses verified through n = 13</td><td>example with five coins modulo 51</td></tr>
+</table>
+<p class="mut">The checks reported in the paper.</p>
 <h2>Access</h2>
 <ul class="plain">
 <li>Full text: <a href="manuscript.pdf">manuscript.pdf</a> (PDF, CC BY 4.0)</li>
@@ -60,12 +70,13 @@
 <tr><td>DOI</td><td><a href="https://doi.org/10.5281/zenodo.24752843">10.5281/zenodo.24752843</a></td></tr>
 <tr><td>Date</td><td>2026-12-02</td></tr>
 <tr><td>Subject</td><td>Modular subset sum reconstruction</td></tr>
-<tr><td>Versions</td><td>1</td></tr>
+<tr><td>Versions</td><td>1.0.0</td></tr>
 <tr><td>OpenAlex citations</td><td>0</td></tr>
 <tr><td>Code repository</td><td>none linked</td></tr>
 </table>
 <h2>How to check</h2>
 <ul class="plain">
+<li><strong>This paper:</strong> The primary checker compares the formula with every signed list of sizes one through five for odd moduli through 55 with 2^n &lt;= N and verifies explicit witnesses through n = 13.</li>
 <li>The PDF above is the full text; the proof or the argument is in the text.</li>
 <li>The Zenodo record <a href="https://doi.org/10.5281/zenodo.24752843">https://doi.org/10.5281/zenodo.24752843</a> keeps the version history and any deposited code or data.</li>
 <li>The <a href="https://alchemist2014.github.io/verification.html">Verification</a> page says which results in the corpus are machine-checked in Lean 4 and which rest on computation.</li>

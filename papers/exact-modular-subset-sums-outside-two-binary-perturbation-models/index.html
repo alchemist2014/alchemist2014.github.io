@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Exact modular subset sums outside two binary perturbation models at even shifts — Jamar Johnson</title>
-<meta name="description" content="Preprint by Jamar Johnson: Exact modular subset sums outside two binary perturbation models at even shifts">
+<meta name="description" content="For every even shift at least 12 there are exact modular subset-sum sets outside both binary perturbation families.">
 <link rel="canonical" href="https://alchemist2014.github.io/papers/exact-modular-subset-sums-outside-two-binary-perturbation-models/">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Exact modular subset sums outside two binary perturbation models at even shifts — Jamar Johnson">
-<meta property="og:description" content="Preprint by Jamar Johnson: Exact modular subset sums outside two binary perturbation models at even shifts">
+<meta property="og:description" content="For every even shift at least 12 there are exact modular subset-sum sets outside both binary perturbation families.">
 <meta property="og:url" content="https://alchemist2014.github.io/papers/exact-modular-subset-sums-outside-two-binary-perturbation-models/">
 <meta name="author" content="Jamar Johnson">
 <meta name="citation_author" content="Jamar Johnson">
@@ -43,8 +43,19 @@
 <p class="crumbs"><a href="https://alchemist2014.github.io/">Home</a> / <a href="https://alchemist2014.github.io/papers/">Manuscripts</a> / Exact modular subset sums outside two binary perturbation mo</p><h1>Exact modular subset sums outside two binary perturbation models at even shifts</h1>
 <p class="mut">Jamar Johnson · Independent researcher · 2026-12-02 · Preprint (Zenodo) · DOI <a href="https://doi.org/10.5281/zenodo.24755783">10.5281/zenodo.24755783</a></p>
 
+<h2>Plain summary</h2>
+<p>For each fixed even shift of at least twelve and every sufficiently large rank, this paper gives a set of coins with distinct modular subset sums outside both explicit perturbation families of Cambie, Gao, Kim and Liu, even after changing signs and multiplying by a unit. Each example omits the element of order two and has more than one odd coin. Twelve is the smallest such even shift among systems containing a unit doubling run of length n minus three.</p>
+<p><strong>Main result.</strong> For each fixed even shift t &gt;= 12 and every sufficiently large rank there is an exact set of coins outside both perturbation families, even after signs and units; 12 is the smallest such even shift among systems with a unit doubling run of length n - 3.</p>
 <h2>Abstract</h2>
 <p>For each fixed even shift of at least twelve and every sufficiently large rank, this paper gives a set of coins with distinct modular subset sums outside both explicit perturbation families of Cambie, Gao, Kim and Liu, even after changing signs and multiplying by a unit. Each example omits the element of order two and has more than one odd coin. Twelve is the smallest such even shift among systems containing a unit doubling run of length n minus three. The original informal notion of perturbation can include other families. OpenAI Codex developed the arguments and computations under the author&#x27;s direction. The preprint has not been peer reviewed. Source and verification files: https://github.com/alchemist2014/left-to-solve-research/tree/7303409e231809fc2d6eca818b10e0e547c79041/additive/even-shift-outside-two-models</p>
+<h2>Data</h2>
+<table>
+<tr><th>Check</th><th>Size</th></tr>
+<tr><td>shift and rank pairs tested</td><td>108 (even 12 &lt;= t &lt;= 42, 7 &lt;= n &lt;= 15, M &gt; 2t)</td></tr>
+<tr><td>examples verified</td><td>240</td></tr>
+<tr><td>admissible first-kind classes compared</td><td>68,969</td></tr>
+</table>
+<p class="mut">The computation reported in the paper.</p>
 <h2>Access</h2>
 <ul class="plain">
 <li>Full text: <a href="manuscript.pdf">manuscript.pdf</a> (PDF, CC BY 4.0)</li>
@@ -60,12 +71,13 @@
 <tr><td>DOI</td><td><a href="https://doi.org/10.5281/zenodo.24755783">10.5281/zenodo.24755783</a></td></tr>
 <tr><td>Date</td><td>2026-12-02</td></tr>
 <tr><td>Subject</td><td>Modular Subset Sum Combinatorics</td></tr>
-<tr><td>Versions</td><td>1</td></tr>
+<tr><td>Versions</td><td>1.0.0</td></tr>
 <tr><td>OpenAlex citations</td><td>1</td></tr>
 <tr><td>Code repository</td><td>none linked</td></tr>
 </table>
 <h2>How to check</h2>
 <ul class="plain">
+<li><strong>This paper:</strong> The bundled checker tests the interval examples by direct modular subset sums and compares their signed-unit classes with every admissible first-kind class.</li>
 <li>The PDF above is the full text; the proof or the argument is in the text.</li>
 <li>The Zenodo record <a href="https://doi.org/10.5281/zenodo.24755783">https://doi.org/10.5281/zenodo.24755783</a> keeps the version history and any deposited code or data.</li>
 <li>The <a href="https://alchemist2014.github.io/verification.html">Verification</a> page says which results in the corpus are machine-checked in Lean 4 and which rest on computation.</li>

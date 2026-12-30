@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Even lengths of uniform sum sequences on finite abelian 2-groups — Jamar Johnson</title>
-<meta name="description" content="Preprint by Jamar Johnson: Even lengths of uniform sum sequences on finite abelian 2-groups">
+<meta name="description" content="Least positive even length of a uniform sum sequence on an exponent-four abelian group of rank d is 2^(4(floor(d/2)+1)).">
 <link rel="canonical" href="https://alchemist2014.github.io/papers/even-lengths-of-uniform-sum-sequences-on-finite-abelian/">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Even lengths of uniform sum sequences on finite abelian 2-groups — Jamar Johnson">
-<meta property="og:description" content="Preprint by Jamar Johnson: Even lengths of uniform sum sequences on finite abelian 2-groups">
+<meta property="og:description" content="Least positive even length of a uniform sum sequence on an exponent-four abelian group of rank d is 2^(4(floor(d/2)+1)).">
 <meta property="og:url" content="https://alchemist2014.github.io/papers/even-lengths-of-uniform-sum-sequences-on-finite-abelian/">
 <meta name="author" content="Jamar Johnson">
 <meta name="citation_author" content="Jamar Johnson">
@@ -43,8 +43,20 @@
 <p class="crumbs"><a href="https://alchemist2014.github.io/">Home</a> / <a href="https://alchemist2014.github.io/papers/">Manuscripts</a> / Even lengths of uniform sum sequences on finite abelian 2-gr</p><h1>Even lengths of uniform sum sequences on finite abelian 2-groups</h1>
 <p class="mut">Jamar Johnson · Independent researcher · 2026-12-03 · Preprint (Zenodo) · DOI <a href="https://doi.org/10.5281/zenodo.24778757">10.5281/zenodo.24778757</a></p>
 
+<h2>Plain summary</h2>
+<p>For every finite abelian group of exponent four and generator rank d, the least positive even length of a uniform strict sum sequence is 2^(4(floor(d/2)+1)). A linear combination of a classical Teichmuller relative difference set, its negative and the forbidden subgroup attains the bound after projection. The paper also classifies all even lengths on a product of one long cyclic factor and elementary factors.</p>
+<p><strong>Main result.</strong> For every finite abelian group of exponent four and generator rank d the least positive even length of a uniform strict sum sequence is 2^(4(floor(d/2)+1)).</p>
 <h2>Abstract</h2>
 <p>For every finite abelian group of exponent four and generator rank d, the least positive even length of a uniform strict sum sequence is 2^(4(floor(d/2)+1)). A linear combination of a classical Teichmüller relative difference set, its negative and the forbidden subgroup attains the bound after projection. The paper also classifies all even lengths on a product of one long cyclic factor and elementary factors, gives full even-length criteria for further mixed groups, and counts every labeled multiplicity vector on the third power of the cyclic group of order four. Two independently constructed profiles of length 4,096 on the fourth power have exactly 32,760 strict representations in each of its 256 residues. Classical cyclic results, Walsh identities and association-scheme spectra are credited. OpenAI Codex developed the arguments and computations under the author&#x27;s direction. The preprint has not been peer reviewed. Source and verification files: https://github.com/alchemist2014/left-to-solve-research/tree/325ad61c3bcedd281d5585c08ae480438a7c10ff/additive/even-lengths-abelian-sum-sequences</p>
+<h2>Data</h2>
+<table>
+<tr><th>Quantity</th><th>Value</th></tr>
+<tr><td>multiplicity vector at r = 8: entries 15, 16, 17, 18, 20</td><td>64, 172, 4, 2, 14</td></tr>
+<tr><td>representations at every residue from the 32,896 unordered pairs</td><td>32,760</td></tr>
+<tr><td>assignments at each of r = 4, 8, 12, 16</td><td>235</td></tr>
+<tr><td>counts at r = 4, 8, 12, 16</td><td>131072, 2281701376, 131072, 34359738368</td></tr>
+</table>
+<p class="mut">Counts reported in the paper.</p>
 <h2>Access</h2>
 <ul class="plain">
 <li>Full text: <a href="manuscript.pdf">manuscript.pdf</a> (PDF, CC BY 4.0)</li>
@@ -60,12 +72,13 @@
 <tr><td>DOI</td><td><a href="https://doi.org/10.5281/zenodo.24778757">10.5281/zenodo.24778757</a></td></tr>
 <tr><td>Date</td><td>2026-12-03</td></tr>
 <tr><td>Subject</td><td>Additive Combinatorics of Groups</td></tr>
-<tr><td>Versions</td><td>1</td></tr>
+<tr><td>Versions</td><td>1.0.0</td></tr>
 <tr><td>OpenAlex citations</td><td>1</td></tr>
 <tr><td>Code repository</td><td>none linked</td></tr>
 </table>
 <h2>How to check</h2>
 <ul class="plain">
+<li><strong>This paper:</strong> The Boolean table enumeration checks L_b(3) at b = 3, 4; another program evaluates order-four character pairs at all 64 coordinates of the third power of C4.</li>
 <li>The PDF above is the full text; the proof or the argument is in the text.</li>
 <li>The Zenodo record <a href="https://doi.org/10.5281/zenodo.24778757">https://doi.org/10.5281/zenodo.24778757</a> keeps the version history and any deposited code or data.</li>
 <li>The <a href="https://alchemist2014.github.io/verification.html">Verification</a> page says which results in the corpus are machine-checked in Lean 4 and which rest on computation.</li>

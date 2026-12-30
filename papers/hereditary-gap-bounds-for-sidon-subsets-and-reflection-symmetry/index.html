@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hereditary gap bounds for Sidon subsets and reflection symmetry in nearly Sidon sumsets — Jamar Johnson</title>
-<meta name="description" content="Preprint by Jamar Johnson: Hereditary gap bounds for Sidon subsets and reflection symmetry in nearly Sidon sumsets">
+<meta name="description" content="A Sidon endpoint gap bound O(T/log n), and subquadratic blocks in a set with D = o(n^(6/5)) force one reflection to match all but o(n) marks.">
 <link rel="canonical" href="https://alchemist2014.github.io/papers/hereditary-gap-bounds-for-sidon-subsets-and-reflection-symmetry/">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Hereditary gap bounds for Sidon subsets and reflection symmetry in nearly Sidon sumsets — Jamar Johnson">
-<meta property="og:description" content="Preprint by Jamar Johnson: Hereditary gap bounds for Sidon subsets and reflection symmetry in nearly Sidon sumsets">
+<meta property="og:description" content="A Sidon endpoint gap bound O(T/log n), and subquadratic blocks in a set with D = o(n^(6/5)) force one reflection to match all but o(n) marks.">
 <meta property="og:url" content="https://alchemist2014.github.io/papers/hereditary-gap-bounds-for-sidon-subsets-and-reflection-symmetry/">
 <meta name="author" content="Jamar Johnson">
 <meta name="citation_author" content="Jamar Johnson">
@@ -43,8 +43,20 @@
 <p class="crumbs"><a href="https://alchemist2014.github.io/">Home</a> / <a href="https://alchemist2014.github.io/papers/">Manuscripts</a> / Hereditary gap bounds for Sidon subsets and reflection symme</p><h1>Hereditary gap bounds for Sidon subsets and reflection symmetry in nearly Sidon sumsets</h1>
 <p class="mut">Jamar Johnson · Independent researcher · 2026-12-02 · Preprint (Zenodo) · DOI <a href="https://doi.org/10.5281/zenodo.24751138">10.5281/zenodo.24751138</a></p>
 
+<h2>Plain summary</h2>
+<p>Two partial results on questions of Erdos, Sarkozy and Sos about gaps and blocks in integer sumsets. For any n-mark integer Sidon set, choose two distinct marks uniformly as endpoints: the probability that even one subset with these endpoints has mean squared pair-sum gap at most T is O(T / log n), uniformly in the set, and a one-endpoint bound holds also for marked cuts of cyclic Sidon sets. For a general n-element set with D = C(n+1,2) - |A + A|, if D = o(n^(6/5)) and the sumset has o(n^2) maximal blocks at some common step, reflection about one center matches all but o(n) marks.</p>
+<p><strong>Main result.</strong> For any n-mark integer Sidon set the fraction of origins a for which some admissible subset has G(B) &lt;= T is at most min{1, c_n T/J} with J = 21 log2 n + O(1); and if D = o(n^(6/5)) with o(n^2) maximal blocks at some common step, one reflection matches all but o(n) marks.</p>
 <h2>Abstract</h2>
 <p>We prove two partial results about questions of Erdős, Sárközy and Sós. For almost every marked minimum in an integer Sidon set, all retained subsets beginning there satisfy a logarithmic mean-square sumset gap bound at fixed exceptional proportion. We give a quantitative bound for a pair of endpoints and a marked cyclic version. For an n-element integer set missing o(n^(6/5)) of its possible distinct pair sums, subquadratically many arithmetic blocks at any one step force a single reflection to pair all but o(n) marks. The original problems remain open. Separate implementations check finite inequalities and examples. OpenAI Codex developed the proofs and checkers under the author&#x27;s direction. This preprint has not been peer reviewed. Source and exact verification data: https://github.com/alchemist2014/left-to-solve-research/tree/68c5daae55d31e7e8cfc3debbd1b886e6648f75f/additive/sidon-endpoints-and-reflections</p>
+<h2>Data</h2>
+<table>
+<tr><th>Check</th><th>Size</th></tr>
+<tr><td>anchored subsets in the two exhaustive runs</td><td>273,405 and 2,598,622</td></tr>
+<tr><td>anchored subsets checked by the difference-generated implementation</td><td>48,668</td></tr>
+<tr><td>zero-containing subsets of [0, 13] / set-step combinations</td><td>8,192 / 204,802</td></tr>
+<tr><td>core intersections / combined energy bounds</td><td>1,055,511 / 209,779</td></tr>
+</table>
+<p class="mut">The finite checks reported in the paper.</p>
 <h2>Access</h2>
 <ul class="plain">
 <li>Full text: <a href="manuscript.pdf">manuscript.pdf</a> (PDF, CC BY 4.0)</li>
@@ -60,12 +72,13 @@
 <tr><td>DOI</td><td><a href="https://doi.org/10.5281/zenodo.24751138">10.5281/zenodo.24751138</a></td></tr>
 <tr><td>Date</td><td>2026-12-02</td></tr>
 <tr><td>Subject</td><td>Additive Combinatorics</td></tr>
-<tr><td>Versions</td><td>1</td></tr>
+<tr><td>Versions</td><td>1.0.0</td></tr>
 <tr><td>OpenAlex citations</td><td>2</td></tr>
 <tr><td>Code repository</td><td>none linked</td></tr>
 </table>
 <h2>How to check</h2>
 <ul class="plain">
+<li><strong>This paper:</strong> Separate implementations check the finite inequalities and examples on the counts in the table.</li>
 <li>The PDF above is the full text; the proof or the argument is in the text.</li>
 <li>The Zenodo record <a href="https://doi.org/10.5281/zenodo.24751138">https://doi.org/10.5281/zenodo.24751138</a> keeps the version history and any deposited code or data.</li>
 <li>The <a href="https://alchemist2014.github.io/verification.html">Verification</a> page says which results in the corpus are machine-checked in Lean 4 and which rest on computation.</li>

@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Structure, radius and enumeration of exact modular subset sums with a dyadic chain — Jamar Johnson</title>
-<meta name="description" content="Preprint by Jamar Johnson: Structure, radius and enumeration of exact modular subset sums with a dyadic chain">
+<meta name="description" content="Exact sets with a signed doubling chain are classified and counted; at shifts 5 and 7 exactly three and seven classes qualify.">
 <link rel="canonical" href="https://alchemist2014.github.io/papers/structure-radius-and-enumeration-of-exact-modular-subset-sums/">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Structure, radius and enumeration of exact modular subset sums with a dyadic chain — Jamar Johnson">
-<meta property="og:description" content="Preprint by Jamar Johnson: Structure, radius and enumeration of exact modular subset sums with a dyadic chain">
+<meta property="og:description" content="Exact sets with a signed doubling chain are classified and counted; at shifts 5 and 7 exactly three and seven classes qualify.">
 <meta property="og:url" content="https://alchemist2014.github.io/papers/structure-radius-and-enumeration-of-exact-modular-subset-sums/">
 <meta name="author" content="Jamar Johnson">
 <meta name="citation_author" content="Jamar Johnson">
@@ -43,8 +43,20 @@
 <p class="crumbs"><a href="https://alchemist2014.github.io/">Home</a> / <a href="https://alchemist2014.github.io/papers/">Manuscripts</a> / Structure, radius and enumeration of exact modular subset su</p><h1>Structure, radius and enumeration of exact modular subset sums with a dyadic chain</h1>
 <p class="mut">Jamar Johnson · Independent researcher · 2026-12-02 · Preprint (Zenodo) · DOI <a href="https://doi.org/10.5281/zenodo.24753659">10.5281/zenodo.24753659</a></p>
 
+<h2>Plain summary</h2>
+<p>For every fixed positive odd shift and prescribed chain length h with 2^h greater than the shift, this paper classifies and asymptotically counts all sets of distinct modular subset sums containing a signed doubling chain of that length. A finite carry process computes the leading constant. For shifts five and seven exactly three and seven sign and dilation classes qualify for large n.</p>
+<p><strong>Main result.</strong> For every fixed odd shift and chain length h with 2^h &gt; t the paper classifies and asymptotically counts all exact sets containing a signed doubling chain of length h; at shifts five and seven exactly three and seven classes qualify for large n.</p>
 <h2>Abstract</h2>
 <p>For every fixed positive odd shift and prescribed chain length h with 2^h greater than the shift, the paper classifies and asymptotically counts all sets of distinct modular subset sums containing a signed doubling chain of that length. A finite carry process computes the leading constant. For shifts five and seven exactly three and seven sign and dilation classes, respectively, qualify for large n. The result also gives a strict one-third radius bound for sufficiently long chains. Findings about all such systems without a chain are outside this theorem. OpenAI Codex developed the arguments and computations under the author&#x27;s direction. The preprint has not been peer reviewed. Source and verification files: https://github.com/alchemist2014/left-to-solve-research/tree/d9c31cb764db46b15e24b21c8f602a5754c7ec36/additive/exact-modular-dyadic-chains</p>
+<h2>Data</h2>
+<table>
+<tr><th>Quantity</th><th>Value</th></tr>
+<tr><td>sign and dilation classes qualifying for large n at shifts 5 and 7</td><td>3 and 7</td></tr>
+<tr><td>exact sets in the unrestricted small enumeration / signed unit dilations</td><td>4,403 / 33,196</td></tr>
+<tr><td>scaled radius instances / labelled compressions</td><td>237,007 / 954</td></tr>
+<tr><td>carry words compared with direct subset sums</td><td>15,029</td></tr>
+</table>
+<p class="mut">Counts and checks reported in the paper.</p>
 <h2>Access</h2>
 <ul class="plain">
 <li>Full text: <a href="manuscript.pdf">manuscript.pdf</a> (PDF, CC BY 4.0)</li>
@@ -60,12 +72,13 @@
 <tr><td>DOI</td><td><a href="https://doi.org/10.5281/zenodo.24753659">10.5281/zenodo.24753659</a></td></tr>
 <tr><td>Date</td><td>2026-12-02</td></tr>
 <tr><td>Subject</td><td>Modular subset sum structure</td></tr>
-<tr><td>Versions</td><td>1</td></tr>
+<tr><td>Versions</td><td>1.0.0</td></tr>
 <tr><td>OpenAlex citations</td><td>0</td></tr>
 <tr><td>Code repository</td><td>none linked</td></tr>
 </table>
 <h2>How to check</h2>
 <ul class="plain">
+<li><strong>This paper:</strong> Four Python checkers with exact outputs are in the package; they checked the counts in the table and the carry words against direct subset sums.</li>
 <li>The PDF above is the full text; the proof or the argument is in the text.</li>
 <li>The Zenodo record <a href="https://doi.org/10.5281/zenodo.24753659">https://doi.org/10.5281/zenodo.24753659</a> keeps the version history and any deposited code or data.</li>
 <li>The <a href="https://alchemist2014.github.io/verification.html">Verification</a> page says which results in the corpus are machine-checked in Lean 4 and which rest on computation.</li>

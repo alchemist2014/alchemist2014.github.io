@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>A Walsh congruence for uniform pair sums in groups of exponent four — Jamar Johnson</title>
-<meta name="description" content="Preprint by Jamar Johnson: A Walsh congruence for uniform pair sums in groups of exponent four">
+<meta name="description" content="The full even-length spectrum of uniform pair sums on the sixth power of C4: r^4 with 32 | r or r = 16m, m = +-1 (mod 16).">
 <link rel="canonical" href="https://alchemist2014.github.io/papers/a-walsh-congruence-for-uniform-pair-sums-in-groups/">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="A Walsh congruence for uniform pair sums in groups of exponent four — Jamar Johnson">
-<meta property="og:description" content="Preprint by Jamar Johnson: A Walsh congruence for uniform pair sums in groups of exponent four">
+<meta property="og:description" content="The full even-length spectrum of uniform pair sums on the sixth power of C4: r^4 with 32 | r or r = 16m, m = +-1 (mod 16).">
 <meta property="og:url" content="https://alchemist2014.github.io/papers/a-walsh-congruence-for-uniform-pair-sums-in-groups/">
 <meta name="author" content="Jamar Johnson">
 <meta name="citation_author" content="Jamar Johnson">
@@ -44,8 +44,20 @@
 <p class="mut">Jamar Johnson · Independent researcher · 2026-12-03 · Preprint (Zenodo) · DOI <a href="https://doi.org/10.5281/zenodo.24779442">10.5281/zenodo.24779442</a></p>
 <p class="mut">Version 2.0.0 (2026-12-03)</p>
 
+<h2>Plain summary</h2>
+<p>Uniform strict pair sums on the sixth power of the cyclic group of order four. Version 2 gives the full positive even-length spectrum: a length occurs precisely when it equals r^4 and either 32 divides r, or r = 16m with m congruent to 1 or -1 modulo 16. The proof bounds the negative part of an integer self-convolution; the rank-five classification and the general Walsh congruence from version 1 are retained.</p>
+<p><strong>Main result.</strong> A length is a positive even length of a uniform strict pair sum on the sixth power of the cyclic group of order four precisely when it equals r^4 with 32 dividing r, or r = 16m with m = +-1 (mod 16).</p>
 <h2>Abstract</h2>
 <p>Version 2 gives the full positive even-length spectrum of uniform strict pair sums on the sixth power of the cyclic group of order four. A length occurs precisely when it equals r^4 and either 32 divides r, or r=16m with m congruent to 1 or -1 modulo 16. The proof bounds the negative part of an integer self-convolution. The rank-five classification and the general Walsh congruence from version 1 are retained. A new checker tests all 4096 group sums for five explicit positive instances, and a separate program enumerates the possible rank-six Walsh histograms. OpenAI Codex developed the arguments and implementations under the author’s direction. The preprint has not been peer reviewed. Source and verification files are at https://github.com/alchemist2014/left-to-solve-research/tree/ba01feceac3d9eade9ed667d57e7308eb76f09d4/additive/even-length-walsh-obstruction</p>
+<h2>Data</h2>
+<table>
+<tr><th>Check</th><th>Size</th></tr>
+<tr><td>signed integers B per odd residue class m mod 16 in the rank-five check</td><td>32 (|B| &lt;= 31, sum zero, sum of squares 32*31)</td></tr>
+<tr><td>residues modulo 16 surviving the coset budget</td><td>m = 1, 15 (mod 16)</td></tr>
+<tr><td>negative-part bound</td><td>2 * 6(4 + 6) = 120</td></tr>
+<tr><td>rank-six check</td><td>every candidate histogram of the 64 values of B</td></tr>
+</table>
+<p class="mut">The checks reported in version 2.</p>
 <h2>Access</h2>
 <ul class="plain">
 <li>Full text: <a href="manuscript.pdf">manuscript.pdf</a> (PDF, CC BY 4.0)</li>
@@ -61,12 +73,13 @@
 <tr><td>DOI</td><td><a href="https://doi.org/10.5281/zenodo.24779442">10.5281/zenodo.24779442</a></td></tr>
 <tr><td>Date</td><td>2026-12-03</td></tr>
 <tr><td>Subject</td><td>Additive Combinatorics</td></tr>
-<tr><td>Versions</td><td>1</td></tr>
+<tr><td>Versions</td><td>2.0.0</td></tr>
 <tr><td>OpenAlex citations</td><td>0</td></tr>
 <tr><td>Code repository</td><td>none linked</td></tr>
 </table>
 <h2>How to check</h2>
 <ul class="plain">
+<li><strong>This paper:</strong> The exact checker tests the rank-five conclusion directly: for each odd m mod 16 it enumerates the feasible moment states for 32 signed integers B of one residue class modulo four; only m = 1, 15 (mod 16) survive. For rank six a separate exact enumeration tests every candidate histogram of the 64 values of B.</li>
 <li>The PDF above is the full text; the proof or the argument is in the text.</li>
 <li>The Zenodo record <a href="https://doi.org/10.5281/zenodo.24779442">https://doi.org/10.5281/zenodo.24779442</a> keeps the version history and any deposited code or data.</li>
 <li>The <a href="https://alchemist2014.github.io/verification.html">Verification</a> page says which results in the corpus are machine-checked in Lean 4 and which rest on computation.</li>

@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The optimal coin radius for subset sums modulo a power of two plus one — Jamar Johnson</title>
-<meta name="description" content="Preprint by Jamar Johnson: The optimal coin radius for subset sums modulo a power of two plus one">
+<meta name="description" content="Exact algorithm for the minimum largest coin with distinct subset sums modulo 2^n+1; the radius limits are Thue-Morse constants.">
 <link rel="canonical" href="https://alchemist2014.github.io/papers/the-optimal-coin-radius-for-subset-sums-modulo-a/">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="The optimal coin radius for subset sums modulo a power of two plus one — Jamar Johnson">
-<meta property="og:description" content="Preprint by Jamar Johnson: The optimal coin radius for subset sums modulo a power of two plus one">
+<meta property="og:description" content="Exact algorithm for the minimum largest coin with distinct subset sums modulo 2^n+1; the radius limits are Thue-Morse constants.">
 <meta property="og:url" content="https://alchemist2014.github.io/papers/the-optimal-coin-radius-for-subset-sums-modulo-a/">
 <meta name="author" content="Jamar Johnson">
 <meta name="citation_author" content="Jamar Johnson">
@@ -43,8 +43,20 @@
 <p class="crumbs"><a href="https://alchemist2014.github.io/">Home</a> / <a href="https://alchemist2014.github.io/papers/">Manuscripts</a> / The optimal coin radius for subset sums modulo a power of tw</p><h1>The optimal coin radius for subset sums modulo a power of two plus one</h1>
 <p class="mut">Jamar Johnson · Independent researcher · 2026-12-02 · Preprint (Zenodo) · DOI <a href="https://doi.org/10.5281/zenodo.24758150">10.5281/zenodo.24758150</a></p>
 
+<h2>Plain summary</h2>
+<p>For n coins with distinct subset sums modulo 2^n + 1, the paper gives an exact algorithm for the minimum possible largest positive coin. The complete set of limits of the normalized radius along subsequences consists of the Thue-Morse constant and the iterated Thue-Morse substitutions of 5/12. At valuation five the first eligible orbit can have rank 2, 3, 5 or 7, and all four ranks occur.</p>
+<p><strong>Main result.</strong> For n coins with distinct subset sums modulo 2^n + 1 the paper gives an exact algorithm for the minimum possible largest positive coin; the limit points of the normalized radius are the Thue-Morse constant and the iterated Thue-Morse substitutions of 5/12.</p>
 <h2>Abstract</h2>
 <p>For n coins having distinct subset sums modulo 2^n+1, the paper gives an exact algorithm for the minimum possible largest positive coin. The complete set of limits along subsequences of the normalized radius consists of the Thue-Morse constant and the iterated Thue-Morse substitutions of 5/12. On each two-adic valuation class the unnormalized radius has a computable eventually periodic remainder. At valuation five the first eligible orbit can have rank 2, 3, 5 or 7, and all four ranks occur. OpenAI Codex developed the arguments and computations under the author&#x27;s direction. The preprint has not been peer reviewed. Source and verification files: https://github.com/alchemist2014/left-to-solve-research/tree/7bf892b2216ffa6b565dbb91b7dca396ec13eff5/additive/one-hole-radius-spectrum</p>
+<h2>Data</h2>
+<table>
+<tr><th>Check</th><th>Size</th></tr>
+<tr><td>ranks covered by the direct folded-orbit census</td><td>through 23</td></tr>
+<tr><td>even ranks compared by the lifted-segment checker</td><td>through 22</td></tr>
+<tr><td>word and lift cases / rational remainder values checked</td><td>1,932 / 12,285</td></tr>
+<tr><td>ranks possible for the first eligible orbit at valuation five</td><td>2, 3, 5, 7</td></tr>
+</table>
+<p class="mut">Checks reported in the paper.</p>
 <h2>Access</h2>
 <ul class="plain">
 <li>Full text: <a href="manuscript.pdf">manuscript.pdf</a> (PDF, CC BY 4.0)</li>
@@ -60,12 +72,13 @@
 <tr><td>DOI</td><td><a href="https://doi.org/10.5281/zenodo.24758150">10.5281/zenodo.24758150</a></td></tr>
 <tr><td>Date</td><td>2026-12-02</td></tr>
 <tr><td>Subject</td><td>Additive Combinatorics</td></tr>
-<tr><td>Versions</td><td>1</td></tr>
+<tr><td>Versions</td><td>1.0.0</td></tr>
 <tr><td>OpenAlex citations</td><td>0</td></tr>
 <tr><td>Code repository</td><td>none linked</td></tr>
 </table>
 <h2>How to check</h2>
 <ul class="plain">
+<li><strong>This paper:</strong> A direct folded-orbit census agrees with the exact solver at every rank through 23; another checker compares the complete lifted initial segment with all positive orbits for even ranks through 22.</li>
 <li>The PDF above is the full text; the proof or the argument is in the text.</li>
 <li>The Zenodo record <a href="https://doi.org/10.5281/zenodo.24758150">https://doi.org/10.5281/zenodo.24758150</a> keeps the version history and any deposited code or data.</li>
 <li>The <a href="https://alchemist2014.github.io/verification.html">Verification</a> page says which results in the corpus are machine-checked in Lean 4 and which rest on computation.</li>
