@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>An upper bound for the density of quasi-Sidon sets from autoconvolution | Jamar Johnson</title>
-<meta name="description" content="Quasi-Sidon sets: the upper density coefficient is at most 1.767767 (published bound) and 1.729675 (Tomar&#x27;s theorem).">
+<meta name="description" content="Quasi-Sidon sets: the upper density coefficient is at most 1.767767 (published bound) and 1.729674 (Tomar&#x27;s theorem).">
 <link rel="canonical" href="https://alchemist2014.github.io/papers/an-upper-bound-for-the-density-of-quasi-sidon/">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="An upper bound for the density of quasi-Sidon sets from autoconvolution | Jamar Johnson">
-<meta property="og:description" content="Quasi-Sidon sets: the upper density coefficient is at most 1.767767 (published bound) and 1.729675 (Tomar&#x27;s theorem).">
+<meta property="og:description" content="Quasi-Sidon sets: the upper density coefficient is at most 1.767767 (published bound) and 1.729674 (Tomar&#x27;s theorem).">
 <meta property="og:url" content="https://alchemist2014.github.io/papers/an-upper-bound-for-the-density-of-quasi-sidon/">
 <meta name="author" content="Jamar Johnson">
 <meta name="citation_author" content="Jamar Johnson">
@@ -44,8 +44,8 @@
 <p class="mut">Jamar Johnson · Independent researcher · 2026-12-02 · Preprint (Zenodo) · DOI <a href="https://doi.org/10.5281/zenodo.24760299">10.5281/zenodo.24760299</a></p>
 
 <h2>Plain summary</h2>
-<p>For quasi-Sidon sets of integers the paper improves the upper density coefficient in the question of Erdos and Freud. The published autoconvolution bound of Cloninger and Steinerberger yields 1.767767 rounded upward; the stronger external preprint theorem of Tomar yields 1.729675 rounded upward.</p>
-<p><strong>Main result.</strong> For quasi-Sidon sets the upper density coefficient is at most 1.767767 from the published Cloninger-Steinerberger bound and 1.729674 from Tomar&#x27;s preprint theorem, rounded upward.</p>
+<p>For quasi-Sidon sets of integers the paper improves the upper density coefficient in the question of Erdos and Freud. The published autoconvolution bound of Cloninger and Steinerberger yields 1.767767 rounded upward; the stronger external preprint theorem of Tomar yields 1.729674.</p>
+<p><strong>Main result.</strong> For quasi-Sidon sets the upper density coefficient is at most 1.767767 from the published Cloninger-Steinerberger bound and 1.729674 from Tomar&#x27;s preprint theorem.</p>
 <p><strong>The question in plain words.</strong> How dense can a quasi-Sidon set be? A set A in {1, ..., N} with n elements is quasi-Sidon when its sumset is nearly as large as possible, |A + A| = (1 + o(1)) n^2/2. Erdős and Freud asked for the constant c with n &lt;= (c + o(1)) sqrt(N) for such sets, equivalently for the coefficient in the upper bound on the density of quasi-Sidon sets.</p>
 <p><strong>Who asked it.</strong> P. Erdős and R. Freud (Erdős problem 840) <a href="https://www.erdosproblems.com/840">https://www.erdosproblems.com/840</a>. For quasi-Sidon sets D = o(n^2) this gives the upper coefficient 2/sqrt(C1) in the question of Erdős and Freud (Erdős problem 840).</p>
 <h2>Known values</h2>
@@ -56,7 +56,7 @@
 <tr><td>upper coefficient from Tomar&#x27;s C1 &gt;= 1337/1000</td><td>2/sqrt(1337/1000) = 1.729674</td><td>paper, abstract and Section 2</td></tr>
 <tr><td>Pikhurko&#x27;s earlier upper coefficient</td><td>1.863949</td><td>paper, Section 2</td></tr>
 </table>
-<p class="mut">The existing Data table on the page already gives the paper&#x27;s constants (1.767767 from the published Cloninger-Steinerberger bound, 1.729674 from Tomar&#x27;s preprint, and the remaining interval [1.15470, 1.72968]). For orientation the paper also records the lower coefficient 2/sqrt(3) = 1.154701 from the Erdős-Freud construction and Pikhurko&#x27;s upper coefficient 1.863949, and that kappa, the infimum of ||q*q||_inf over probability densities on [0,1], satisfies 1/2 &lt;= kappa &lt;= 1 with C1 = 2 kappa.</p>
+<p class="mut">The existing Data table on the page already gives the paper&#x27;s constants (1.767767 from the published Cloninger-Steinerberger bound, 1.729674 from Tomar&#x27;s preprint, and the remaining interval [1.15470, 1.72968]). For orientation the paper also records the lower coefficient 2/sqrt(3) = 1.154701 from the Erdős-Freud construction and Pikhurko&#x27;s upper coefficient 1.863949, and that kappa, the infimum of ||q*q||_inf over probability densities on [0,1], satisfies 1/2 &lt;= kappa &lt;= 1 with C1 = 2 kappa. The published abstract prints 1.729675; 2/sqrt(1.337) = 1.7296741, the value the paper&#x27;s own text uses.</p>
 <h2>A worked example</h2>
 <p>A = {1,2,3,4}: |A + A| = |{2,...,8}| = 7 while C(5,2) = 10, so the excess is D = 3. The unordered pair multiplicities are u_2=1, u_3=1, u_4=2, u_5=2, u_6=2, u_7=1, u_8=1, so sum_s (u_s - 1)_+ = 3 = D as the paper&#x27;s identity says, and with ordered counts r_s = 2u_s - 1_{s in 2A} (r_4 = r_6 = 3, r_5 = 4) the excess E_2 = sum_s (r_s - 2)_+ = 1 + 2 + 1 = 4 &lt;= 2D = 6 (equivalently E_2 = 2D - #{a in A : u_{2a} &gt;= 2} = 6 - 2 = 4). Corollary 2 then reads 4 &lt;= 2 sqrt(4/C1) + sqrt(2D) = 2 sqrt(4/(32/25)) + sqrt(6) = 3.535534 + 2.449490 = 5.985024, which holds. Verify: enumerate the 10 unordered pairs of A and tally the sums.</p>
 <h2>Abstract</h2>
@@ -65,7 +65,7 @@
 <table>
 <tr><th>Quantity</th><th>Value</th></tr>
 <tr><td>upper density coefficient from the Cloninger-Steinerberger bound (32/25)</td><td>1.767767, rounded upward</td></tr>
-<tr><td>from Tomar&#x27;s theorem (1337/1000)</td><td>1.729675, rounded upward</td></tr>
+<tr><td>from Tomar&#x27;s theorem (1337/1000)</td><td>1.729674</td></tr>
 <tr><td>remaining interval from the Erdos-Freud construction</td><td>[1.15470, 1.72968]</td></tr>
 </table>
 <p class="mut">Constants in the paper.</p>
