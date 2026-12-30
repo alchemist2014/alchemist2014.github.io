@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Classification, count and optimal radius for distinct subset sums modulo a power of two plus four — Jamar Johnson</title>
-<meta name="description" content="Preprint by Jamar Johnson: Classification, count and optimal radius for distinct subset sums modulo a power of two plus four">
+<meta name="description" content="Exact count and optimal radius for distinct subset sums modulo 2^n+4: R_n has three formulas by n mod 6.">
 <link rel="canonical" href="https://alchemist2014.github.io/papers/classification-count-and-optimal-radius-for-distinct-subset-sums/">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Classification, count and optimal radius for distinct subset sums modulo a power of two plus four — Jamar Johnson">
-<meta property="og:description" content="Preprint by Jamar Johnson: Classification, count and optimal radius for distinct subset sums modulo a power of two plus four">
+<meta property="og:description" content="Exact count and optimal radius for distinct subset sums modulo 2^n+4: R_n has three formulas by n mod 6.">
 <meta property="og:url" content="https://alchemist2014.github.io/papers/classification-count-and-optimal-radius-for-distinct-subset-sums/">
 <meta name="author" content="Jamar Johnson">
 <meta name="citation_author" content="Jamar Johnson">
@@ -43,8 +43,19 @@
 <p class="crumbs"><a href="https://alchemist2014.github.io/">Home</a> / <a href="https://alchemist2014.github.io/papers/">Manuscripts</a> / Classification, count and optimal radius for distinct subset</p><h1>Classification, count and optimal radius for distinct subset sums modulo a power of two plus four</h1>
 <p class="mut">Jamar Johnson · Independent researcher · 2026-12-02 · Preprint (Zenodo) · DOI <a href="https://doi.org/10.5281/zenodo.24756449">10.5281/zenodo.24756449</a></p>
 
+<h2>Plain summary</h2>
+<p>Residue sets with distinct subset sums modulo 2^n + 4. This preprint classifies all such sets for every rank n at least six and at rank four, gives an exact count, and determines the minimum possible largest centered residue. Apart from two lift families, two terminal constructions of Cambie, Gao, Kim and Liu exhaust the possibilities at those ranks; an exceptional example accounts for rank five. The optimal radius has three explicit formulas indexed by rank modulo six.</p>
+<p><strong>Main result.</strong> For n &gt;= 4 and exact residue sets modulo 2^n + 4 the optimal radius is R_n = 17P/48 + 4/3 (n even), 19P/48 + 4/3 (n odd, 3 does not divide n), and (77P + 512)/192 (n = 3 mod 6), with P = 2^n.</p>
 <h2>Abstract</h2>
 <p>For residue sets with distinct subset sums modulo 2^n+4, this preprint gives an unrestricted classification, exact count and minimum possible largest centered residue. Apart from two lift families, two terminal constructions of Cambie, Gao, Kim and Liu exhaust the possibilities at every rank n at least six and at rank four. Their exceptional example accounts for all remaining systems at rank five. The optimal radius has three explicit formulas indexed by the rank modulo six. OpenAI Codex developed the arguments and computations under the author&#x27;s direction. The preprint has not been peer reviewed. Source and verification files: https://github.com/alchemist2014/left-to-solve-research/tree/422b2287a01b654b89b8090aa9f20cce3569b479/additive/shift-four-classification</p>
+<h2>Data</h2>
+<table>
+<tr><th>Rank n</th><th>R_n</th></tr>
+<tr><td>n even</td><td>17P/48 + 4/3</td></tr>
+<tr><td>n odd and 3 does not divide n</td><td>19P/48 + 4/3</td></tr>
+<tr><td>n = 3 mod 6</td><td>(77P + 512)/192</td></tr>
+</table>
+<p class="mut">The three cases of the optimal radius.</p>
 <h2>Access</h2>
 <ul class="plain">
 <li>Full text: <a href="manuscript.pdf">manuscript.pdf</a> (PDF, CC BY 4.0)</li>
@@ -66,6 +77,7 @@
 </table>
 <h2>How to check</h2>
 <ul class="plain">
+<li><strong>This paper:</strong> The bundled enumeration gives counts 5, 18, 72, 480, 3456, 51200, 399872 for ranks one through seven; a separate signed-difference checker reproduces ranks four to seven and finds 6,454 binary-carry witnesses over 250 divisor instances through m = 36.</li>
 <li>The PDF above is the full text; the proof or the argument is in the text.</li>
 <li>The Zenodo record <a href="https://doi.org/10.5281/zenodo.24756449">https://doi.org/10.5281/zenodo.24756449</a> keeps the version history and any deposited code or data.</li>
 <li>The <a href="https://alchemist2014.github.io/verification.html">Verification</a> page says which results in the corpus are machine-checked in Lean 4 and which rest on computation.</li>

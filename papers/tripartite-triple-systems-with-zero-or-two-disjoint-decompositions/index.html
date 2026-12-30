@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tripartite triple systems with zero or two disjoint decompositions — Jamar Johnson</title>
-<meta name="description" content="Preprint by Jamar Johnson: Tripartite triple systems with zero or two disjoint decompositions">
+<meta name="description" content="Maximum triples with zero or two disjoint decompositions is n z(n,n); non-products reach 3n^2 - 4n + 2.">
 <link rel="canonical" href="https://alchemist2014.github.io/papers/tripartite-triple-systems-with-zero-or-two-disjoint-decompositions/">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Tripartite triple systems with zero or two disjoint decompositions — Jamar Johnson">
-<meta property="og:description" content="Preprint by Jamar Johnson: Tripartite triple systems with zero or two disjoint decompositions">
+<meta property="og:description" content="Maximum triples with zero or two disjoint decompositions is n z(n,n); non-products reach 3n^2 - 4n + 2.">
 <meta property="og:url" content="https://alchemist2014.github.io/papers/tripartite-triple-systems-with-zero-or-two-disjoint-decompositions/">
 <meta name="author" content="Jamar Johnson">
 <meta name="citation_author" content="Jamar Johnson">
@@ -43,8 +43,19 @@
 <p class="crumbs"><a href="https://alchemist2014.github.io/">Home</a> / <a href="https://alchemist2014.github.io/papers/">Manuscripts</a> / Tripartite triple systems with zero or two disjoint decompos</p><h1>Tripartite triple systems with zero or two disjoint decompositions</h1>
 <p class="mut">Jamar Johnson · Independent researcher · 2026-12-03 · Preprint (Zenodo) · DOI <a href="https://doi.org/10.5281/zenodo.24785633">10.5281/zenodo.24785633</a></p>
 
+<h2>Plain summary</h2>
+<p>Three parts of size n, and a family of triples. If every six-set has either zero or two ways to split into two disjoint triples, how many triples can the family have? The answer is n times z(n,n), where z is the bipartite four-cycle extremal number. For n at least four every maximizer is a full part times an extremal graph, and the best non-product family has 3n^2 - 4n + 2 triples. On parts of sizes 2, m and n with m, n at least two, even the weaker condition allowing up to two decompositions gives the maximum mn + m + n - 2.</p>
+<p><strong>Main result.</strong> The maximum number of triples is n * z(n,n); for n &gt;= 4 every maximizer is a full part times an extremal graph, the maximum among non-products is 3n^2 - 4n + 2, and on parts 2, m, n with m, n &gt;= 2 even the weaker condition allowing up to two decompositions gives the maximum mn + m + n - 2.</p>
 <h2>Abstract</h2>
 <p>For a tripartite family of triples on three equal parts of size n, suppose every six-set has zero or two unordered decompositions into two disjoint triples. The maximum number of triples is n times the bipartite four-cycle extremal number z(n,n). For n at least four every maximizer is a full part times an extremal graph, and the maximum among nonproducts is 3n squared minus 4n plus 2. On parts of sizes 2, m and n, even when one decomposition is allowed, the exact maximum is mn+m+n-2 for m,n at least two. All equality cases are classified. The second result is equivalently an extremal theorem for the three-uniform tight six-cycle in the specified host. The full proofs and five reproducible finite checks accompany the manuscript. OpenAI Codex developed the arguments and computations under the author&#x27;s direction. The preprint has not been peer reviewed. Source and verification files: https://github.com/alchemist2014/left-to-solve-research/tree/4992f2bffcf6ed6cd6d7c3ffc1cf7079e43c21f2/additive/tripartite-two-decompositions</p>
+<h2>Data</h2>
+<table>
+<tr><th>Host</th><th>Maximum number of triples</th></tr>
+<tr><td>three parts of size n, zero or two decompositions per six-set</td><td>n * z(n,n)</td></tr>
+<tr><td>same, non-product families (n &gt;= 4)</td><td>3n^2 - 4n + 2</td></tr>
+<tr><td>parts 2, m, n (m, n &gt;= 2), up to two decompositions allowed</td><td>mn + m + n - 2</td></tr>
+</table>
+<p class="mut">The maxima proved in the paper.</p>
 <h2>Access</h2>
 <ul class="plain">
 <li>Full text: <a href="manuscript.pdf">manuscript.pdf</a> (PDF, CC BY 4.0)</li>
@@ -66,6 +77,7 @@
 </table>
 <h2>How to check</h2>
 <ul class="plain">
+<li><strong>This paper:</strong> Independently implemented finite checks enumerate non-product label profiles, verify physical boxes through balanced size six, and exhaust all two-layer arrays up to interchange at (m, n) = (2,2), (2,3), (2,4), (3,3).</li>
 <li>The PDF above is the full text; the proof or the argument is in the text.</li>
 <li>The Zenodo record <a href="https://doi.org/10.5281/zenodo.24785633">https://doi.org/10.5281/zenodo.24785633</a> keeps the version history and any deposited code or data.</li>
 <li>The <a href="https://alchemist2014.github.io/verification.html">Verification</a> page says which results in the corpus are machine-checked in Lean 4 and which rest on computation.</li>

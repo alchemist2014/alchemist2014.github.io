@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Infrastructure verification under incomplete reporting: pooled audits, disaster triggers and fleet schedules — Jamar Johnson</title>
-<meta name="description" content="Preprint by Jamar Johnson: Infrastructure verification under incomplete reporting: pooled audits, disaster triggers and fleet schedules">
+<meta name="description" content="For a 24-site portfolio ten truthful pooled reports detect two flagged sites after one erasure; nine cannot.">
 <link rel="canonical" href="https://alchemist2014.github.io/papers/infrastructure-verification-under-incomplete-reporting-pooled-audits-d/">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Infrastructure verification under incomplete reporting: pooled audits, disaster triggers and fleet schedules — Jamar Johnson">
-<meta property="og:description" content="Preprint by Jamar Johnson: Infrastructure verification under incomplete reporting: pooled audits, disaster triggers and fleet schedules">
+<meta property="og:description" content="For a 24-site portfolio ten truthful pooled reports detect two flagged sites after one erasure; nine cannot.">
 <meta property="og:url" content="https://alchemist2014.github.io/papers/infrastructure-verification-under-incomplete-reporting-pooled-audits-d/">
 <meta name="author" content="Jamar Johnson">
 <meta name="citation_author" content="Jamar Johnson">
@@ -43,8 +43,20 @@
 <p class="crumbs"><a href="https://alchemist2014.github.io/">Home</a> / <a href="https://alchemist2014.github.io/papers/">Manuscripts</a> / Infrastructure verification under incomplete reporting: pool</p><h1>Infrastructure verification under incomplete reporting: pooled audits, disaster triggers and fleet schedules</h1>
 <p class="mut">Jamar Johnson · Independent researcher · 2026-12-01 · Preprint (Zenodo) · DOI <a href="https://doi.org/10.5281/zenodo.24723264">10.5281/zenodo.24723264</a></p>
 
+<h2>Plain summary</h2>
+<p>A 24-site portfolio is audited by pooled binary reports. This note shows that ten truthful pooled reports suffice to detect two or more flagged sites after one known erasure, and nine cannot. For a binary disaster trigger and a binary need assessment, the maximum conditional mutual information is attained by reporting agreement versus disagreement.</p>
+<p><strong>Main result.</strong> For a 24-site portfolio, ten truthful pooled binary reports suffice to detect two or more flagged sites after one known erasure, and nine cannot.</p>
 <h2>Abstract</h2>
 <p>For a 24-site portfolio, ten truthful pooled binary reports suffice to detect two or more flagged sites after one known erasure, and nine cannot suffice. For a binary disaster trigger and a binary need assessment, the maximum conditional mutual information is attained by reporting agreement versus disagreement. A regional companion covers periodic transit, charging, sensor budgets and reservoir releases. The archive contains two written notes, two exact checkers and a reporting matrix. The notes credit prior work, distinguish synthetic examples from regional observations, and have not been peer reviewed. The author directed the project. OpenAI Codex developed the analyses, drafts and checks. Browser Use assisted with source searches. Source and verification: https://github.com/alchemist2014/left-to-solve-research/tree/1320a21044c09f4db25d99c17a99000f985484e3/programmes/development-verification</p>
+<h2>Data</h2>
+<table>
+<tr><th>Quantity</th><th>Value</th></tr>
+<tr><td>sites in the portfolio</td><td>24</td></tr>
+<tr><td>truthful pooled reports that suffice after one known erasure</td><td>10</td></tr>
+<tr><td>reports that cannot suffice</td><td>9</td></tr>
+<tr><td>necessary condition for each ordered pair of sites</td><td>|C_i \ C_j| &gt;= 2</td></tr>
+</table>
+<p class="mut">The counts in the paper.</p>
 <h2>Access</h2>
 <ul class="plain">
 <li>Full text: <a href="manuscript.pdf">manuscript.pdf</a> (PDF, CC BY 4.0)</li>
@@ -66,6 +78,7 @@
 </table>
 <h2>How to check</h2>
 <ul class="plain">
+<li><strong>This paper:</strong> A reproducible assignment and an exhaustively checked decoder for the infrastructure example are given in the archive; the lower bound |C_i \ C_j| &gt;= 2 is a short written proof.</li>
 <li>The PDF above is the full text; the proof or the argument is in the text.</li>
 <li>The Zenodo record <a href="https://doi.org/10.5281/zenodo.24723264">https://doi.org/10.5281/zenodo.24723264</a> keeps the version history and any deposited code or data.</li>
 <li>The <a href="https://alchemist2014.github.io/verification.html">Verification</a> page says which results in the corpus are machine-checked in Lean 4 and which rest on computation.</li>

@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Uniform pair sums of multisets on finite abelian groups — Jamar Johnson</title>
-<meta name="description" content="Preprint by Jamar Johnson: Uniform pair sums of multisets on finite abelian groups">
+<meta name="description" content="Uniform pair-sum profiles on finite abelian groups: uniqueness up to translation at each admissible odd length on a 2-group.">
 <link rel="canonical" href="https://alchemist2014.github.io/papers/uniform-pair-sums-of-multisets-on-finite-abelian-groups/">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Uniform pair sums of multisets on finite abelian groups — Jamar Johnson">
-<meta property="og:description" content="Preprint by Jamar Johnson: Uniform pair sums of multisets on finite abelian groups">
+<meta property="og:description" content="Uniform pair-sum profiles on finite abelian groups: uniqueness up to translation at each admissible odd length on a 2-group.">
 <meta property="og:url" content="https://alchemist2014.github.io/papers/uniform-pair-sums-of-multisets-on-finite-abelian-groups/">
 <meta name="author" content="Jamar Johnson">
 <meta name="citation_author" content="Jamar Johnson">
@@ -43,8 +43,22 @@
 <p class="crumbs"><a href="https://alchemist2014.github.io/">Home</a> / <a href="https://alchemist2014.github.io/papers/">Manuscripts</a> / Uniform pair sums of multisets on finite abelian groups</p><h1>Uniform pair sums of multisets on finite abelian groups</h1>
 <p class="mut">Jamar Johnson · Independent researcher · 2026-12-03 · Preprint (Zenodo) · DOI <a href="https://doi.org/10.5281/zenodo.24777650">10.5281/zenodo.24777650</a></p>
 
+<h2>Plain summary</h2>
+<p>Chung, Folkman and Graham classified sum sequences on cyclic groups. This paper describes the multiplicity profiles on arbitrary finite abelian groups under the two conventions for unordered pairs of indices. It proves uniqueness up to translation at each admissible odd length on a 2-group and gives an explicit classification for sequences with distinct entries.</p>
+<p><strong>Main result.</strong> The paper classifies uniform-pair-sum multiplicity profiles on finite abelian groups: uniqueness up to translation at each admissible odd length on a 2-group, and an explicit classification for sequences with distinct entries.</p>
 <h2>Abstract</h2>
 <p>Chung, Folkman and Graham classified sum sequences on cyclic groups. This paper describes the multiplicity profiles on arbitrary finite abelian groups under the two conventions for unordered pairs of indices. It proves uniqueness up to translation at each admissible odd length on a 2-group and gives an explicit classification for sequences with distinct entries. The latter consists of the full odd group and two families determined by the orders of the odd component and the elementary abelian 2-component. Written proofs are accompanied by four exact finite checks. OpenAI Codex developed the arguments and computations under the author&#x27;s direction. The preprint has not been peer reviewed. Source and verification files: https://github.com/alchemist2014/left-to-solve-research/tree/80115194da0cf84529ffee981bb4b055891274ca/additive/abelian-sum-sequences</p>
+<h2>Data</h2>
+<table>
+<tr><th>Group</th><th>Entry cap</th><th>Vectors checked</th></tr>
+<tr><td>C2 x C2</td><td>4</td><td>625</td></tr>
+<tr><td>C2^3</td><td>2</td><td>6,561</td></tr>
+<tr><td>C2 x C4</td><td>2</td><td>6,561</td></tr>
+<tr><td>C4 x C4</td><td>1</td><td>65,536</td></tr>
+<tr><td>C2 x C8</td><td>1</td><td>65,536</td></tr>
+<tr><td>C8</td><td>2</td><td>6,561</td></tr>
+</table>
+<p class="mut">Table 1 of the paper: exhaustive checks of both directions for distinct indices.</p>
 <h2>Access</h2>
 <ul class="plain">
 <li>Full text: <a href="manuscript.pdf">manuscript.pdf</a> (PDF, CC BY 4.0)</li>
@@ -66,6 +80,7 @@
 </table>
 <h2>How to check</h2>
 <ul class="plain">
+<li><strong>This paper:</strong> A direct count of pairs checked every multiplicity vector up to the caps in Table 1; an independent program exhausted all multisets at every positive length through 16 on C2, C4, C4 x C2 and C8, through 12 on C2 x C2 and C2 x C2 x C3, through 9 on C2^3 and through 14 on C6.</li>
 <li>The PDF above is the full text; the proof or the argument is in the text.</li>
 <li>The Zenodo record <a href="https://doi.org/10.5281/zenodo.24777650">https://doi.org/10.5281/zenodo.24777650</a> keeps the version history and any deposited code or data.</li>
 <li>The <a href="https://alchemist2014.github.io/verification.html">Verification</a> page says which results in the corpus are machine-checked in Lean 4 and which rest on computation.</li>

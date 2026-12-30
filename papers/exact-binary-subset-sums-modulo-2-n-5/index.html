@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Exact binary subset sums modulo 2^n+5 — Jamar Johnson</title>
-<meta name="description" content="Preprint by Jamar Johnson: Exact binary subset sums modulo 2^n+5">
+<meta name="description" content="For large n exactly 3 * 2^(n-1) * phi(2^n+5) sets have distinct subset sums modulo 2^n+5, in three classes.">
 <link rel="canonical" href="https://alchemist2014.github.io/papers/exact-binary-subset-sums-modulo-2-n-5/">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Exact binary subset sums modulo 2^n+5 — Jamar Johnson">
-<meta property="og:description" content="Preprint by Jamar Johnson: Exact binary subset sums modulo 2^n+5">
+<meta property="og:description" content="For large n exactly 3 * 2^(n-1) * phi(2^n+5) sets have distinct subset sums modulo 2^n+5, in three classes.">
 <meta property="og:url" content="https://alchemist2014.github.io/papers/exact-binary-subset-sums-modulo-2-n-5/">
 <meta name="author" content="Jamar Johnson">
 <meta name="citation_author" content="Jamar Johnson">
@@ -43,8 +43,19 @@
 <p class="crumbs"><a href="https://alchemist2014.github.io/">Home</a> / <a href="https://alchemist2014.github.io/papers/">Manuscripts</a> / Exact binary subset sums modulo 2^n+5</p><h1>Exact binary subset sums modulo 2^n+5</h1>
 <p class="mut">Jamar Johnson · Independent researcher · 2026-12-02 · Preprint (Zenodo) · DOI <a href="https://doi.org/10.5281/zenodo.24753737">10.5281/zenodo.24753737</a></p>
 
+<h2>Plain summary</h2>
+<p>For every sufficiently large n each n-element set with distinct subset sums modulo 2^n + 5 belongs to one of three signed unit-dilation classes constructed by Cambie, Gao, Kim and Liu. The number of such residue subsets is exactly 3 times 2^(n-1) times the Euler totient of the modulus, and every such system has a coin of centered magnitude at least one third of the modulus.</p>
+<p><strong>Main result.</strong> For every sufficiently large n every exact n-element set modulo 2^n + 5 is in one of three signed unit-dilation classes; the count is 3 * 2^(n-1) * phi(2^n + 5), and every system has a coin of centered magnitude at least N/3.</p>
 <h2>Abstract</h2>
 <p>For every sufficiently large n, each n-element set with distinct subset sums modulo 2^n+5 belongs to one of three signed unit-dilation classes constructed by Cambie, Gao, Kim and Liu. The number of such residue subsets is exactly 3 times 2^(n-1) times the Euler totient of the modulus. Every such system has a coin of centered magnitude at least one third of the modulus. The proof classifies the five missing residues. Its compactness argument gives no explicit starting n. OpenAI Codex developed the arguments and computations under the author&#x27;s direction. The preprint has not been peer reviewed. Source and verification files: https://github.com/alchemist2014/left-to-solve-research/tree/5ced8f31c7ca50aca713d89380aaacdcd0cff988/additive/five-hole-classification</p>
+<h2>Data</h2>
+<table>
+<tr><th>Quantity</th><th>Value</th></tr>
+<tr><td>exact n-element sets modulo 2^n + 5</td><td>3 * 2^(n-1) * phi(2^n + 5)</td></tr>
+<tr><td>ranks covered by the finite-field checker</td><td>3 &lt;= n &lt;= 14</td></tr>
+<tr><td>lower bound on the largest centered coin</td><td>N/3</td></tr>
+</table>
+<p class="mut">The count and the finite verification.</p>
 <h2>Access</h2>
 <ul class="plain">
 <li>Full text: <a href="manuscript.pdf">manuscript.pdf</a> (PDF, CC BY 4.0)</li>
@@ -66,6 +77,7 @@
 </table>
 <h2>How to check</h2>
 <ul class="plain">
+<li><strong>This paper:</strong> An exact finite-field checker tested all normalized centered candidate hole profiles for 3 &lt;= n &lt;= 14 using two primes p = 1 (mod N).</li>
 <li>The PDF above is the full text; the proof or the argument is in the text.</li>
 <li>The Zenodo record <a href="https://doi.org/10.5281/zenodo.24753737">https://doi.org/10.5281/zenodo.24753737</a> keeps the version history and any deposited code or data.</li>
 <li>The <a href="https://alchemist2014.github.io/verification.html">Verification</a> page says which results in the corpus are machine-checked in Lean 4 and which rest on computation.</li>

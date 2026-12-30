@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>When the most accurate infrastructure audit never reports two failures — Jamar Johnson</title>
-<meta name="description" content="Preprint by Jamar Johnson: When the most accurate infrastructure audit never reports two failures">
+<meta name="description" content="Exact optimal full-recovery probability for noisy site audits: every optimal decoder reports at most one flag.">
 <link rel="canonical" href="https://alchemist2014.github.io/papers/when-the-most-accurate-infrastructure-audit-never-reports-two/">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="When the most accurate infrastructure audit never reports two failures — Jamar Johnson">
-<meta property="og:description" content="Preprint by Jamar Johnson: When the most accurate infrastructure audit never reports two failures">
+<meta property="og:description" content="Exact optimal full-recovery probability for noisy site audits: every optimal decoder reports at most one flag.">
 <meta property="og:url" content="https://alchemist2014.github.io/papers/when-the-most-accurate-infrastructure-audit-never-reports-two/">
 <meta name="author" content="Jamar Johnson">
 <meta name="citation_author" content="Jamar Johnson">
@@ -43,8 +43,19 @@
 <p class="crumbs"><a href="https://alchemist2014.github.io/">Home</a> / <a href="https://alchemist2014.github.io/papers/">Manuscripts</a> / When the most accurate infrastructure audit never reports tw</p><h1>When the most accurate infrastructure audit never reports two failures</h1>
 <p class="mut">Jamar Johnson · Independent researcher · 2026-12-01 · Preprint (Zenodo) · DOI <a href="https://doi.org/10.5281/zenodo.24723713">10.5281/zenodo.24723713</a></p>
 
+<h2>Plain summary</h2>
+<p>Sites each have a binary flag and reports can err independently. Under a fixed report budget this note gives the exact optimal probability of recovering every flag when every nonzero report pattern can be assigned a distinct site. Every optimal decoder then reports at most one flag. A second theorem gives the largest attainable worst-site identification probability among full-recovery optima.</p>
+<p><strong>Main result.</strong> For iid site flags and independent binary report errors, the exact optimal full-recovery probability is given when every nonzero report pattern can be assigned a distinct site, and every optimal decoder reports at most one flag.</p>
 <h2>Abstract</h2>
 <p>For iid site flags and independent binary report errors, this note gives the exact optimal full-recovery probability when every nonzero report pattern can be assigned a distinct site. Every optimal decoder then reports at most one flag. A second theorem gives the largest attainable worst-site identification probability among full-recovery optima. Exhaustive computation checks both formulas on 3,546 designs. Portfolio sizes are taken from electrification projects in Nigeria and the Dominican Republic. All numerical rates are synthetic. The work has not been peer reviewed. The author directed the project. OpenAI Codex developed the proofs and wrote the checks. Browser Use assisted with source searches. Proof and verification: https://github.com/alchemist2014/left-to-solve-research/tree/d7bb7d9170dc5f416856898598f5b93c23603213/programmes/noisy-site-audits</p>
+<h2>Data</h2>
+<table>
+<tr><th>Check</th><th>Size</th></tr>
+<tr><td>designs on which both formulas were verified</td><td>3,546</td></tr>
+<tr><td>design/parameter combinations</td><td>5,256</td></tr>
+<tr><td>largest check</td><td>every seven-site, three-report design up to site relabelling at one prior/noise pair</td></tr>
+</table>
+<p class="mut">The checks reported in the paper.</p>
 <h2>Access</h2>
 <ul class="plain">
 <li>Full text: <a href="manuscript.pdf">manuscript.pdf</a> (PDF, CC BY 4.0)</li>
@@ -66,6 +77,7 @@
 </table>
 <h2>How to check</h2>
 <ul class="plain">
+<li><strong>This paper:</strong> The checker enumerates all test matrices up to permutation of sites and uses integer arithmetic; it verifies both formulas on the counts in the table.</li>
 <li>The PDF above is the full text; the proof or the argument is in the text.</li>
 <li>The Zenodo record <a href="https://doi.org/10.5281/zenodo.24723713">https://doi.org/10.5281/zenodo.24723713</a> keeps the version history and any deposited code or data.</li>
 <li>The <a href="https://alchemist2014.github.io/verification.html">Verification</a> page says which results in the corpus are machine-checked in Lean 4 and which rest on computation.</li>
