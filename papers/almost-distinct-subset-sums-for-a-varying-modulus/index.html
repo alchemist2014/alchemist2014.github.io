@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Almost-distinct subset sums for a varying modulus — Jamar Johnson</title>
-<meta name="description" content="Preprint by Jamar Johnson: Almost-distinct subset sums for a varying modulus">
+<meta name="description" content="For every modulus N &gt;= 2^n, n coins with largest at most (2/pi) N sqrt(h/n) leave at least (1-exp(-h))P subsets uniquely summed.">
 <link rel="canonical" href="https://alchemist2014.github.io/papers/almost-distinct-subset-sums-for-a-varying-modulus/">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Almost-distinct subset sums for a varying modulus — Jamar Johnson">
-<meta property="og:description" content="Preprint by Jamar Johnson: Almost-distinct subset sums for a varying modulus">
+<meta property="og:description" content="For every modulus N &gt;= 2^n, n coins with largest at most (2/pi) N sqrt(h/n) leave at least (1-exp(-h))P subsets uniquely summed.">
 <meta property="og:url" content="https://alchemist2014.github.io/papers/almost-distinct-subset-sums-for-a-varying-modulus/">
 <meta name="author" content="Jamar Johnson">
 <meta name="citation_author" content="Jamar Johnson">
@@ -43,8 +43,19 @@
 <p class="crumbs"><a href="https://alchemist2014.github.io/">Home</a> / <a href="https://alchemist2014.github.io/papers/">Manuscripts</a> / Almost-distinct subset sums for a varying modulus</p><h1>Almost-distinct subset sums for a varying modulus</h1>
 <p class="mut">Jamar Johnson · Independent researcher · 2026-12-02 · Preprint (Zenodo) · DOI <a href="https://doi.org/10.5281/zenodo.24760890">10.5281/zenodo.24760890</a></p>
 
+<h2>Plain summary</h2>
+<p>For P = 2^n and every modulus N at least P, this paper constructs n distinct positive coins with largest value at most (2/pi + o(1)) N sqrt(h/n) such that at least (1 - exp(-h))P subsets have unique sums. For every modulus N at least 2^2048 the finite certificate gives 2,048 distinct positive coins with the largest at most 5.2631579 percent of N.</p>
+<p><strong>Main result.</strong> For h -&gt; infinity with h = o(n) and every modulus N &gt;= 2^n there are n distinct positive coins with largest value at most (2/pi + o(1)) N sqrt(h/n) and at least (1 - exp(-h))P subsets having unique sums.</p>
 <h2>Abstract</h2>
 <p>For P=2^n and every modulus N at least P, this paper constructs n distinct positive coins with largest value at most (2/pi+o(1)) N sqrt(h/n) such that at least (1-exp(-h))P subsets have unique sums. The bound holds whenever h tends to infinity and h=o(n). More generally, if N/P stays bounded below, a shortfall d=max(P-N,0) adds at most d to the occupied-residue loss and 2d to the singleton loss, beyond the allowed exp(-h)P. A converse explains the factor two for integer encodings in an interval of at most 2N consecutive positions. For every modulus N at least 2^2048, the finite certificate gives 2,048 distinct positive coins with the largest at most 5.2631579 percent of N and at least 99.9999644982 percent of subsets having uniquely represented sums. The certificate gives a verified guarantee. The optimal leading constant near N=P remains open. OpenAI Codex developed the arguments and computations under the author&#x27;s direction. The preprint has not been peer reviewed. Source and verification files: https://github.com/alchemist2014/left-to-solve-research/tree/3dd65c991f6a668ee00ce0f1c7dd7305f03c1af4/additive/modulus-uniform-subset-coverage</p>
+<h2>Data</h2>
+<table>
+<tr><th>Quantity</th><th>Value</th></tr>
+<tr><td>coins in the certificate for every N &gt;= 2^2048</td><td>2,048</td></tr>
+<tr><td>largest coin as a fraction of N</td><td>at most 0.052631579</td></tr>
+<tr><td>singleton fraction</td><td>at least 1 - 0.000000355018</td></tr>
+</table>
+<p class="mut">The finite certificate in the paper.</p>
 <h2>Access</h2>
 <ul class="plain">
 <li>Full text: <a href="manuscript.pdf">manuscript.pdf</a> (PDF, CC BY 4.0)</li>
@@ -66,6 +77,7 @@
 </table>
 <h2>How to check</h2>
 <ul class="plain">
+<li><strong>This paper:</strong> The certificate gives a verified guarantee for every modulus N &gt;= 2^2048.</li>
 <li>The PDF above is the full text; the proof or the argument is in the text.</li>
 <li>The Zenodo record <a href="https://doi.org/10.5281/zenodo.24760890">https://doi.org/10.5281/zenodo.24760890</a> keeps the version history and any deposited code or data.</li>
 <li>The <a href="https://alchemist2014.github.io/verification.html">Verification</a> page says which results in the corpus are machine-checked in Lean 4 and which rest on computation.</li>

@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sharp decay of a binary carry and smaller coins for almost-distinct modular subset sums — Jamar Johnson</title>
-<meta name="description" content="Preprint by Jamar Johnson: Sharp decay of a binary carry and smaller coins for almost-distinct modular subset sums">
+<meta name="description" content="Coins modulo 2^n+1: at least (1-exp(-h))2^n subsets have unique sums with largest coin at most (2/pi) N sqrt(h/n).">
 <link rel="canonical" href="https://alchemist2014.github.io/papers/sharp-decay-of-a-binary-carry-and-smaller-coins/">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Sharp decay of a binary carry and smaller coins for almost-distinct modular subset sums — Jamar Johnson">
-<meta property="og:description" content="Preprint by Jamar Johnson: Sharp decay of a binary carry and smaller coins for almost-distinct modular subset sums">
+<meta property="og:description" content="Coins modulo 2^n+1: at least (1-exp(-h))2^n subsets have unique sums with largest coin at most (2/pi) N sqrt(h/n).">
 <meta property="og:url" content="https://alchemist2014.github.io/papers/sharp-decay-of-a-binary-carry-and-smaller-coins/">
 <meta name="author" content="Jamar Johnson">
 <meta name="citation_author" content="Jamar Johnson">
@@ -44,8 +44,20 @@
 <p class="mut">Jamar Johnson · Independent researcher · 2026-12-02 · Preprint (Zenodo) · DOI <a href="https://doi.org/10.5281/zenodo.24751405">10.5281/zenodo.24751405</a></p>
 <p class="mut">Version 2.0.0 (2026-12-02)</p>
 
+<h2>Plain summary</h2>
+<p>Version 2 gives a uniform upper bound for every loss exponent h with h tending to infinity and h = o(n). For n positive distinct coins modulo N = 2^n + 1 it constructs lists on which at least (1 - exp(-h))2^n subsets have unique sums and the largest coin is at most (2/pi + o(1)) N sqrt(h/n). At loss n^(-A) the upper constant is 2 sqrt(A)/pi.</p>
+<p><strong>Main result.</strong> For n distinct positive coins modulo N = 2^n + 1 there are lists with at least (1 - exp(-h))2^n subsets having unique sums and largest coin at most (2/pi + o(1)) N sqrt(h/n); at loss n^(-A) the upper constant is 2 sqrt(A)/pi.</p>
 <h2>Abstract</h2>
 <p>Version 2 gives a uniform upper bound for every loss exponent h=h(n) with h tending to infinity and h=o(n). For n positive distinct coins modulo N=2^n+1, it constructs lists on which at least (1-exp(-h))2^n subsets have unique sums and the largest coin is at most (2/pi+o(1)) N sqrt(h/n). In particular, at loss n^(-A) the upper constant is 2 sqrt(A)/pi for every fixed A&gt;0. A terminal block of random coefficient choices permits conditioning on the high input bits and summing endpoint probabilities uniformly. For a fixed positive fraction of uniquely represented subsets below full coverage, the paper also obtains the scale N/sqrt(n). The lower constant sqrt(2)/pi and upper constant 2/pi for vanishing losses leave the optimal constant open. OpenAI Codex developed and verified the mathematics and programs under the author&#x27;s direction. The preprint has not been peer reviewed. Source and verification files: https://github.com/alchemist2014/left-to-solve-research/tree/14e1b817d584146d0a9425c9152795f84349e0b0/additive/modular-carry-spectrum</p>
+<h2>Data</h2>
+<table>
+<tr><th>Check</th><th>Size</th></tr>
+<tr><td>odd states with a positive duration-weighted upper potential</td><td>10,856 across eight small moduli</td></tr>
+<tr><td>odd states / even states tested by the second checker</td><td>39,908 / 39,504</td></tr>
+<tr><td>moduli</td><td>ten</td></tr>
+<tr><td>lower and upper constants for vanishing losses</td><td>sqrt(2)/pi and 2/pi</td></tr>
+</table>
+<p class="mut">The checks reported in the paper.</p>
 <h2>Access</h2>
 <ul class="plain">
 <li>Full text: <a href="manuscript.pdf">manuscript.pdf</a> (PDF, CC BY 4.0)</li>
@@ -67,6 +79,7 @@
 </table>
 <h2>How to check</h2>
 <ul class="plain">
+<li><strong>This paper:</strong> An exhaustive checker confirmed a positive duration-weighted upper potential at 10,856 odd states across eight small moduli; a second checker tested rational recurrence profiles across ten moduli.</li>
 <li>The PDF above is the full text; the proof or the argument is in the text.</li>
 <li>The Zenodo record <a href="https://doi.org/10.5281/zenodo.24751405">https://doi.org/10.5281/zenodo.24751405</a> keeps the version history and any deposited code or data.</li>
 <li>The <a href="https://alchemist2014.github.io/verification.html">Verification</a> page says which results in the corpus are machine-checked in Lean 4 and which rest on computation.</li>

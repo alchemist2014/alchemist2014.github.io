@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sums with one or three representations among binary integers of weight at most two — Jamar Johnson</title>
-<meta name="description" content="Preprint by Jamar Johnson: Sums with one or three representations among binary integers of weight at most two">
+<meta name="description" content="Binary weight at most two: multiplicity at most three forces infinitely many unique pair sums; multiplicity four is possible.">
 <link rel="canonical" href="https://alchemist2014.github.io/papers/sums-with-one-or-three-representations-among-binary-integers/">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Sums with one or three representations among binary integers of weight at most two — Jamar Johnson">
-<meta property="og:description" content="Preprint by Jamar Johnson: Sums with one or three representations among binary integers of weight at most two">
+<meta property="og:description" content="Binary weight at most two: multiplicity at most three forces infinitely many unique pair sums; multiplicity four is possible.">
 <meta property="og:url" content="https://alchemist2014.github.io/papers/sums-with-one-or-three-representations-among-binary-integers/">
 <meta name="author" content="Jamar Johnson">
 <meta name="citation_author" content="Jamar Johnson">
@@ -44,8 +44,19 @@
 <p class="mut">Jamar Johnson · Independent researcher · 2026-12-03 · Preprint (Zenodo) · DOI <a href="https://doi.org/10.5281/zenodo.24780516">10.5281/zenodo.24780516</a></p>
 <p class="mut">Version 2.0.0 (2026-12-03)</p>
 
+<h2>Plain summary</h2>
+<p>Take subsets of the integers with binary weight at most two. Eventual multiplicity at most three forces infinitely many unique pair sums. An explicitly constructed subset has maximum multiplicity four and only two unique sums. The same result holds for sets lying, apart from finitely many exceptions, in an affine image of this support.</p>
+<p><strong>Main result.</strong> Eventual multiplicity at most three in an arbitrary subset of binary weight at most two forces infinitely many uniquely represented pair sums; multiplicity four is possible with only two unique sums.</p>
 <h2>Abstract</h2>
 <p>This revised preprint determines the sharp threshold for unique unordered pair sums in arbitrary subsets of binary weight at most two. Eventual multiplicity at most three forces infinitely many unique sums. An explicitly constructed subset has maximum multiplicity four and only two unique sums. The proof treats the binary graph on exponent positions, rules out both finite and infinite collections of vertex classes, and handles arbitrary low positions. The same result holds for sets of integers lying, apart from finitely many exceptions, in an affine image of this support. The unrestricted question of Sárközy remains open. The earlier uncapped one-or-three theorem, full-support example, and all original verification files are included. OpenAI Codex developed the arguments and implementations under the author’s direction. The preprint has not been peer reviewed. Source and verification files are at https://github.com/alchemist2014/left-to-solve-research/tree/ee503846a37de7e66762b3ffce38df73f2b186bc/additive/binary-two-digit-unique-sums</p>
+<h2>Data</h2>
+<table>
+<tr><th>Check</th><th>Size</th></tr>
+<tr><td>choices of edges and single powers on five positions</td><td>32,768 (327,680 three-bit and 163,840 four-bit counts)</td></tr>
+<tr><td>graphs on six vertices / admissible edge pivots</td><td>32,768 / 3,840</td></tr>
+<tr><td>homogeneous triples / zero-transition witnesses (independent implementation)</td><td>26,880 / 23,040</td></tr>
+</table>
+<p class="mut">Finite checks reported in the paper.</p>
 <h2>Access</h2>
 <ul class="plain">
 <li>Full text: <a href="manuscript.pdf">manuscript.pdf</a> (PDF, CC BY 4.0)</li>
@@ -67,6 +78,7 @@
 </table>
 <h2>How to check</h2>
 <ul class="plain">
+<li><strong>This paper:</strong> Exact enumeration checks all 32,768 choices on five positions and 32,768 graphs on six vertices; an independent implementation verifies 26,880 triples.</li>
 <li>The PDF above is the full text; the proof or the argument is in the text.</li>
 <li>The Zenodo record <a href="https://doi.org/10.5281/zenodo.24780516">https://doi.org/10.5281/zenodo.24780516</a> keeps the version history and any deposited code or data.</li>
 <li>The <a href="https://alchemist2014.github.io/verification.html">Verification</a> page says which results in the corpus are machine-checked in Lean 4 and which rest on computation.</li>

@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Quadratic phases and the zeros of high derivatives in Erdős problem 906 — Jamar Johnson</title>
-<meta name="description" content="Preprint by Jamar Johnson: Quadratic phases and the zeros of high derivatives in Erdős problem 906">
+<meta name="description" content="An explicit entire function has a zero of every sufficiently high derivative in every open disk (Erdos problem 906).">
 <link rel="canonical" href="https://alchemist2014.github.io/papers/quadratic-phases-and-the-zeros-of-high-derivatives-in/">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Quadratic phases and the zeros of high derivatives in Erdős problem 906 — Jamar Johnson">
-<meta property="og:description" content="Preprint by Jamar Johnson: Quadratic phases and the zeros of high derivatives in Erdős problem 906">
+<meta property="og:description" content="An explicit entire function has a zero of every sufficiently high derivative in every open disk (Erdos problem 906).">
 <meta property="og:url" content="https://alchemist2014.github.io/papers/quadratic-phases-and-the-zeros-of-high-derivatives-in/">
 <meta name="author" content="Jamar Johnson">
 <meta name="citation_author" content="Jamar Johnson">
@@ -43,8 +43,20 @@
 <p class="crumbs"><a href="https://alchemist2014.github.io/">Home</a> / <a href="https://alchemist2014.github.io/papers/">Manuscripts</a> / Quadratic phases and the zeros of high derivatives in Erdős </p><h1>Quadratic phases and the zeros of high derivatives in Erdős problem 906</h1>
 <p class="mut">Jamar Johnson · Independent researcher · 2026-12-12 · Preprint (Zenodo) · DOI <a href="https://doi.org/10.5281/zenodo.25123476">10.5281/zenodo.25123476</a></p>
 
+<h2>Plain summary</h2>
+<p>A deterministic entire function with coefficients exp(pi i sqrt(2) k^2)/sqrt(k!) has a zero of every sufficiently high derivative in each fixed nonempty open disk. This answers the transcendental version of Erdos problem 906. For the displayed example the number of zeros of the nth derivative in the disk of radius r is r sqrt(n) plus a bounded error.</p>
+<p><strong>Main result.</strong> A deterministic entire function with coefficients exp(pi i sqrt(2) k^2)/sqrt(k!) has a zero of every sufficiently high derivative in each fixed nonempty open disk, answering the transcendental version of Erdos problem 906.</p>
 <h2>Abstract</h2>
 <p>A deterministic entire function with coefficients exp(pi i sqrt(2) k^2) divided by sqrt(k!) has a zero of every sufficiently high derivative in each fixed nonempty open disk. This gives an explicit affirmative answer to the transcendental version of Erdős problem 906. The proof uses angular cancellation followed by compactness for harmonic functions. A family of related series gives a sharp growth criterion. An eventual upper bound log M(r) at most r H(r) is possible precisely when H(r) tends to infinity. For the displayed example the number of zeros of the nth derivative in the disk centered at zero of radius r is r sqrt(n) plus a bounded error, uniformly for bounded r. A local theta function describes the individual zeros on a spiral and gives exact counts on separating circles. Earlier answers include the proposals in the problem discussion at https://www.erdosproblems.com/forum/thread/906 and the random construction at https://arxiv.org/abs/2607.20816. Further related work is credited in the paper. No priority claim is made. OpenAI GPT-6 Codex developed the arguments, wrote the paper and ran the numerical checks. The archive includes the source, two programs and the results of 900 finite tests. These diagnostics are independent of the proof. The paper has not been formally verified or peer reviewed.</p>
+<h2>Data</h2>
+<table>
+<tr><th>Check</th><th>Size</th></tr>
+<tr><td>B values tested at n = B^2</td><td>32, 64, 128, 256</td></tr>
+<tr><td>m range</td><td>16 &lt;= m &lt;= 2B</td></tr>
+<tr><td>sampled windings agreeing with the predicted count</td><td>900</td></tr>
+<tr><td>zeros of the nth derivative in the disk of radius r</td><td>r sqrt(n) plus a bounded error</td></tr>
+</table>
+<p class="mut">The numerical check reported in the paper.</p>
 <h2>Access</h2>
 <ul class="plain">
 <li>Full text: <a href="manuscript.pdf">manuscript.pdf</a> (PDF, CC BY 4.0)</li>
@@ -60,12 +72,13 @@
 <tr><td>DOI</td><td><a href="https://doi.org/10.5281/zenodo.25123476">10.5281/zenodo.25123476</a></td></tr>
 <tr><td>Date</td><td>2026-12-12</td></tr>
 <tr><td>Subject</td><td>Analytic Number Theory</td></tr>
-<tr><td>Versions</td><td>1</td></tr>
+<tr><td>Versions</td><td>not recorded on Zenodo</td></tr>
 <tr><td>OpenAlex citations</td><td>0</td></tr>
 <tr><td>Code repository</td><td>none linked</td></tr>
 </table>
 <h2>How to check</h2>
 <ul class="plain">
+<li><strong>This paper:</strong> The accompanying Python script tests the identity at n = B^2 for B = 32, 64, 128, 256 and every 16 &lt;= m &lt;= 2B; all 900 sampled windings agreed at both mesh sizes.</li>
 <li>The PDF above is the full text; the proof or the argument is in the text.</li>
 <li>The Zenodo record <a href="https://doi.org/10.5281/zenodo.25123476">https://doi.org/10.5281/zenodo.25123476</a> keeps the version history and any deposited code or data.</li>
 <li>The <a href="https://alchemist2014.github.io/verification.html">Verification</a> page says which results in the corpus are machine-checked in Lean 4 and which rest on computation.</li>

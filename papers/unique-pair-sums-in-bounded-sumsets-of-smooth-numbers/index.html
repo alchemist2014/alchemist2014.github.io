@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Unique pair sums in bounded sumsets of smooth numbers — Jamar Johnson</title>
-<meta name="description" content="Preprint by Jamar Johnson: Unique pair sums in bounded sumsets of smooth numbers">
+<meta name="description" content="Smooth-number sumsets with at most two representations contain an infinite subset whose distinct pair sums are uniquely represented.">
 <link rel="canonical" href="https://alchemist2014.github.io/papers/unique-pair-sums-in-bounded-sumsets-of-smooth-numbers/">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Unique pair sums in bounded sumsets of smooth numbers — Jamar Johnson">
-<meta property="og:description" content="Preprint by Jamar Johnson: Unique pair sums in bounded sumsets of smooth numbers">
+<meta property="og:description" content="Smooth-number sumsets with at most two representations contain an infinite subset whose distinct pair sums are uniquely represented.">
 <meta property="og:url" content="https://alchemist2014.github.io/papers/unique-pair-sums-in-bounded-sumsets-of-smooth-numbers/">
 <meta name="author" content="Jamar Johnson">
 <meta name="citation_author" content="Jamar Johnson">
@@ -44,8 +44,19 @@
 <p class="mut">Jamar Johnson · Independent researcher · 2026-12-03 · Preprint (Zenodo) · DOI <a href="https://doi.org/10.5281/zenodo.24786532">10.5281/zenodo.24786532</a></p>
 <p class="mut">Version 2.0.0 (2026-12-03)</p>
 
+<h2>Plain summary</h2>
+<p>For an infinite set of nonnegative integers contained in a sum of boundedly many positive smooth numbers from one fixed finite set of primes, assume sufficiently large integers have at most two unordered representations as sums of two members. Then there is an infinite subset whose every sum of two distinct elements has exactly one representation in the ambient set.</p>
+<p><strong>Main result.</strong> For an infinite set inside a bounded sum of positive smooth numbers for one finite prime set, with at most two unordered pair representations eventually, there is an infinite subset whose sums of two distinct elements each have exactly one representation in the ambient set.</p>
 <h2>Abstract</h2>
 <p>For every infinite set of nonnegative integers contained in a sum of boundedly many positive smooth numbers for one fixed finite set of primes, assume sufficiently large integers have at most two unordered representations as sums of two members. Version two proves there is an infinite subset whose every sum of two distinct elements has exactly one representation in the ambient set. Two examples explain why diagonals and containment in a prescribed infinite subset cannot be required. The manuscript also gives an elementary proof for bounded digit sum in every fixed base. Six finite checkers and three supplementary Lean declarations accompany the written proof. The Lean statements concern the four-slot parity identity. The unrestricted Sárközy question remains open. OpenAI Codex developed the arguments and implementations under the author’s direction. The preprint has not been peer reviewed. Source and verification files are at https://github.com/alchemist2014/left-to-solve-research/tree/dd16e258b18f8bc7b2980cb86311aab5436d0ed9/additive/bounded-digit-singleton-sums</p>
+<h2>Data</h2>
+<table>
+<tr><th>Check</th><th>Size</th></tr>
+<tr><td>supplementary Lean declarations verifying the four-slot parity argument</td><td>three</td></tr>
+<tr><td>finite checkers (as stated in the Zenodo abstract)</td><td>six</td></tr>
+<tr><td>examples explaining why diagonals and prescribed infinite subsets cannot be required</td><td>two</td></tr>
+</table>
+<p class="mut">The verification described in the paper and its Zenodo record.</p>
 <h2>Access</h2>
 <ul class="plain">
 <li>Full text: <a href="manuscript.pdf">manuscript.pdf</a> (PDF, CC BY 4.0)</li>
@@ -67,6 +78,7 @@
 </table>
 <h2>How to check</h2>
 <ul class="plain">
+<li><strong>This paper:</strong> The accompanying exact checkers test the finite carry and symmetry steps in the ranges documented with the source; three supplementary Lean declarations verify the four-slot parity argument.</li>
 <li>The PDF above is the full text; the proof or the argument is in the text.</li>
 <li>The Zenodo record <a href="https://doi.org/10.5281/zenodo.24786532">https://doi.org/10.5281/zenodo.24786532</a> keeps the version history and any deposited code or data.</li>
 <li>The <a href="https://alchemist2014.github.io/verification.html">Verification</a> page says which results in the corpus are machine-checked in Lean 4 and which rest on computation.</li>
