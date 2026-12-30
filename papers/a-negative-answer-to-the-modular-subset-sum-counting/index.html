@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>A negative answer to the modular subset-sum counting question of Cambie, Gao, Kim and Liu — Jamar Johnson</title>
-<meta name="description" content="Preprint by Jamar Johnson: A negative answer to the modular subset-sum counting question of Cambie, Gao, Kim and Liu">
+<meta name="description" content="For shifts with composite odd part the count of exact modular subset-sum sets exceeds the proposed bound N^(2+v2(t)).">
 <link rel="canonical" href="https://alchemist2014.github.io/papers/a-negative-answer-to-the-modular-subset-sum-counting/">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="A negative answer to the modular subset-sum counting question of Cambie, Gao, Kim and Liu — Jamar Johnson">
-<meta property="og:description" content="Preprint by Jamar Johnson: A negative answer to the modular subset-sum counting question of Cambie, Gao, Kim and Liu">
+<meta property="og:description" content="For shifts with composite odd part the count of exact modular subset-sum sets exceeds the proposed bound N^(2+v2(t)).">
 <meta property="og:url" content="https://alchemist2014.github.io/papers/a-negative-answer-to-the-modular-subset-sum-counting/">
 <meta name="author" content="Jamar Johnson">
 <meta name="citation_author" content="Jamar Johnson">
@@ -43,8 +43,20 @@
 <p class="crumbs"><a href="https://alchemist2014.github.io/">Home</a> / <a href="https://alchemist2014.github.io/papers/">Manuscripts</a> / A negative answer to the modular subset-sum counting questio</p><h1>A negative answer to the modular subset-sum counting question of Cambie, Gao, Kim and Liu</h1>
 <p class="mut">Jamar Johnson · Independent researcher · 2026-12-02 · Preprint (Zenodo) · DOI <a href="https://doi.org/10.5281/zenodo.24753023">10.5281/zenodo.24753023</a></p>
 
+<h2>Plain summary</h2>
+<p>For a fixed positive shift t whose odd part is composite, this paper shows the number of n-element subsets with distinct subset sums modulo N = 2^n + t exceeds the proposed order N^(2+v2(t)) by a factor tending to infinity; t = 9 suffices. Divisor chains produce inequivalent families distinguished by their signed doubling paths. The largest-coin question remains open.</p>
+<p><strong>Main result.</strong> For every fixed positive shift t with composite odd part the number of exact n-element subsets modulo N = 2^n + t exceeds N^(2+v2(t)) by a factor tending to infinity; t = 9 suffices.</p>
 <h2>Abstract</h2>
 <p>For every fixed positive shift t with composite odd part, the number of n-element subsets with distinct subset sums modulo N=2^n+t exceeds the proposed order N^(2+v2(t)) by a factor tending to infinity. In particular t=9 suffices. Divisor chains produce inequivalent families distinguished by their signed doubling paths. The paper extends and credits the original authors’ fixed shift-nine example, proves an even-shift lifting result, and includes two exact checkers. The largest-coin question remains open. OpenAI Codex developed the arguments and computations under the author&#x27;s direction. The preprint has not been peer reviewed. Source and verification files: https://github.com/alchemist2014/left-to-solve-research/tree/7c9021c90b56e689f8944456553f48564e450c52/additive/modular-subset-counting</p>
+<h2>Data</h2>
+<table>
+<tr><th>Check</th><th>Size</th></tr>
+<tr><td>divisor-chain lists tested for injectivity (shifts 9, 15, 21, 25, 27, 45, 81)</td><td>5,304 through rank 18</td></tr>
+<tr><td>instances where the run lengths were recovered</td><td>3,200</td></tr>
+<tr><td>at N = 265: three disjoint classes of signed unit images</td><td>26,624 sets each</td></tr>
+<tr><td>even lifts at moduli 25 -&gt; 50 -&gt; 100</td><td>32 sets, then 1,024</td></tr>
+</table>
+<p class="mut">The computations reported in the paper.</p>
 <p class="mut">Combined into one article: <a href="https://alchemist2014.github.io/papers/radius-and-enumeration-of-modular-subset-sum-sets-near-powers/">Radius and enumeration of modular subset-sum sets near powers of two</a> (Zenodo 25733837).</p>
 <h2>Access</h2>
 <ul class="plain">
@@ -67,6 +79,7 @@
 </table>
 <h2>How to check</h2>
 <ul class="plain">
+<li><strong>This paper:</strong> A standard-library checker tested injectivity on the divisor-chain lists; an independent checker verified 3,454 compositions.</li>
 <li>The PDF above is the full text; the proof or the argument is in the text.</li>
 <li>The Zenodo record <a href="https://doi.org/10.5281/zenodo.24753023">https://doi.org/10.5281/zenodo.24753023</a> keeps the version history and any deposited code or data.</li>
 <li>The <a href="https://alchemist2014.github.io/verification.html">Verification</a> page says which results in the corpus are machine-checked in Lean 4 and which rest on computation.</li>
