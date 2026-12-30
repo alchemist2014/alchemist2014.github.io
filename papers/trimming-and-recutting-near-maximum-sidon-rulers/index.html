@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Trimming and recutting near-maximum Sidon rulers — Jamar Johnson</title>
-<meta name="description" content="Preprint by Jamar Johnson: Trimming and recutting near-maximum Sidon rulers">
+<meta name="description" content="A constructed Sidon ruler with q+1 marks loses at least floor(log_4 k) marks from every window shortened by k (q a power of two &gt;= 8).">
 <link rel="canonical" href="https://alchemist2014.github.io/papers/trimming-and-recutting-near-maximum-sidon-rulers/">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Trimming and recutting near-maximum Sidon rulers — Jamar Johnson">
-<meta property="og:description" content="Preprint by Jamar Johnson: Trimming and recutting near-maximum Sidon rulers">
+<meta property="og:description" content="A constructed Sidon ruler with q+1 marks loses at least floor(log_4 k) marks from every window shortened by k (q a power of two &gt;= 8).">
 <meta property="og:url" content="https://alchemist2014.github.io/papers/trimming-and-recutting-near-maximum-sidon-rulers/">
 <meta name="author" content="Jamar Johnson">
 <meta name="citation_author" content="Jamar Johnson">
@@ -23,7 +23,12 @@
 <meta name="citation_abstract_html_url" content="https://alchemist2014.github.io/papers/trimming-and-recutting-near-maximum-sidon-rulers/">
 <meta name="citation_language" content="en">
 <meta name="citation_keywords" content="Additive Combinatorics; mathematics; preprint">
-<meta name="citation_technical_report_institution" content="Zenodo"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Trimming and recutting near-maximum Sidon rulers", "name": "Trimming and recutting near-maximum Sidon rulers", "author": {"@type": "Person", "name": "Jamar Johnson", "identifier": "https://orcid.org/0009-0006-2122-6991", "url": "https://alchemist2014.github.io/"}, "datePublished": "2026-12-02", "identifier": "https://doi.org/10.5281/zenodo.24752113", "sameAs": "https://doi.org/10.5281/zenodo.24752113", "url": "https://alchemist2014.github.io/papers/trimming-and-recutting-near-maximum-sidon-rulers/", "inLanguage": "en", "encoding": {"@type": "MediaObject", "contentUrl": "https://alchemist2014.github.io/papers/trimming-and-recutting-near-maximum-sidon-rulers/manuscript.pdf", "encodingFormat": "application/pdf"}, "publisher": {"@type": "Organization", "name": "Zenodo"}}</script>
+<meta name="citation_technical_report_institution" content="Zenodo"><meta property="og:image" content="https://alchemist2014.github.io/papers/trimming-and-recutting-near-maximum-sidon-rulers/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://alchemist2014.github.io/papers/trimming-and-recutting-near-maximum-sidon-rulers/og.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Trimming and recutting near-maximum Sidon rulers", "name": "Trimming and recutting near-maximum Sidon rulers", "author": {"@type": "Person", "name": "Jamar Johnson", "identifier": "https://orcid.org/0009-0006-2122-6991", "url": "https://alchemist2014.github.io/"}, "datePublished": "2026-12-02", "identifier": "https://doi.org/10.5281/zenodo.24752113", "sameAs": "https://doi.org/10.5281/zenodo.24752113", "url": "https://alchemist2014.github.io/papers/trimming-and-recutting-near-maximum-sidon-rulers/", "inLanguage": "en", "encoding": {"@type": "MediaObject", "contentUrl": "https://alchemist2014.github.io/papers/trimming-and-recutting-near-maximum-sidon-rulers/manuscript.pdf", "encodingFormat": "application/pdf"}, "publisher": {"@type": "Organization", "name": "Zenodo"}, "version": "1.0.0"}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -38,8 +43,20 @@
 <p class="crumbs"><a href="https://alchemist2014.github.io/">Home</a> / <a href="https://alchemist2014.github.io/papers/">Manuscripts</a> / Trimming and recutting near-maximum Sidon rulers</p><h1>Trimming and recutting near-maximum Sidon rulers</h1>
 <p class="mut">Jamar Johnson · Independent researcher · 2026-12-02 · Preprint (Zenodo) · DOI <a href="https://doi.org/10.5281/zenodo.24752113">10.5281/zenodo.24752113</a></p>
 
+<h2>Plain summary</h2>
+<p>A Sidon ruler has all pairwise distances distinct. With q+1 marks (q a power of two at least eight) it is near maximum. If the window is shortened by k, how many marks must be lost? This paper constructs an integer Sidon ruler with q+1 marks for which every window shortened by k loses at least floor(log_4 k) marks. On the associated Singer circle a change of representatives achieves the shortening with all marks kept.</p>
+<p><strong>Main result.</strong> For every power of two q &gt;= 8 and each integer k from 4 through q there is an integer Sidon ruler with q+1 marks, of diameter D = v - g with 1 &lt;= g &lt;= sqrt(k)/2, such that every window of D + 1 - k consecutive integers loses at least floor(log_4 k) marks.</p>
 <h2>Abstract</h2>
 <p>For every power of two q at least eight and each integer k from four through q, an integer Sidon ruler with q+1 marks loses at least floor(log base four of k) marks from every window shortened by k. On the associated Singer circle a change of representatives achieves the shortening with all marks. The paper determines the first modulus above the initial diameter that allows a shorter Sidon recut. The general question about short increments of the maximal Sidon cardinality remains open. OpenAI Codex developed the arguments and computations under the author&#x27;s direction. The preprint has not been peer reviewed. Source and verification files: https://github.com/alchemist2014/left-to-solve-research/tree/fe2e2db76d3c886199678af11ccc47529ac2b3a2/additive/sidon-trimming-and-recutting</p>
+<h2>Data</h2>
+<table>
+<tr><th>Check</th><th>Size</th></tr>
+<tr><td>finite-field checker</td><td>every nonzero difference at 17 orders up to q = 256</td></tr>
+<tr><td>characteristic two</td><td>all 486 eligible (q, k) cases and 44,382 window positions</td></tr>
+<tr><td>difference-packing search without finite fields</td><td>q = 2, 3, 5, 8</td></tr>
+<tr><td>normalized perfect designs</td><td>94 marked cuts, 1,830 intermediate placements at moduli 3, 7, 13, 21, 31</td></tr>
+</table>
+<p class="mut">The finite checks reported in the paper.</p>
 <h2>Access</h2>
 <ul class="plain">
 <li>Full text: <a href="manuscript.pdf">manuscript.pdf</a> (PDF, CC BY 4.0)</li>
@@ -61,6 +78,7 @@
 </table>
 <h2>How to check</h2>
 <ul class="plain">
+<li><strong>This paper:</strong> Three checkers: finite-field, difference-packing and design enumeration; all bounded cases agree.</li>
 <li>The PDF above is the full text; the proof or the argument is in the text.</li>
 <li>The Zenodo record <a href="https://doi.org/10.5281/zenodo.24752113">https://doi.org/10.5281/zenodo.24752113</a> keeps the version history and any deposited code or data.</li>
 <li>The <a href="https://alchemist2014.github.io/verification.html">Verification</a> page says which results in the corpus are machine-checked in Lean 4 and which rest on computation.</li>

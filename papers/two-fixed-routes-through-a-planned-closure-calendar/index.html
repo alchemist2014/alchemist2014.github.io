@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Two fixed routes through a planned-closure calendar — Jamar Johnson</title>
-<meta name="description" content="Preprint by Jamar Johnson: Two fixed routes through a planned-closure calendar">
+<meta name="description" content="A linear-size 2-SAT encoding decides the two-corridor closure calendar; three options on one side make it NP-complete.">
 <link rel="canonical" href="https://alchemist2014.github.io/papers/two-fixed-routes-through-a-planned-closure-calendar/">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Two fixed routes through a planned-closure calendar — Jamar Johnson">
-<meta property="og:description" content="Preprint by Jamar Johnson: Two fixed routes through a planned-closure calendar">
+<meta property="og:description" content="A linear-size 2-SAT encoding decides the two-corridor closure calendar; three options on one side make it NP-complete.">
 <meta property="og:url" content="https://alchemist2014.github.io/papers/two-fixed-routes-through-a-planned-closure-calendar/">
 <meta name="author" content="Jamar Johnson">
 <meta name="citation_author" content="Jamar Johnson">
@@ -23,7 +23,12 @@
 <meta name="citation_abstract_html_url" content="https://alchemist2014.github.io/papers/two-fixed-routes-through-a-planned-closure-calendar/">
 <meta name="citation_language" content="en">
 <meta name="citation_keywords" content="Routing and Scheduling Problems; mathematics; preprint">
-<meta name="citation_technical_report_institution" content="Zenodo"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Two fixed routes through a planned-closure calendar", "name": "Two fixed routes through a planned-closure calendar", "author": {"@type": "Person", "name": "Jamar Johnson", "identifier": "https://orcid.org/0009-0006-2122-6991", "url": "https://alchemist2014.github.io/"}, "datePublished": "2026-11-30", "identifier": "https://doi.org/10.5281/zenodo.24696331", "sameAs": "https://doi.org/10.5281/zenodo.24696331", "url": "https://alchemist2014.github.io/papers/two-fixed-routes-through-a-planned-closure-calendar/", "inLanguage": "en", "encoding": {"@type": "MediaObject", "contentUrl": "https://alchemist2014.github.io/papers/two-fixed-routes-through-a-planned-closure-calendar/manuscript.pdf", "encodingFormat": "application/pdf"}, "publisher": {"@type": "Organization", "name": "Zenodo"}}</script>
+<meta name="citation_technical_report_institution" content="Zenodo"><meta property="og:image" content="https://alchemist2014.github.io/papers/two-fixed-routes-through-a-planned-closure-calendar/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://alchemist2014.github.io/papers/two-fixed-routes-through-a-planned-closure-calendar/og.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Two fixed routes through a planned-closure calendar", "name": "Two fixed routes through a planned-closure calendar", "author": {"@type": "Person", "name": "Jamar Johnson", "identifier": "https://orcid.org/0009-0006-2122-6991", "url": "https://alchemist2014.github.io/"}, "datePublished": "2026-11-30", "identifier": "https://doi.org/10.5281/zenodo.24696331", "sameAs": "https://doi.org/10.5281/zenodo.24696331", "url": "https://alchemist2014.github.io/papers/two-fixed-routes-through-a-planned-closure-calendar/", "inLanguage": "en", "encoding": {"@type": "MediaObject", "contentUrl": "https://alchemist2014.github.io/papers/two-fixed-routes-through-a-planned-closure-calendar/manuscript.pdf", "encodingFormat": "application/pdf"}, "publisher": {"@type": "Organization", "name": "Zenodo"}, "version": "1.0.0"}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -38,8 +43,18 @@
 <p class="crumbs"><a href="https://alchemist2014.github.io/">Home</a> / <a href="https://alchemist2014.github.io/papers/">Manuscripts</a> / Two fixed routes through a planned-closure calendar</p><h1>Two fixed routes through a planned-closure calendar</h1>
 <p class="mut">Jamar Johnson · Independent researcher · 2026-11-30 · Preprint (Zenodo) · DOI <a href="https://doi.org/10.5281/zenodo.24696331">10.5281/zenodo.24696331</a></p>
 
+<h2>Plain summary</h2>
+<p>Two corridors, two detours at each stage, and a calendar of planned closures. Can every closure be avoided? This note gives a linear-size 2-SAT encoding that decides it. If one side has three options instead of two, the problem becomes NP-complete, even with one closure per detour.</p>
+<p><strong>Main result.</strong> Two fixed corridors with two detours per stage are decided by a linear-size 2-SAT encoding; with three options on one side the problem is NP-complete even with one closure per detour.</p>
 <h2>Abstract</h2>
 <p>For two fixed corridors with two detours per stage, a linear-size 2-SAT encoding decides coverage of a calendar of closures. Three options on one side suffice for NP-completeness even with one closure per detour. The note credits earlier disjoint-path hardness results. Direct enumeration checks 12,544 binary calendars and 256 clause families. A partial Lean formalization verifies the two logical equivalences. The author directed the project. OpenAI GPT-6, working in Codex, developed the proof and checks. This preprint has not been peer reviewed. Source and verification: https://github.com/alchemist2014/left-to-solve-research/tree/b144ba3442ceefd2b425951133a4ea323a5ade38/programmes/closure-routes</p>
+<h2>Data</h2>
+<table>
+<tr><th>Check</th><th>Size</th></tr>
+<tr><td>binary calendars</td><td>12,544 over (2,2,1), (2,1,2), (1,2,2), (1,1,3)</td></tr>
+<tr><td>clause families</td><td>256 (all subsets of eight signed three-variable clauses)</td></tr>
+</table>
+<p class="mut">The finite checks in the paper.</p>
 <h2>Access</h2>
 <ul class="plain">
 <li>Full text: <a href="manuscript.pdf">manuscript.pdf</a> (PDF, CC BY 4.0)</li>
@@ -61,6 +76,7 @@
 </table>
 <h2>How to check</h2>
 <ul class="plain">
+<li><strong>This paper:</strong> Exhaustive enumeration of the 12,544 calendars and all 256 clause families.</li>
 <li>The PDF above is the full text; the proof or the argument is in the text.</li>
 <li>The Zenodo record <a href="https://doi.org/10.5281/zenodo.24696331">https://doi.org/10.5281/zenodo.24696331</a> keeps the version history and any deposited code or data.</li>
 <li>The <a href="https://alchemist2014.github.io/verification.html">Verification</a> page says which results in the corpus are machine-checked in Lean 4 and which rest on computation.</li>

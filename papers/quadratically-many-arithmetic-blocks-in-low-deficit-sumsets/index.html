@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Quadratically many arithmetic blocks in low-deficit sumsets — Jamar Johnson</title>
-<meta name="description" content="Preprint by Jamar Johnson: Quadratically many arithmetic blocks in low-deficit sumsets">
+<meta name="description" content="Pair-sum deficit o(n^(6/5)) forces a constant times n^2 arithmetic blocks at every step; symmetry allows o(n^(4/3)).">
 <link rel="canonical" href="https://alchemist2014.github.io/papers/quadratically-many-arithmetic-blocks-in-low-deficit-sumsets/">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Quadratically many arithmetic blocks in low-deficit sumsets — Jamar Johnson">
-<meta property="og:description" content="Preprint by Jamar Johnson: Quadratically many arithmetic blocks in low-deficit sumsets">
+<meta property="og:description" content="Pair-sum deficit o(n^(6/5)) forces a constant times n^2 arithmetic blocks at every step; symmetry allows o(n^(4/3)).">
 <meta property="og:url" content="https://alchemist2014.github.io/papers/quadratically-many-arithmetic-blocks-in-low-deficit-sumsets/">
 <meta name="author" content="Jamar Johnson">
 <meta name="citation_author" content="Jamar Johnson">
@@ -23,7 +23,12 @@
 <meta name="citation_abstract_html_url" content="https://alchemist2014.github.io/papers/quadratically-many-arithmetic-blocks-in-low-deficit-sumsets/">
 <meta name="citation_language" content="en">
 <meta name="citation_keywords" content="Additive Combinatorics; mathematics; preprint">
-<meta name="citation_technical_report_institution" content="Zenodo"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Quadratically many arithmetic blocks in low-deficit sumsets", "name": "Quadratically many arithmetic blocks in low-deficit sumsets", "author": {"@type": "Person", "name": "Jamar Johnson", "identifier": "https://orcid.org/0009-0006-2122-6991", "url": "https://alchemist2014.github.io/"}, "datePublished": "2026-12-02", "identifier": "https://doi.org/10.5281/zenodo.24751350", "sameAs": "https://doi.org/10.5281/zenodo.24751350", "url": "https://alchemist2014.github.io/papers/quadratically-many-arithmetic-blocks-in-low-deficit-sumsets/", "inLanguage": "en", "encoding": {"@type": "MediaObject", "contentUrl": "https://alchemist2014.github.io/papers/quadratically-many-arithmetic-blocks-in-low-deficit-sumsets/manuscript.pdf", "encodingFormat": "application/pdf"}, "publisher": {"@type": "Organization", "name": "Zenodo"}}</script>
+<meta name="citation_technical_report_institution" content="Zenodo"><meta property="og:image" content="https://alchemist2014.github.io/papers/quadratically-many-arithmetic-blocks-in-low-deficit-sumsets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://alchemist2014.github.io/papers/quadratically-many-arithmetic-blocks-in-low-deficit-sumsets/og.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Quadratically many arithmetic blocks in low-deficit sumsets", "name": "Quadratically many arithmetic blocks in low-deficit sumsets", "author": {"@type": "Person", "name": "Jamar Johnson", "identifier": "https://orcid.org/0009-0006-2122-6991", "url": "https://alchemist2014.github.io/"}, "datePublished": "2026-12-02", "identifier": "https://doi.org/10.5281/zenodo.24751350", "sameAs": "https://doi.org/10.5281/zenodo.24751350", "url": "https://alchemist2014.github.io/papers/quadratically-many-arithmetic-blocks-in-low-deficit-sumsets/", "inLanguage": "en", "encoding": {"@type": "MediaObject", "contentUrl": "https://alchemist2014.github.io/papers/quadratically-many-arithmetic-blocks-in-low-deficit-sumsets/manuscript.pdf", "encodingFormat": "application/pdf"}, "publisher": {"@type": "Organization", "name": "Zenodo"}, "version": "1.0.0"}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -38,8 +43,18 @@
 <p class="crumbs"><a href="https://alchemist2014.github.io/">Home</a> / <a href="https://alchemist2014.github.io/papers/">Manuscripts</a> / Quadratically many arithmetic blocks in low-deficit sumsets</p><h1>Quadratically many arithmetic blocks in low-deficit sumsets</h1>
 <p class="mut">Jamar Johnson · Independent researcher · 2026-12-02 · Preprint (Zenodo) · DOI <a href="https://doi.org/10.5281/zenodo.24751350">10.5281/zenodo.24751350</a></p>
 
+<h2>Plain summary</h2>
+<p>Take n integers whose pair sums repeat very little (small deficit D). This paper shows the sumset must then contain about n squared maximal arithmetic blocks at every common step. If the set is symmetric, a larger deficit still forces the same conclusion.</p>
+<p><strong>Main result.</strong> For an n-element integer set with pair-sum deficit o(n^(6/5)), the number of maximal arithmetic blocks at every positive step d is at least a constant times n^2; reflection symmetry allows deficit o(n^(4/3)).</p>
 <h2>Abstract</h2>
 <p>For an n-element integer set with pair-sum representation deficit o(n^(6/5)), the number of maximal arithmetic blocks at every common step is bounded below by a constant times n squared. Reflection symmetry permits the larger deficit o(n^(4/3)). The proof compares fourth moments of conjugate functions and uses a reduction to a symmetric subset. The unrestricted nearly Sidon problem permits o(n squared) deficit and remains open. OpenAI Codex developed the arguments and computations under the author&#x27;s direction. The preprint has not been peer reviewed. Source and verification files: https://github.com/alchemist2014/left-to-solve-research/tree/93113cac9372d20972d63d2b1c9b0235c5382dd2/additive/sidon-quadratic-obstruction</p>
+<h2>Data</h2>
+<table>
+<tr><th>Setting</th><th>Bound</th></tr>
+<tr><td>general sets, D = o(n^(6/5))</td><td>lim inf b/n^2 &gt;= 1.5 x 10^-11</td></tr>
+<tr><td>centered symmetric sets, D = o(n^(4/3))</td><td>lim inf b/n^2 &gt;= 1/(16 * 5783) &gt; 3 x 10^-10</td></tr>
+</table>
+<p class="mut">The constants proved in the paper.</p>
 <h2>Access</h2>
 <ul class="plain">
 <li>Full text: <a href="manuscript.pdf">manuscript.pdf</a> (PDF, CC BY 4.0)</li>
@@ -61,6 +76,7 @@
 </table>
 <h2>How to check</h2>
 <ul class="plain">
+<li><strong>This paper:</strong> The paper checks 2,046 symmetric subsets of [-10, 10] at 75,782 shifts, and 66 further geometric sets at 330 shifts.</li>
 <li>The PDF above is the full text; the proof or the argument is in the text.</li>
 <li>The Zenodo record <a href="https://doi.org/10.5281/zenodo.24751350">https://doi.org/10.5281/zenodo.24751350</a> keeps the version history and any deposited code or data.</li>
 <li>The <a href="https://alchemist2014.github.io/verification.html">Verification</a> page says which results in the corpus are machine-checked in Lean 4 and which rest on computation.</li>

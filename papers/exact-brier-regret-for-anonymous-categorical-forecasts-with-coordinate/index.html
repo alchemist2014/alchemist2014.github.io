@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Exact Brier regret for anonymous categorical forecasts with coordinated arbitrary reports — Jamar Johnson</title>
-<meta name="description" content="Preprint by Jamar Johnson: Exact Brier regret for anonymous categorical forecasts with coordinated arbitrary reports">
+<meta name="description" content="Exact minimax total Brier regret for anonymous categorical forecasts under known symmetric honest accuracies.">
 <link rel="canonical" href="https://alchemist2014.github.io/papers/exact-brier-regret-for-anonymous-categorical-forecasts-with-coordinate/">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Exact Brier regret for anonymous categorical forecasts with coordinated arbitrary reports — Jamar Johnson">
-<meta property="og:description" content="Preprint by Jamar Johnson: Exact Brier regret for anonymous categorical forecasts with coordinated arbitrary reports">
+<meta property="og:description" content="Exact minimax total Brier regret for anonymous categorical forecasts under known symmetric honest accuracies.">
 <meta property="og:url" content="https://alchemist2014.github.io/papers/exact-brier-regret-for-anonymous-categorical-forecasts-with-coordinate/">
 <meta name="author" content="Jamar Johnson">
 <meta name="citation_author" content="Jamar Johnson">
@@ -23,7 +23,12 @@
 <meta name="citation_abstract_html_url" content="https://alchemist2014.github.io/papers/exact-brier-regret-for-anonymous-categorical-forecasts-with-coordinate/">
 <meta name="citation_language" content="en">
 <meta name="citation_keywords" content="Scoring Rules and Forecasting; mathematics; preprint">
-<meta name="citation_technical_report_institution" content="Zenodo"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Exact Brier regret for anonymous categorical forecasts with coordinated arbitrary reports", "name": "Exact Brier regret for anonymous categorical forecasts with coordinated arbitrary reports", "author": {"@type": "Person", "name": "Jamar Johnson", "identifier": "https://orcid.org/0009-0006-2122-6991", "url": "https://alchemist2014.github.io/"}, "datePublished": "2026-11-30", "identifier": "https://doi.org/10.5281/zenodo.24691360", "sameAs": "https://doi.org/10.5281/zenodo.24691360", "url": "https://alchemist2014.github.io/papers/exact-brier-regret-for-anonymous-categorical-forecasts-with-coordinate/", "inLanguage": "en", "encoding": {"@type": "MediaObject", "contentUrl": "https://alchemist2014.github.io/papers/exact-brier-regret-for-anonymous-categorical-forecasts-with-coordinate/manuscript.pdf", "encodingFormat": "application/pdf"}, "publisher": {"@type": "Organization", "name": "Zenodo"}}</script>
+<meta name="citation_technical_report_institution" content="Zenodo"><meta property="og:image" content="https://alchemist2014.github.io/papers/exact-brier-regret-for-anonymous-categorical-forecasts-with-coordinate/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://alchemist2014.github.io/papers/exact-brier-regret-for-anonymous-categorical-forecasts-with-coordinate/og.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Exact Brier regret for anonymous categorical forecasts with coordinated arbitrary reports", "name": "Exact Brier regret for anonymous categorical forecasts with coordinated arbitrary reports", "author": {"@type": "Person", "name": "Jamar Johnson", "identifier": "https://orcid.org/0009-0006-2122-6991", "url": "https://alchemist2014.github.io/"}, "datePublished": "2026-11-30", "identifier": "https://doi.org/10.5281/zenodo.24691360", "sameAs": "https://doi.org/10.5281/zenodo.24691360", "url": "https://alchemist2014.github.io/papers/exact-brier-regret-for-anonymous-categorical-forecasts-with-coordinate/", "inLanguage": "en", "encoding": {"@type": "MediaObject", "contentUrl": "https://alchemist2014.github.io/papers/exact-brier-regret-for-anonymous-categorical-forecasts-with-coordinate/manuscript.pdf", "encodingFormat": "application/pdf"}, "publisher": {"@type": "Organization", "name": "Zenodo"}}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -38,8 +43,21 @@
 <p class="crumbs"><a href="https://alchemist2014.github.io/">Home</a> / <a href="https://alchemist2014.github.io/papers/">Manuscripts</a> / Exact Brier regret for anonymous categorical forecasts with </p><h1>Exact Brier regret for anonymous categorical forecasts with coordinated arbitrary reports</h1>
 <p class="mut">Jamar Johnson · Independent researcher · 2026-11-30 · Preprint (Zenodo) · DOI <a href="https://doi.org/10.5281/zenodo.24691360">10.5281/zenodo.24691360</a></p>
 
+<h2>Plain summary</h2>
+<p>A forecaster reports probabilities for the states of the world, knowing only the honest accuracies (how often each stated confidence is right) in the anonymous case. This paper computes the exact worst-case total Brier regret for anonymous categorical forecasts with known symmetric honest accuracies, when the reports may be coordinated arbitrarily. It gives closed rational values for small cases and the limit.</p>
+<p><strong>Main result.</strong> The minimax total Brier regret is computed exactly for anonymous categorical forecasts with known symmetric honest accuracies and arbitrarily coordinated reports.</p>
 <h2>Abstract</h2>
 <p>We derive the exact minimax summed Brier regret for anonymous categorical forecasts under known symmetric honest accuracies and coordinated arbitrary reports in the parameter range specified in the theorem. The result covers both the named-report and honest-histogram benchmarks. The paper credits Guo and Kong and includes four reproducibility programs. The author directed the project. OpenAI GPT-6, working in Codex, developed the proof and checks. This preprint has not been peer reviewed. Source and verification: https://github.com/alchemist2014/left-to-solve-research/tree/ec600155915e11fbc0b2a7a7cec7fb26a78d29e7/forecasting</p>
+<h2>Data</h2>
+<table>
+<tr><th>(h, k)</th><th>Value</th></tr>
+<tr><td>(4, 1)</td><td>43/78</td></tr>
+<tr><td>(8, 2)</td><td>43/78</td></tr>
+<tr><td>(8, 1)</td><td>179/342</td></tr>
+<tr><td>(5, 2)</td><td>67/114</td></tr>
+<tr><td>h -&gt; infinity</td><td>1/2</td></tr>
+</table>
+<p class="mut">Values of the minimax total Brier regret for three states and honest accuracy 2/3.</p>
 <h2>Access</h2>
 <ul class="plain">
 <li>Full text: <a href="manuscript.pdf">manuscript.pdf</a> (PDF, CC BY 4.0)</li>
@@ -61,6 +79,7 @@
 </table>
 <h2>How to check</h2>
 <ul class="plain">
+<li><strong>This paper:</strong> Two exact-arithmetic checkers: 95 panels and 8,392 panel and honest-histogram pairs; 43,281 combinations of histogram, added histogram, state and accuracy.</li>
 <li>The PDF above is the full text; the proof or the argument is in the text.</li>
 <li>The Zenodo record <a href="https://doi.org/10.5281/zenodo.24691360">https://doi.org/10.5281/zenodo.24691360</a> keeps the version history and any deposited code or data.</li>
 <li>The <a href="https://alchemist2014.github.io/verification.html">Verification</a> page says which results in the corpus are machine-checked in Lean 4 and which rest on computation.</li>
