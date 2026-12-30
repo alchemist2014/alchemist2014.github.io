@@ -38,8 +38,21 @@
 <p class="crumbs"><a href="https://alchemist2014.github.io/">Home</a> / <a href="https://alchemist2014.github.io/papers/">Manuscripts</a> / The maximum number of stable matchings in an eight-by-eight </p><h1>The maximum number of stable matchings in an eight-by-eight market</h1>
 <p class="mut">Jamar Johnson · Independent researcher · 2026-11-30 · Preprint (Zenodo) · DOI <a href="https://doi.org/10.5281/zenodo.24682704">10.5281/zenodo.24682704</a></p>
 
+<h2>Plain summary</h2>
+<p>Eight workers and eight positions, each with a strict ranking of the other side. A matching is stable when no worker and position would both rather pair with each other. How many stable matchings can one market have at most? At order eight the answer is 268. A construction of Irving and Leather attains it, and this paper proves that no market has more, by a computer-assisted case check.</p>
+<p><strong>Main result.</strong> The maximum number of stable perfect matchings in an eight-by-eight market with strict complete preferences is 268 (attained by the Irving-Leather construction); the Ghorbani-Mnich degree-dependent bound gives 545, and the paper&#x27;s frontier and overlapping-window certificates give 268.</p>
 <h2>Abstract</h2>
 <p>A computer-assisted proof bounds the number of stable matchings by 268 at order eight, matching the earlier Irving-Leather construction. Version 1.0.1 credits the exchange-history normalization of Ghorbani and Mnich (Lemma 2.4, Lemma 3.2 and Proposition 3.5), and records the upper bound of 545 obtained by specializing their degree-dependent estimate. The finite frontier and overlapping-window arguments give the upper bound of 268. The author directed the research. OpenAI Codex developed the proof and programs. This preprint awaits external peer review.</p>
+<h2>Data</h2>
+<table>
+<tr><th>Quantity</th><th>Value</th></tr>
+<tr><td>order (workers = positions)</td><td>8</td></tr>
+<tr><td>maximum number of stable matchings</td><td>268</td></tr>
+<tr><td>Irving-Leather construction</td><td>268 (attains the bound)</td></tr>
+<tr><td>Ghorbani-Mnich bound at order 8</td><td>floor(exp(8 * 0.787783702991)) = 545</td></tr>
+<tr><td>upper bound proved in this paper</td><td>268</td></tr>
+</table>
+<p class="mut">The bounds at order eight discussed in the paper.</p>
 <h2>Access</h2>
 <ul class="plain">
 <li>Full text: <a href="manuscript.pdf">manuscript.pdf</a> (PDF, CC BY 4.0)</li>
@@ -61,6 +74,7 @@
 </table>
 <h2>How to check</h2>
 <ul class="plain">
+<li><strong>This paper:</strong> The exchange-history normalisation reduces the problem to counting ideals of a rotation poset; the finite frontier and overlapping-window certificates close it. Code and verification: the unrestricted-stable-matchings-8 repository (linked under Access).</li>
 <li>The PDF above is the full text; the proof or the argument is in the text.</li>
 <li>The Zenodo record <a href="https://doi.org/10.5281/zenodo.24682704">https://doi.org/10.5281/zenodo.24682704</a> keeps the version history and any deposited code or data.</li>
 <li>The <a href="https://alchemist2014.github.io/verification.html">Verification</a> page says which results in the corpus are machine-checked in Lean 4 and which rest on computation.</li>

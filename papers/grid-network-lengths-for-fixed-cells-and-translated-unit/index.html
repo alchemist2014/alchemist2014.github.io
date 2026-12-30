@@ -38,8 +38,21 @@
 <p class="crumbs"><a href="https://alchemist2014.github.io/">Home</a> / <a href="https://alchemist2014.github.io/papers/">Manuscripts</a> / Grid network lengths for fixed cells and translated unit squ</p><h1>Grid network lengths for fixed cells and translated unit squares</h1>
 <p class="mut">Jamar Johnson · Independent researcher · 2026-11-30 · Preprint (Zenodo) · DOI <a href="https://doi.org/10.5281/zenodo.24696310">10.5281/zenodo.24696310</a></p>
 
+<h2>Plain summary</h2>
+<p>A square grid of n by n unit cells: what is the shortest network of cable that reaches into every cell? For a five-by-five grid, the layout drawn in 2015 is optimal. Its length is 2 + sqrt(32 + 18 sqrt(3)) = 9.94839..., and a finite list of integer certificates proves that no shorter network exists. A related question asks for a network that touches every translate of a unit square. There a seventeen-by-seventeen construction of length 161 sqrt(2) beats the proposed value 85(1 + sqrt(3)), so the proposed equality is false. As n grows, the best length per unit area tends to 1/sqrt(2).</p>
+<p><strong>Main result.</strong> The five-by-five infimum is a(5) = 2 + sqrt(32 + 18 sqrt(3)) = 9.94839068845...; for translated unit squares b(17) = 161 sqrt(2) &lt; 85(1 + sqrt(3)), and b(n)/n^2 tends to 1/sqrt(2).</p>
 <h2>Abstract</h2>
 <p>The layout proposed in the 2015 source question attains the five-by-five infimum in the closed-cell model. An exhaustive topology certificate and symbolic geometry prove its length. For translated unit squares a seventeen-by-seventeen network disproves the proposed equality. The limiting length per unit area is one divided by the square root of two. The partial Lean formalization verifies square coverage and the numerical length comparison. The author directed the project. OpenAI GPT-6, working in Codex, developed the proof and checks. This preprint has not been peer reviewed. Source and verification: https://github.com/alchemist2014/left-to-solve-research/tree/b144ba3442ceefd2b425951133a4ea323a5ade38/programmes/grid-networks</p>
+<h2>Data</h2>
+<table>
+<tr><th>Quantity</th><th>Value</th></tr>
+<tr><td>five-by-five infimum a(5)</td><td>2 + sqrt(32 + 18 sqrt(3)) = 9.94839068845...</td></tr>
+<tr><td>seventeen-by-seventeen translated-square network</td><td>161 sqrt(2) = 227.688... (proposed 85(1 + sqrt(3)) = 232.224...)</td></tr>
+<tr><td>limiting length per unit area</td><td>1/sqrt(2) = 0.707106...</td></tr>
+<tr><td>boundary tree topologies checked (Catalan(6))</td><td>132</td></tr>
+<tr><td>rational certificates in the lower bound</td><td>224 (120 on eight terminals, plus 8 x 13 on nine terminals)</td></tr>
+</table>
+<p class="mut">Values and counts reported in the paper (Section 1, Theorem, and the certificate count).</p>
 <h2>Access</h2>
 <ul class="plain">
 <li>Full text: <a href="manuscript.pdf">manuscript.pdf</a> (PDF, CC BY 4.0)</li>
@@ -48,7 +61,7 @@
 
 <li>Researcher: <a href="https://orcid.org/0009-0006-2122-6991">ORCID 0009-0006-2122-6991</a> · <a href="https://scholar.google.com/citations?user=DAL8p6wAAAAJ">Google Scholar</a> · <a href="https://alchemist2014.github.io/research-profiles.html">Profiles</a></li>
 </ul>
-<p class="mut">Subject: Computational Geometry and Mesh Generation. Preprint; not peer reviewed. See the Zenodo record for the AI contribution disclosure and version history.</p>
+<p class="mut">Subject: Computational Geometry and Mesh Generation · Topic: <a href="https://alchemist2014.github.io/topics/computational-geometry-and-networks.html">Computational geometry: networks and average distance</a>. Preprint; not peer reviewed. See the Zenodo record for the AI contribution disclosure and version history.</p>
 <h2>Record</h2>
 <table>
 <tr><th>Field</th><th>Value</th></tr>
@@ -61,10 +74,14 @@
 </table>
 <h2>How to check</h2>
 <ul class="plain">
+<li><strong>This paper:</strong> The certificates are integers; the paper&#x27;s verifier checks each one directly (balance equation, squared norms, regional minima). The partial Lean formalisation checks the square coverage and the numerical length comparison. Source and verification: the repository linked in the abstract.</li>
 <li>The PDF above is the full text; the proof or the argument is in the text.</li>
 <li>The Zenodo record <a href="https://doi.org/10.5281/zenodo.24696310">https://doi.org/10.5281/zenodo.24696310</a> keeps the version history and any deposited code or data.</li>
 <li>The <a href="https://alchemist2014.github.io/verification.html">Verification</a> page says which results in the corpus are machine-checked in Lean 4 and which rest on computation.</li>
 </ul>
+<h2>Related papers on this topic</h2>
+<ul class="plain"><li><a href="https://alchemist2014.github.io/papers/straight-segments-in-the-planar-gaussian-average-distance-problem/">Straight segments in the planar Gaussian average-distance problem</a></li></ul>
+<p class="mut"><a href="https://alchemist2014.github.io/topics/computational-geometry-and-networks.html">All papers on Computational geometry: networks and average distance →</a></p>
 <nav class="paper-nav"><p><a href="https://alchemist2014.github.io/papers/straight-segments-in-the-planar-gaussian-average-distance-problem/">← Straight segments in the planar Gaussian average-distance problem</a> · <a href="https://alchemist2014.github.io/papers/index.html">All manuscripts</a> · <a href="https://alchemist2014.github.io/papers/exact-brier-regret-for-anonymous-categorical-forecasts-with-coordinate/">Exact Brier regret for anonymous categorical forecasts with coordinate →</a></p></nav>
 </article></main>
 <footer class="site">

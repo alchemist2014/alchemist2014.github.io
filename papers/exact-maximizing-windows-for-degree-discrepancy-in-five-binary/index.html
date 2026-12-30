@@ -38,8 +38,21 @@
 <p class="crumbs"><a href="https://alchemist2014.github.io/">Home</a> / <a href="https://alchemist2014.github.io/papers/">Manuscripts</a> / Exact maximizing windows for degree discrepancy in five bina</p><h1>Exact maximizing windows for degree discrepancy in five binary registers</h1>
 <p class="mut">Jamar Johnson · Independent researcher · 2026-11-30 · Preprint (Zenodo) · DOI <a href="https://doi.org/10.5281/zenodo.24685098">10.5281/zenodo.24685098</a></p>
 
+<h2>Plain summary</h2>
+<p>A binary m-sequence of degree d is a periodic sequence of period M = 2^d - 1. For a window of length r, the degree discrepancy measures how unevenly the window hits the positions of each degree. Question 4 of a 2026 preprint by Joonas Paakkonen asks for an exhaustive check of the maximizing window lengths at degrees 12 and 14. This paper checks the five degrees 12 to 16 exhaustively: each has exactly two maximizing lengths, and at degree 15 the peak exceeds the square-root reference line.</p>
+<p><strong>Main result.</strong> For the five binary registers of degrees 12 to 16, each has exactly two maximizing window lengths; at degree 15 the maximum is 6154944/32767 at lengths 2687 and 30080, and the normalised peak 1.037678 exceeds 1.</p>
 <h2>Abstract</h2>
 <p>For the five primitive binary registers of degrees 12 through 16 specified by Joonas Pääkkönen, exhaustive integer enumeration determines every maximizing window length in Question 4 of arXiv:2611.15635. At degree 15 the peak is 6154944/32767 at lengths 2687 and 30080, exceeding the square-root reference line. A second program confirms all five cases. The asymptotic square-root conjecture remains open. The author directed the project. OpenAI Codex developed the argument, drafted the manuscript and produced the verification programs. A separate Codex agent audited the result. This preprint has not received peer review or end-to-end Lean verification. Code and data: https://github.com/alchemist2014/msequence-exhaustive-windows/releases/tag/v1.0.0.</p>
+<h2>Data</h2>
+<table>
+<tr><th>Degree</th><th>Period M</th><th>Maximizing lengths</th><th>Maximum Delta</th><th>Maximum Delta / sqrt(M+1)</th></tr>
+<tr><td>12</td><td>4095</td><td>739, 3356</td><td>151997/4095</td><td>0.579964</td></tr>
+<tr><td>13</td><td>8191</td><td>3193, 4998</td><td>500188/8191</td><td>0.674685</td></tr>
+<tr><td>14</td><td>16383</td><td>7617, 8766</td><td>1568280/16383</td><td>0.747860</td></tr>
+<tr><td>15</td><td>32767</td><td>2687, 30080</td><td>6154944/32767</td><td>1.037678</td></tr>
+<tr><td>16</td><td>65535</td><td>11668, 53867</td><td>13555777/65535</td><td>0.808000</td></tr>
+</table>
+<p class="mut">The paper&#x27;s table: for each degree, the period M, the two maximizing window lengths, and the maximum discrepancy.</p>
 <h2>Access</h2>
 <ul class="plain">
 <li>Full text: <a href="manuscript.pdf">manuscript.pdf</a> (PDF, CC BY 4.0)</li>
@@ -48,7 +61,7 @@
 
 <li>Researcher: <a href="https://orcid.org/0009-0006-2122-6991">ORCID 0009-0006-2122-6991</a> · <a href="https://scholar.google.com/citations?user=DAL8p6wAAAAJ">Google Scholar</a> · <a href="https://alchemist2014.github.io/research-profiles.html">Profiles</a></li>
 </ul>
-<p class="mut">Subject: Additive Combinatorics of Subset Sums. Preprint; not peer reviewed. OpenAlex records 1 citation(s). See the Zenodo record for the AI contribution disclosure and version history.</p>
+<p class="mut">Subject: Additive Combinatorics of Subset Sums · Topic: <a href="https://alchemist2014.github.io/topics/binary-digits-and-representation-functions.html">Binary digits, automatic sets and representation functions</a>. Preprint; not peer reviewed. OpenAlex records 1 citation(s). See the Zenodo record for the AI contribution disclosure and version history.</p>
 <h2>Record</h2>
 <table>
 <tr><th>Field</th><th>Value</th></tr>
@@ -61,10 +74,14 @@
 </table>
 <h2>How to check</h2>
 <ul class="plain">
+<li><strong>This paper:</strong> Two independent programs: the enumerator checks every offset for every length, and a prefix-count verifier excludes intervals. At degree 15 the two witness offsets 0 and 2607 give scaled discrepancies 12529888 and 220000, which already prove the strict lower bound. Code and data: the repository linked in the abstract.</li>
 <li>The PDF above is the full text; the proof or the argument is in the text.</li>
 <li>The Zenodo record <a href="https://doi.org/10.5281/zenodo.24685098">https://doi.org/10.5281/zenodo.24685098</a> keeps the version history and any deposited code or data.</li>
 <li>The <a href="https://alchemist2014.github.io/verification.html">Verification</a> page says which results in the corpus are machine-checked in Lean 4 and which rest on computation.</li>
 </ul>
+<h2>Related papers on this topic</h2>
+<ul class="plain"><li><a href="https://alchemist2014.github.io/papers/the-growth-of-automatic-sets-with-bounded-additive-representations/">The growth of automatic sets with bounded additive representations</a></li><li><a href="https://alchemist2014.github.io/papers/uniquely-represented-pair-sums-in-automatic-sets/">Uniquely represented pair sums in automatic sets</a></li><li><a href="https://alchemist2014.github.io/papers/infinitely-occupied-residue-classes-and-uniquely-represented-sums/">Infinitely occupied residue classes and uniquely represented sums</a></li><li><a href="https://alchemist2014.github.io/papers/singleton-sums-for-sets-of-integers-with-at-most/">Singleton sums for sets of integers with at most three binary ones</a></li><li><a href="https://alchemist2014.github.io/papers/the-sign-of-4n-2-4n-for-the-reduced/">The sign of ρ(4n+2) − ρ(4n) for the reduced abelian complexity of the Thue–Morse word</a></li></ul>
+<p class="mut"><a href="https://alchemist2014.github.io/topics/binary-digits-and-representation-functions.html">All papers on Binary digits, automatic sets and representation functions →</a></p>
 <nav class="paper-nav"><p><a href="https://alchemist2014.github.io/papers/stable-matchings-eight/">← The maximum number of stable matchings in an eight-by-eight market</a> · <a href="https://alchemist2014.github.io/papers/index.html">All manuscripts</a> · <a href="https://alchemist2014.github.io/papers/straight-segments-in-the-planar-gaussian-average-distance-problem/">Straight segments in the planar Gaussian average-distance problem →</a></p></nav>
 </article></main>
 <footer class="site">

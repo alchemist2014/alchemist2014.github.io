@@ -38,8 +38,22 @@
 <p class="crumbs"><a href="https://alchemist2014.github.io/">Home</a> / <a href="https://alchemist2014.github.io/papers/">Manuscripts</a> / Counting antiprimitive cyclotomic cosets subject to interval</p><h1>Counting antiprimitive cyclotomic cosets subject to interval constraints</h1>
 <p class="mut">Jamar Johnson · Independent researcher · 2026-12-02 · Preprint (Zenodo) · DOI <a href="https://doi.org/10.5281/zenodo.24759305">10.5281/zenodo.24759305</a></p>
 
+<h2>Plain summary</h2>
+<p>In coding theory the residues modulo N = q^m + 1 are grouped into cycles under multiplication by q. Counting the cycles that avoid a given union of residue intervals gives the dimension of a cyclic code. This paper gives a fast (polynomial-time) way to count those cycles and the residues in them, for any union of intervals, and checks the answers on small cases.</p>
+<p><strong>Main result.</strong> A polynomial-time algorithm counts both the residues and the complete multiplication-by-q orbits avoiding a supplied union of residue intervals (time polynomial in m, the number of input intervals and the bit length of q); at prime-power alphabets it computes cyclic-code dimensions, fixed-start BCH Bose distances and coset-leader ranks.</p>
 <h2>Abstract</h2>
 <p>For modulus q^m+1, a polynomial-time algorithm counts both the residues and the complete multiplication-by-q orbits avoiding a supplied union of residue intervals. Its running time is polynomial in m, the number of input intervals and the bit length of q. At prime-power alphabets the procedure computes dimensions of the corresponding cyclic codes, fixed-start BCH Bose distances and coset leader ranks. A separate formula evaluates binary code dimensions on either side of transferred orbit boundaries. The results build on prior necklace-ranking and BCH-code work. OpenAI Codex developed the arguments and computations under the author&#x27;s direction. The preprint has not been peer reviewed. Source and verification files: https://github.com/alchemist2014/left-to-solve-research/tree/a55e1c90679d2096d70b3734f0acbc0862db7a5e/additive/antiprimitive-interval-algorithm</p>
+<h2>Data</h2>
+<table>
+<tr><th>Check</th><th>Count</th></tr>
+<tr><td>exponent and designed-distance pairs on the listed small grids</td><td>18,983</td></tr>
+<tr><td>positive-leader queries on the test grids</td><td>103</td></tr>
+<tr><td>unions of intervals</td><td>210</td></tr>
+<tr><td>small grids checked by bit-mask orbit enumeration</td><td>9</td></tr>
+<tr><td>nonidentity transported jumps</td><td>835</td></tr>
+<tr><td>field, rank and depth triples</td><td>120</td></tr>
+</table>
+<p class="mut">What the paper&#x27;s checks cover (Section on verification).</p>
 <h2>Access</h2>
 <ul class="plain">
 <li>Full text: <a href="manuscript.pdf">manuscript.pdf</a> (PDF, CC BY 4.0)</li>
@@ -48,7 +62,7 @@
 
 <li>Researcher: <a href="https://orcid.org/0009-0006-2122-6991">ORCID 0009-0006-2122-6991</a> · <a href="https://scholar.google.com/citations?user=DAL8p6wAAAAJ">Google Scholar</a> · <a href="https://alchemist2014.github.io/research-profiles.html">Profiles</a></li>
 </ul>
-<p class="mut">Subject: Coding theory and cryptography. Preprint; not peer reviewed. See the Zenodo record for the AI contribution disclosure and version history.</p>
+<p class="mut">Subject: Coding theory and cryptography · Topic: <a href="https://alchemist2014.github.io/topics/coding-theory-coset-leaders.html">Coding theory: cyclotomic coset leaders</a>. Preprint; not peer reviewed. See the Zenodo record for the AI contribution disclosure and version history.</p>
 <h2>Record</h2>
 <table>
 <tr><th>Field</th><th>Value</th></tr>
@@ -61,10 +75,14 @@
 </table>
 <h2>How to check</h2>
 <ul class="plain">
+<li><strong>This paper:</strong> The algorithm and its checks are in the repository linked in the abstract; the counts above are the sizes the paper reports for the test suite.</li>
 <li>The PDF above is the full text; the proof or the argument is in the text.</li>
 <li>The Zenodo record <a href="https://doi.org/10.5281/zenodo.24759305">https://doi.org/10.5281/zenodo.24759305</a> keeps the version history and any deposited code or data.</li>
 <li>The <a href="https://alchemist2014.github.io/verification.html">Verification</a> page says which results in the corpus are machine-checked in Lean 4 and which rest on computation.</li>
 </ul>
+<h2>Related papers on this topic</h2>
+<ul class="plain"><li><a href="https://alchemist2014.github.io/papers/the-largest-antiprimitive-coset-leaders-in-even-degree/">The largest antiprimitive coset leaders in even degree</a></li><li><a href="https://alchemist2014.github.io/papers/the-first-exceptions-to-a-digit-rule-for-binary/">The first exceptions to a digit rule for binary cyclotomic coset leaders</a></li><li><a href="https://alchemist2014.github.io/papers/counting-and-ranking-the-exceptions-to-a-digit-rule/">Counting and ranking the exceptions to a digit rule for binary cyclotomic coset leaders</a></li></ul>
+<p class="mut"><a href="https://alchemist2014.github.io/topics/coding-theory-coset-leaders.html">All papers on Coding theory: cyclotomic coset leaders →</a></p>
 <nav class="paper-nav"><p><a href="https://alchemist2014.github.io/papers/prescribed-periodic-supports-for-the-positive-differences-of-a/">← Prescribed periodic supports for the positive differences of a Sidon s</a> · <a href="https://alchemist2014.github.io/papers/index.html">All manuscripts</a> · <a href="https://alchemist2014.github.io/papers/isolated-sums-and-local-patterns-in-ruzsa-s-modular/">Isolated sums and local patterns in Ruzsa&#x27;s modular Sidon sets →</a></p></nav>
 </article></main>
 <footer class="site">

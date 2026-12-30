@@ -38,8 +38,20 @@
 <p class="crumbs"><a href="https://alchemist2014.github.io/">Home</a> / <a href="https://alchemist2014.github.io/papers/">Manuscripts</a> / Fourier uniformity and biased residue classes for almost dis</p><h1>Fourier uniformity and biased residue classes for almost distinct pair sums</h1>
 <p class="mut">Jamar Johnson · Independent researcher · 2026-12-02 · Preprint (Zenodo) · DOI <a href="https://doi.org/10.5281/zenodo.24752262">10.5281/zenodo.24752262</a></p>
 
+<h2>Plain summary</h2>
+<p>Take a set A of n integers in {1, ..., N} with N about n^2, so that its pair sums could in principle all be different. The deficit D counts how many pair sums repeat. This paper shows how small D must be before A is forced into a rigid shape: either a reflection carries a positive part of A back into A, or A is equidistributed. It also builds examples showing that bias can persist when D is about n/3.</p>
+<p><strong>Main result.</strong> For N/n^2 -&gt; 1 and D = o(n^(6/5)), failure of Fourier equidistribution forces a reflection a -&gt; s - a carrying a positive proportion of A back into A; D = o(n) forces equidistribution; at D = n/2 - 1 a parity-dependent construction gives a limiting odd proportion 2/sqrt(3) - 2/3 among the distinct sums.</p>
 <h2>Abstract</h2>
 <p>For a set of n integers in an interval of asymptotic length n squared, a persistent Fourier bias and a pair-sum deficit o(n^(6/5)) force a single reflection to pair a positive fraction of the marks. At a deficit asymptotic to n/3, a construction has a macroscopic empty interval. With deficit ratio arbitrarily close to one third from above, even the parity of the occupied sums can remain biased. The original exact Sidon equidistribution theorem is classical. OpenAI Codex developed the arguments and computations under the author&#x27;s direction. The preprint has not been peer reviewed. Source and verification files: https://github.com/alchemist2014/left-to-solve-research/tree/37fbe23620d2a36be9fa245a9de96838f25bdce2/additive/sidon-residue-stability</p>
+<h2>Data</h2>
+<table>
+<tr><th>Deficit D</th><th>Consequence</th></tr>
+<tr><td>D = o(n^(6/5)), N/n^2 -&gt; 1</td><td>Fourier discrepancy bounded by (R/n)^(1/4) + o(1); failure forces a reflection</td></tr>
+<tr><td>D = o(n), N/n^2 -&gt; 1</td><td>equidistribution</td></tr>
+<tr><td>D = n/2 - 1</td><td>limiting odd proportion 2/sqrt(3) - 2/3 = 0.488... among the distinct sums</td></tr>
+<tr><td>D/n -&gt; 1/3</td><td>persistent positional bias; parity bias for deficit ratios just above 1/3</td></tr>
+</table>
+<p class="mut">The thresholds proved in the paper (Theorem 1 and the constructions after it).</p>
 <h2>Access</h2>
 <ul class="plain">
 <li>Full text: <a href="manuscript.pdf">manuscript.pdf</a> (PDF, CC BY 4.0)</li>
@@ -48,7 +60,7 @@
 
 <li>Researcher: <a href="https://orcid.org/0009-0006-2122-6991">ORCID 0009-0006-2122-6991</a> · <a href="https://scholar.google.com/citations?user=DAL8p6wAAAAJ">Google Scholar</a> · <a href="https://alchemist2014.github.io/research-profiles.html">Profiles</a></li>
 </ul>
-<p class="mut">Subject: Analytic Number Theory Research. Preprint; not peer reviewed. See the Zenodo record for the AI contribution disclosure and version history.</p>
+<p class="mut">Subject: Analytic Number Theory Research · Topic: <a href="https://alchemist2014.github.io/topics/analytic-number-theory.html">Analytic number theory</a>. Preprint; not peer reviewed. See the Zenodo record for the AI contribution disclosure and version history.</p>
 <h2>Record</h2>
 <table>
 <tr><th>Field</th><th>Value</th></tr>
@@ -61,10 +73,14 @@
 </table>
 <h2>How to check</h2>
 <ul class="plain">
+<li><strong>This paper:</strong> Theorem 1 is a finite Fourier inequality (repeated differences) plus an inverse inequality; the construction examples are given explicitly in the paper. Source and verification: the repository linked in the abstract.</li>
 <li>The PDF above is the full text; the proof or the argument is in the text.</li>
 <li>The Zenodo record <a href="https://doi.org/10.5281/zenodo.24752262">https://doi.org/10.5281/zenodo.24752262</a> keeps the version history and any deposited code or data.</li>
 <li>The <a href="https://alchemist2014.github.io/verification.html">Verification</a> page says which results in the corpus are machine-checked in Lean 4 and which rest on computation.</li>
 </ul>
+<h2>Related papers on this topic</h2>
+<ul class="plain"><li><a href="https://alchemist2014.github.io/papers/downward-variation-of-the-prime-ratio-in-fixed-width/">Downward variation of the prime ratio in fixed-width bands</a></li><li><a href="https://alchemist2014.github.io/papers/almost-universality-for-four-sums-of-a-fourth-power/">Almost universality for four sums of a fourth power and three weighted squares</a></li><li><a href="https://alchemist2014.github.io/papers/quadratic-phases-and-the-zeros-of-high-derivatives-in/">Quadratic phases and the zeros of high derivatives in Erdős problem 906</a></li><li><a href="https://alchemist2014.github.io/papers/rigidity-of-integer-lifts-of-cyclic-sets-with-zero/">Rigidity of integer lifts of cyclic sets with zero or two sum representations</a></li></ul>
+<p class="mut"><a href="https://alchemist2014.github.io/topics/analytic-number-theory.html">All papers on Analytic number theory →</a></p>
 <nav class="paper-nav"><p><a href="https://alchemist2014.github.io/papers/frobenius-multipliers-and-positive-differences-in-two-cyclic-sidon/">← Frobenius multipliers and positive differences in two cyclic Sidon con</a> · <a href="https://alchemist2014.github.io/papers/index.html">All manuscripts</a> · <a href="https://alchemist2014.github.io/papers/structure-radius-and-enumeration-of-exact-modular-subset-sums/">Structure, radius and enumeration of exact modular subset sums with a  →</a></p></nav>
 </article></main>
 <footer class="site">

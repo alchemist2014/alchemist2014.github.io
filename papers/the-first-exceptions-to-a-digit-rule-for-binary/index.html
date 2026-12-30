@@ -38,8 +38,19 @@
 <p class="crumbs"><a href="https://alchemist2014.github.io/">Home</a> / <a href="https://alchemist2014.github.io/papers/">Manuscripts</a> / The first exceptions to a digit rule for binary cyclotomic c</p><h1>The first exceptions to a digit rule for binary cyclotomic coset leaders</h1>
 <p class="mut">Jamar Johnson · Independent researcher · 2026-12-02 · Preprint (Zenodo) · DOI <a href="https://doi.org/10.5281/zenodo.24759262">10.5281/zenodo.24759262</a></p>
 
+<h2>Plain summary</h2>
+<p>The residues modulo N = 2^d + 1 (d odd) split into orbits under doubling, and the leader of an orbit is its least positive element. The largest leaders follow a simple pattern: the second leader minus twice the Moser-de Bruijn numbers 0, 1, 4, 5, 16, ... . This paper says exactly when that pattern first fails and what the next leader is, for every odd d &gt;= 5.</p>
+<p><strong>Main result.</strong> For every odd d &gt;= 5, exactly 2^floor((d-1)/3) consecutive leaders just below the top are B - 2 M(r) (M the Moser-de Bruijn numbers, B = (N-3)/6), and the first exception E_d is given in closed form in the three cases d mod 6 = 1, 3, 5.</p>
 <h2>Abstract</h2>
 <p>For every odd degree d of at least five, this paper proves an exact formula for the number of successive large binary cyclotomic coset leaders modulo 2^d+1 whose offsets from the second leader follow the Moser-de Bruijn sequence. There are exactly two to the power floor((d-1)/3) such leaders. The paper gives the first exception explicitly in each odd residue class of d modulo six. The digit sequence is classical, and Liu and collaborators had previously determined the first five leaders in their odd-degree range. OpenAI Codex developed the arguments and computations under the author&#x27;s direction. The preprint has not been peer reviewed. Source and verification files: https://github.com/alchemist2014/left-to-solve-research/tree/f8e8faab349d6b2bb9c3688ca5e7839603fd82e7/additive/cantor-coset-leader-window</p>
+<h2>Data</h2>
+<table>
+<tr><th>d mod 6</th><th>E_d</th><th>base-4 digits of E_d/2</th></tr>
+<tr><td>6k + 1</td><td>4^k (2 * 4^k + 1)/3</td><td>1^k 2 0^(k-1)</td></tr>
+<tr><td>6k + 3</td><td>(2^(4k+2) - 2^(2k+1))/2</td><td>3^k 2 0^(k-1)</td></tr>
+<tr><td>6k + 5</td><td>(8 * 16^k + 4 * 4^k)/3</td><td>1^k 2 0^k</td></tr>
+</table>
+<p class="mut">The first exception E_d by residue class of d modulo 6 (Theorem 1; exponents in the word column mean repetitions).</p>
 <h2>Access</h2>
 <ul class="plain">
 <li>Full text: <a href="manuscript.pdf">manuscript.pdf</a> (PDF, CC BY 4.0)</li>
@@ -48,7 +59,7 @@
 
 <li>Researcher: <a href="https://orcid.org/0009-0006-2122-6991">ORCID 0009-0006-2122-6991</a> · <a href="https://scholar.google.com/citations?user=DAL8p6wAAAAJ">Google Scholar</a> · <a href="https://alchemist2014.github.io/research-profiles.html">Profiles</a></li>
 </ul>
-<p class="mut">Subject: Coding theory and cryptography. Preprint; not peer reviewed. See the Zenodo record for the AI contribution disclosure and version history.</p>
+<p class="mut">Subject: Coding theory and cryptography · Topic: <a href="https://alchemist2014.github.io/topics/coding-theory-coset-leaders.html">Coding theory: cyclotomic coset leaders</a>. Preprint; not peer reviewed. See the Zenodo record for the AI contribution disclosure and version history.</p>
 <h2>Record</h2>
 <table>
 <tr><th>Field</th><th>Value</th></tr>
@@ -61,10 +72,14 @@
 </table>
 <h2>How to check</h2>
 <ul class="plain">
+<li><strong>This paper:</strong> Example in the paper: at d = 13 (k = 2) there are 16 consecutive digit-selected leaders from B = 1365, then the first exception at B - 176. The proof reduces the comparison to nineteen cyclic arrangements of gaps. Source and verification: the repository linked in the abstract.</li>
 <li>The PDF above is the full text; the proof or the argument is in the text.</li>
 <li>The Zenodo record <a href="https://doi.org/10.5281/zenodo.24759262">https://doi.org/10.5281/zenodo.24759262</a> keeps the version history and any deposited code or data.</li>
 <li>The <a href="https://alchemist2014.github.io/verification.html">Verification</a> page says which results in the corpus are machine-checked in Lean 4 and which rest on computation.</li>
 </ul>
+<h2>Related papers on this topic</h2>
+<ul class="plain"><li><a href="https://alchemist2014.github.io/papers/the-largest-antiprimitive-coset-leaders-in-even-degree/">The largest antiprimitive coset leaders in even degree</a></li><li><a href="https://alchemist2014.github.io/papers/counting-antiprimitive-cyclotomic-cosets-subject-to-interval-constrain/">Counting antiprimitive cyclotomic cosets subject to interval constraints</a></li><li><a href="https://alchemist2014.github.io/papers/counting-and-ranking-the-exceptions-to-a-digit-rule/">Counting and ranking the exceptions to a digit rule for binary cyclotomic coset leaders</a></li></ul>
+<p class="mut"><a href="https://alchemist2014.github.io/topics/coding-theory-coset-leaders.html">All papers on Coding theory: cyclotomic coset leaders →</a></p>
 <nav class="paper-nav"><p><a href="https://alchemist2014.github.io/papers/trimming-and-recutting-near-maximum-sidon-rulers/">← Trimming and recutting near-maximum Sidon rulers</a> · <a href="https://alchemist2014.github.io/papers/index.html">All manuscripts</a> · <a href="https://alchemist2014.github.io/papers/radius-separation-for-exact-modular-subset-sums-and-the/">Radius separation for exact modular subset sums and the exact radius a →</a></p></nav>
 </article></main>
 <footer class="site">
