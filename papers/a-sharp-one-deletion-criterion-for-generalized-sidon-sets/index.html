@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>A sharp one-deletion criterion for generalized Sidon sets — Jamar Johnson</title>
-<meta name="description" content="Preprint by Jamar Johnson: A sharp one-deletion criterion for generalized Sidon sets">
+<meta name="description" content="A one-deletion failure for generalized Sidon sets exists precisely when g = k &gt;= 2.">
 <link rel="canonical" href="https://alchemist2014.github.io/papers/a-sharp-one-deletion-criterion-for-generalized-sidon-sets/">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="A sharp one-deletion criterion for generalized Sidon sets — Jamar Johnson">
-<meta property="og:description" content="Preprint by Jamar Johnson: A sharp one-deletion criterion for generalized Sidon sets">
+<meta property="og:description" content="A one-deletion failure for generalized Sidon sets exists precisely when g = k &gt;= 2.">
 <meta property="og:url" content="https://alchemist2014.github.io/papers/a-sharp-one-deletion-criterion-for-generalized-sidon-sets/">
 <meta name="author" content="Jamar Johnson">
 <meta name="citation_author" content="Jamar Johnson">
@@ -43,8 +43,20 @@
 <p class="crumbs"><a href="https://alchemist2014.github.io/">Home</a> / <a href="https://alchemist2014.github.io/papers/">Manuscripts</a> / A sharp one-deletion criterion for generalized Sidon sets</p><h1>A sharp one-deletion criterion for generalized Sidon sets</h1>
 <p class="mut">Jamar Johnson · Independent researcher · 2026-12-12 · Preprint (Zenodo) · DOI <a href="https://doi.org/10.5281/zenodo.25138454">10.5281/zenodo.25138454</a></p>
 
+<h2>Plain summary</h2>
+<p>A finite integer set A has a designated sum with exactly g+1 unordered representations, exactly k elements without a partner at that sum, and every positive difference occurs at most b = 2g+1-k times. For which g and k can every deletion of one element leave a sum with more than g representations? Such a set exists precisely when g = k &gt;= 2.</p>
+<p><strong>Main result.</strong> A finite integer set with the stated parameters has the one-deletion failure property precisely when g = k &gt;= 2.</p>
 <h2>Abstract</h2>
 <p>Let A be a finite set of integers and let g and k be positive integers. A designated sum has exactly g + 1 unordered representations by pairs from A, counting a diagonal pair once. Exactly k elements of A lack a partner at that sum, and every positive difference occurs at most b = 2g + 1 − k times, where b ≥ 1. For which g and k can every deletion of one element leave a sum with more than g representations? Such a set exists precisely when g = k ≥ 2. The new step excludes a failure with four excessive sums. It uses the bipartite double cover of the graph joining elements that represent those sums, two computations checking the same 18,474 cases, and a finite automaton for one remaining label triple. Combined with earlier constructions and reductions, this gives the stated criterion. It resolves the question proposed in Left to Solve submission 274248. The unrestricted Sárközy and Sós extraction problem lies outside these hypotheses. Lean checks one local contradiction in this paper. The classification uses written arguments and the accompanying computations. The author directed the research. OpenAI Codex (GPT-6) developed the proofs, manuscript, formalization and programs. Separate AI passes checked the arguments and computations. Independent human review is pending.</p>
+<h2>Data</h2>
+<table>
+<tr><th>Quantity</th><th>Value</th></tr>
+<tr><td>criterion</td><td>g = k &gt;= 2</td></tr>
+<tr><td>cases decided by two computations</td><td>18,474</td></tr>
+<tr><td>new step</td><td>excludes a failure with four excessive sums</td></tr>
+<tr><td>Lean check</td><td>one local contradiction</td></tr>
+</table>
+<p class="mut">The criterion and the checks behind it.</p>
 <h2>Access</h2>
 <ul class="plain">
 <li>Full text: <a href="manuscript.pdf">manuscript.pdf</a> (PDF, CC BY 4.0)</li>
@@ -66,6 +78,7 @@
 </table>
 <h2>How to check</h2>
 <ul class="plain">
+<li><strong>This paper:</strong> Two computations agree on all 18,474 decisions; a finite automaton handles the one remaining label triple and Lean checks one local contradiction.</li>
 <li>The PDF above is the full text; the proof or the argument is in the text.</li>
 <li>The Zenodo record <a href="https://doi.org/10.5281/zenodo.25138454">https://doi.org/10.5281/zenodo.25138454</a> keeps the version history and any deposited code or data.</li>
 <li>The <a href="https://alchemist2014.github.io/verification.html">Verification</a> page says which results in the corpus are machine-checked in Lean 4 and which rest on computation.</li>

@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sidon transversals of reflection pairs with a square-root gain outside the fiber — Jamar Johnson</title>
-<meta name="description" content="Preprint by Jamar Johnson: Sidon transversals of reflection pairs with a square-root gain outside the fiber">
+<meta name="description" content="At difference multiplicity two a Sidon transversal keeps one representative per pair of sum s and at least sqrt(k)/14 unpaired points.">
 <link rel="canonical" href="https://alchemist2014.github.io/papers/sidon-transversals-of-reflection-pairs-with-a-square-root/">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Sidon transversals of reflection pairs with a square-root gain outside the fiber — Jamar Johnson">
-<meta property="og:description" content="Preprint by Jamar Johnson: Sidon transversals of reflection pairs with a square-root gain outside the fiber">
+<meta property="og:description" content="At difference multiplicity two a Sidon transversal keeps one representative per pair of sum s and at least sqrt(k)/14 unpaired points.">
 <meta property="og:url" content="https://alchemist2014.github.io/papers/sidon-transversals-of-reflection-pairs-with-a-square-root/">
 <meta name="author" content="Jamar Johnson">
 <meta name="citation_author" content="Jamar Johnson">
@@ -43,8 +43,20 @@
 <p class="crumbs"><a href="https://alchemist2014.github.io/">Home</a> / <a href="https://alchemist2014.github.io/papers/">Manuscripts</a> / Sidon transversals of reflection pairs with a square-root ga</p><h1>Sidon transversals of reflection pairs with a square-root gain outside the fiber</h1>
 <p class="mut">Jamar Johnson · Independent researcher · 2026-12-12 · Preprint (Zenodo) · DOI <a href="https://doi.org/10.5281/zenodo.25128824">10.5281/zenodo.25128824</a></p>
 
+<h2>Plain summary</h2>
+<p>Suppose every positive difference of a finite integer set has at most two representations. Fix a sum s and let k be the number of points without a partner at that sum. There is a Sidon subset containing exactly one representative of each two-element pair of sum s and at least sqrt(k)/14 of the unpaired points; the possible midpoint is omitted.</p>
+<p><strong>Main result.</strong> With difference multiplicity at most two there is a Sidon subset containing exactly one representative of each two-element pair of sum s and at least sqrt(k)/14 of the k unpaired points.</p>
 <h2>Abstract</h2>
 <p>Suppose every positive difference of a finite set of integers has at most two representations. Fix a sum s, and let k be the number of points without a partner at that sum. There is a Sidon subset containing exactly one representative of each two-element pair of sum s and at least √k/14 of the unpaired points. The possible midpoint is omitted. Here a Sidon subset has unique unordered pair sums, including sums with a repeated element. The proof chooses the representatives and exterior points together. The paper also describes the obstructions to extending a maximum subset of the reflection fiber by one or two exterior points under the stated hypotheses. The 16 checked Lean declarations include the mixed-collision lemmas, a criterion for the union to be Sidon, and the final numerical inequality under its cost hypothesis. The probabilistic selection argument, the derivation of its cost estimate and the small-exterior classifications have written proofs. The archive includes the manuscript source, formal lemmas, replay instructions and finite checks. The author directed the project. OpenAI Codex (GPT-6) developed the proofs, manuscript, formal lemmas and software, with separate verification passes. Independent human review is pending. The source and code release is https://github.com/alchemist2014/left-to-solve-research/releases/tag/reflection-gain-v1</p>
+<h2>Data</h2>
+<table>
+<tr><th>Quantity</th><th>Value</th></tr>
+<tr><td>guaranteed share of unpaired points</td><td>sqrt(k)/14</td></tr>
+<tr><td>small sets examined (minimum zero, span at most 14)</td><td>2,114</td></tr>
+<tr><td>trials / passing the sufficient conditions</td><td>517,182 / 436,999</td></tr>
+<tr><td>Lean 4.33.1 verification</td><td>collision lemma, bound on partners in 2r = v + x, Sidon-union criterion, final numerical inequality</td></tr>
+</table>
+<p class="mut">The guarantee and the finite checks.</p>
 <h2>Access</h2>
 <ul class="plain">
 <li>Full text: <a href="manuscript.pdf">manuscript.pdf</a> (PDF, CC BY 4.0)</li>
@@ -66,6 +78,7 @@
 </table>
 <h2>How to check</h2>
 <ul class="plain">
+<li><strong>This paper:</strong> The source archive includes a Lean 4.33.1 verification of the collision lemma, the bound on partners in 2r = v + x, the criterion that the remaining conditions imply a Sidon union, and the final numerical inequality.</li>
 <li>The PDF above is the full text; the proof or the argument is in the text.</li>
 <li>The Zenodo record <a href="https://doi.org/10.5281/zenodo.25128824">https://doi.org/10.5281/zenodo.25128824</a> keeps the version history and any deposited code or data.</li>
 <li>The <a href="https://alchemist2014.github.io/verification.html">Verification</a> page says which results in the corpus are machine-checked in Lean 4 and which rest on computation.</li>

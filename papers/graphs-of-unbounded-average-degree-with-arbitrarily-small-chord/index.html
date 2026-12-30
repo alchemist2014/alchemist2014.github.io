@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Graphs of unbounded average degree with arbitrarily small chord ratios — Jamar Johnson</title>
-<meta name="description" content="Preprint by Jamar Johnson: Graphs of unbounded average degree with arbitrarily small chord ratios">
+<meta name="description" content="Bipartite graphs with Dn edges whose paths and cycles carry at most epsilon times their vertices in chords, for any D, epsilon.">
 <link rel="canonical" href="https://alchemist2014.github.io/papers/graphs-of-unbounded-average-degree-with-arbitrarily-small-chord/">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Graphs of unbounded average degree with arbitrarily small chord ratios — Jamar Johnson">
-<meta property="og:description" content="Preprint by Jamar Johnson: Graphs of unbounded average degree with arbitrarily small chord ratios">
+<meta property="og:description" content="Bipartite graphs with Dn edges whose paths and cycles carry at most epsilon times their vertices in chords, for any D, epsilon.">
 <meta property="og:url" content="https://alchemist2014.github.io/papers/graphs-of-unbounded-average-degree-with-arbitrarily-small-chord/">
 <meta name="author" content="Jamar Johnson">
 <meta name="citation_author" content="Jamar Johnson">
@@ -43,8 +43,20 @@
 <p class="crumbs"><a href="https://alchemist2014.github.io/">Home</a> / <a href="https://alchemist2014.github.io/papers/">Manuscripts</a> / Graphs of unbounded average degree with arbitrarily small ch</p><h1>Graphs of unbounded average degree with arbitrarily small chord ratios</h1>
 <p class="mut">Jamar Johnson · Independent researcher · 2026-12-12 · Preprint (Zenodo) · DOI <a href="https://doi.org/10.5281/zenodo.25123337">10.5281/zenodo.25123337</a></p>
 
+<h2>Plain summary</h2>
+<p>For every D &gt; 0 and every positive epsilon, all sufficiently large orders n admit a simple bipartite graph with at least Dn edges in which each simple path and cycle has at most epsilon times its number of vertices in chords. So no fixed minimum degree can force a cycle with a fixed positive proportion of chords. The note builds on the construction of Shubham Milind Phal and Gemini (Google DeepMind).</p>
+<p><strong>Main result.</strong> For every D &gt; 0 and every epsilon &gt; 0 all sufficiently large n admit a simple bipartite graph with at least Dn edges in which every simple path and cycle has at most epsilon times its number of vertices in chords.</p>
 <h2>Abstract</h2>
 <p>For every D &gt; 0 and every positive epsilon, all sufficiently large orders n admit a simple bipartite graph with at least Dn edges in which each simple path and cycle has at most epsilon times its number of vertices in chords. For disjoint cycles the bound also counts edges joining different cycles. Thus no fixed minimum degree can force a cycle with a fixed positive proportion of chords. The negative answer to the linear bound question in Erdős problem 642 already appears in work of Shubham Milind Phal and Gemini (Google DeepMind). Their paper leaves the fixed-proportion question open after Corollary 1.3 at https://github.com/shubhamphal/erdos-642. See also the 5 December 2026 Lean submission at https://github.com/lefttosolve2/open-math-agents/pull/200886. This note builds on that construction. At the first attachment where the test set exceeds the local sparsity threshold, the whole preceding graph still satisfies the required bound. This permits arbitrarily small chord ratios. The earlier submission also corrects the status of the unrestricted question in the finite-results preprint at https://doi.org/10.5281/zenodo.25121116. The finite values through 18 vertices are unchanged. OpenAI GPT-6 Codex reconstructed and extended the credited argument, wrote this note and ran the checks. Lean verified an adaptation of the earlier disproof and its divergence conclusion. For the stronger theorem, three arithmetic steps were checked in Lean. The rest is a written proof. The accompanying files document the verification and finite tests. No claim of priority or peer review is made.</p>
+<h2>Data</h2>
+<table>
+<tr><th>Quantity</th><th>Value</th></tr>
+<tr><td>edges in the constructed bipartite graph</td><td>at least Dn</td></tr>
+<tr><td>chords on each simple path or cycle</td><td>at most epsilon times its number of vertices</td></tr>
+<tr><td>Lean checks of numerical inequalities used in the proof</td><td>three</td></tr>
+<tr><td>prior negative answer to the linear bound question</td><td>Phal and Gemini (Google DeepMind), Erdos problem 642</td></tr>
+</table>
+<p class="mut">The statement and checks of the note.</p>
 <h2>Access</h2>
 <ul class="plain">
 <li>Full text: <a href="manuscript.pdf">manuscript.pdf</a> (PDF, CC BY 4.0)</li>
@@ -66,6 +78,7 @@
 </table>
 <h2>How to check</h2>
 <ul class="plain">
+<li><strong>This paper:</strong> The prior negative answer was checked locally with the Lean kernel; separate Lean checks cover three numerical inequalities, while the stronger ratio construction is a written argument.</li>
 <li>The PDF above is the full text; the proof or the argument is in the text.</li>
 <li>The Zenodo record <a href="https://doi.org/10.5281/zenodo.25123337">https://doi.org/10.5281/zenodo.25123337</a> keeps the version history and any deposited code or data.</li>
 <li>The <a href="https://alchemist2014.github.io/verification.html">Verification</a> page says which results in the corpus are machine-checked in Lean 4 and which rest on computation.</li>

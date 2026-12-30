@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Counting one-deletion obstructions for generalized Sidon sets — Jamar Johnson</title>
-<meta name="description" content="Preprint by Jamar Johnson: Counting one-deletion obstructions for generalized Sidon sets">
+<meta name="description" content="One-deletion failures are excluded for k = 6, 7, 8; the noncentral labels satisfy sum |.| &lt;= (4k+7)^2/3.">
 <link rel="canonical" href="https://alchemist2014.github.io/papers/counting-one-deletion-obstructions-for-generalized-sidon-sets/">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Counting one-deletion obstructions for generalized Sidon sets — Jamar Johnson">
-<meta property="og:description" content="Preprint by Jamar Johnson: Counting one-deletion obstructions for generalized Sidon sets">
+<meta property="og:description" content="One-deletion failures are excluded for k = 6, 7, 8; the noncentral labels satisfy sum |.| &lt;= (4k+7)^2/3.">
 <meta property="og:url" content="https://alchemist2014.github.io/papers/counting-one-deletion-obstructions-for-generalized-sidon-sets/">
 <meta name="author" content="Jamar Johnson">
 <meta name="citation_author" content="Jamar Johnson">
@@ -44,8 +44,20 @@
 <p class="mut">Jamar Johnson · Independent researcher · 2026-12-12 · Preprint (Zenodo) · DOI <a href="https://doi.org/10.5281/zenodo.25133061">10.5281/zenodo.25133061</a></p>
 <p class="mut">Version 4.0.0 (2026-12-12)</p>
 
+<h2>Plain summary</h2>
+<p>This preprint counts finite integer sets in which a marked sum exceeds its permitted number of representations and deleting one element cannot repair all sums. Version 4 proves that the three loops in the reflection graph of such a failure can be joined using at most 2k+3 edges, so the sum of the absolute values of the three primitive noncentral labels is at most (4k+7)^2/3; exhaustive checks exclude such failures for k = 6, 7 and 8.</p>
+<p><strong>Main result.</strong> The three loops of a one-deletion failure with three excessive sums can be joined using at most 2k+3 edges, giving sum of absolute values of the primitive noncentral labels at most (4k+7)^2/3; exhaustive checks exclude failures for k = 6, 7 and 8.</p>
 <h2>Abstract</h2>
 <p>This preprint counts finite integer sets in which a marked sum exceeds its permitted number of representations and deleting one element cannot repair all sums. Earlier versions give leading counts for each fixed number k ≥ 4 of exterior marks and an exponential lower bound for every sufficiently large k and every integer span above an explicit linear threshold in k. They also prove that, in a failure with three excessive sums besides the marked sum, the difference cap cannot equal 2k + 1 and the three noncentral sums cannot form an arithmetic progression. Version 4 proves that the three loops in the reflection graph of such a failure can be joined using at most 2k + 3 edges. Consequently, the sum of the absolute values of the three primitive noncentral labels is at most (4k + 7)^2/3. Exhaustive computer-assisted checks exclude such failures for k = 6, 7 and 8 without imposing a bound on the span of the integer set. The first remaining value is k = 9. The general case and the extraction problem remain open in this work. Lean verifies selected lemmas, including the two-partner rule. The tree bound has a written proof, and the finite exclusions use exhaustive programs and finite calculations. The author directed the research. OpenAI Codex (GPT-6) developed the proofs, manuscript, formalization and programs. Separate AI passes checked the arguments and computations. Independent human review is pending.</p>
+<h2>Data</h2>
+<table>
+<tr><th>Quantity</th><th>Value</th></tr>
+<tr><td>edges joining the three loops</td><td>at most 2k + 3</td></tr>
+<tr><td>bound on the sum of the absolute values of the three primitive noncentral labels</td><td>(4k + 7)^2 / 3</td></tr>
+<tr><td>values of k excluded without a span bound</td><td>6, 7, 8</td></tr>
+<tr><td>first remaining value</td><td>9</td></tr>
+</table>
+<p class="mut">The results reported in the paper.</p>
 <h2>Access</h2>
 <ul class="plain">
 <li>Full text: <a href="manuscript.pdf">manuscript.pdf</a> (PDF, CC BY 4.0)</li>
@@ -67,6 +79,7 @@
 </table>
 <h2>How to check</h2>
 <ul class="plain">
+<li><strong>This paper:</strong> Exhaustive computer-assisted checks exclude such failures for k = 6, 7 and 8 without imposing a bound on the span of the integer set.</li>
 <li>The PDF above is the full text; the proof or the argument is in the text.</li>
 <li>The Zenodo record <a href="https://doi.org/10.5281/zenodo.25133061">https://doi.org/10.5281/zenodo.25133061</a> keeps the version history and any deposited code or data.</li>
 <li>The <a href="https://alchemist2014.github.io/verification.html">Verification</a> page says which results in the corpus are machine-checked in Lean 4 and which rest on computation.</li>

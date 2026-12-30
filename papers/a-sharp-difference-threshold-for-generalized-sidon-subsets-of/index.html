@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>A sharp difference threshold for generalized Sidon subsets of symmetric sets — Jamar Johnson</title>
-<meta name="description" content="Preprint by Jamar Johnson: A sharp difference threshold for generalized Sidon subsets of symmetric sets">
+<meta name="description" content="At difference cap 2g+1 the largest g-Sidon subset of a symmetric n-set has exactly min(n, floor(n/2)+g) elements.">
 <link rel="canonical" href="https://alchemist2014.github.io/papers/a-sharp-difference-threshold-for-generalized-sidon-subsets-of/">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="A sharp difference threshold for generalized Sidon subsets of symmetric sets — Jamar Johnson">
-<meta property="og:description" content="Preprint by Jamar Johnson: A sharp difference threshold for generalized Sidon subsets of symmetric sets">
+<meta property="og:description" content="At difference cap 2g+1 the largest g-Sidon subset of a symmetric n-set has exactly min(n, floor(n/2)+g) elements.">
 <meta property="og:url" content="https://alchemist2014.github.io/papers/a-sharp-difference-threshold-for-generalized-sidon-subsets-of/">
 <meta name="author" content="Jamar Johnson">
 <meta name="citation_author" content="Jamar Johnson">
@@ -43,8 +43,21 @@
 <p class="crumbs"><a href="https://alchemist2014.github.io/">Home</a> / <a href="https://alchemist2014.github.io/papers/">Manuscripts</a> / A sharp difference threshold for generalized Sidon subsets o</p><h1>A sharp difference threshold for generalized Sidon subsets of symmetric sets</h1>
 <p class="mut">Jamar Johnson · Independent researcher · 2026-12-12 · Preprint (Zenodo) · DOI <a href="https://doi.org/10.5281/zenodo.25128415">10.5281/zenodo.25128415</a></p>
 
+<h2>Plain summary</h2>
+<p>Let F be a centrally symmetric set of n integers in which every positive difference occurs at most 2g+1 times. The largest subset in which each sum has at most g unordered representations has exactly min(n, floor(n/2)+g) elements. At difference cap 2g+2 there exist symmetric n-element sets whose largest such subset has sublinear size.</p>
+<p><strong>Main result.</strong> For a centrally symmetric n-element set with positive differences of multiplicity at most 2g+1 the largest g-Sidon subset has exactly min(n, floor(n/2)+g) elements; at cap 2g+2 sublinear examples exist.</p>
 <h2>Abstract</h2>
 <p>Let F be a centrally symmetric set of n integers. Suppose every positive difference occurs at most 2g+1 times, for a positive integer g. The largest subset in which each sum has at most g unordered representations, counting a repeated element once, has exactly min(n, floor(n/2)+g) elements. This exact formula also applies to reflection fibers. At difference cap 2g+2, for each fixed g and every sufficiently large n there exist symmetric n-element sets whose largest such subset has sublinear size. The paper gives explicit power savings and sharper logarithmic factors. In the ordinary Sidon case the construction gives an upper bound of order n^(5/6)(log n)^(1/6). Lean 4 verifies the exact formula and the reflection-fiber corollary. The asymptotic obstruction and comparison lower bound have written proofs. The source archive includes those proofs, the Lean source and axiom inventory, and reproducible finite checks. This addresses the centrally symmetric restriction of a question of Sárközy and Sós. The sharp order for unrestricted parent sets remains open. The author directed the research. OpenAI Codex (GPT-6) developed the mathematics, manuscript, formal proofs and computational checks. Independent human review is pending. The source and code release is https://github.com/alchemist2014/left-to-solve-research/releases/tag/symmetric-extraction-v1</p>
+<h2>Data</h2>
+<table>
+<tr><th>Quantity</th><th>Value</th></tr>
+<tr><td>largest g-Sidon subset at difference cap 2g+1</td><td>min(n, floor(n/2) + g)</td></tr>
+<tr><td>difference cap giving sublinear examples</td><td>2g + 2</td></tr>
+<tr><td>Sidon-case upper bound of the construction</td><td>order n^(5/6) (log n)^(1/6)</td></tr>
+<tr><td>symmetric sets enumerated (maximum at most 24)</td><td>12,286</td></tr>
+<tr><td>eligible sign-construction tests</td><td>44,668</td></tr>
+</table>
+<p class="mut">The formula and the checks.</p>
 <h2>Access</h2>
 <ul class="plain">
 <li>Full text: <a href="manuscript.pdf">manuscript.pdf</a> (PDF, CC BY 4.0)</li>
@@ -66,6 +79,7 @@
 </table>
 <h2>How to check</h2>
 <ul class="plain">
+<li><strong>This paper:</strong> Lean 4 verifies the exact formula (SymmetricExtraction.optimum) and the reflection-fiber corollary; the asymptotic obstruction is a written proof.</li>
 <li>The PDF above is the full text; the proof or the argument is in the text.</li>
 <li>The Zenodo record <a href="https://doi.org/10.5281/zenodo.25128415">https://doi.org/10.5281/zenodo.25128415</a> keeps the version history and any deposited code or data.</li>
 <li>The <a href="https://alchemist2014.github.io/verification.html">Verification</a> page says which results in the corpus are machine-checked in Lean 4 and which rest on computation.</li>

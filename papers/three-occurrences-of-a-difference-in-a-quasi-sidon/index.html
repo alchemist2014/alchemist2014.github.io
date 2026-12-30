@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Three occurrences of a difference in a quasi-Sidon set — Jamar Johnson</title>
-<meta name="description" content="Preprint by Jamar Johnson: Three occurrences of a difference in a quasi-Sidon set">
+<meta name="description" content="Difference occurrences beyond two satisfy S_2 &lt;= 2^(-1/4) D^(3/2) + 2D; for D = o(n^(4/3)) the sumset gaps diverge.">
 <link rel="canonical" href="https://alchemist2014.github.io/papers/three-occurrences-of-a-difference-in-a-quasi-sidon/">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Three occurrences of a difference in a quasi-Sidon set — Jamar Johnson">
-<meta property="og:description" content="Preprint by Jamar Johnson: Three occurrences of a difference in a quasi-Sidon set">
+<meta property="og:description" content="Difference occurrences beyond two satisfy S_2 &lt;= 2^(-1/4) D^(3/2) + 2D; for D = o(n^(4/3)) the sumset gaps diverge.">
 <meta property="og:url" content="https://alchemist2014.github.io/papers/three-occurrences-of-a-difference-in-a-quasi-sidon/">
 <meta name="author" content="Jamar Johnson">
 <meta name="citation_author" content="Jamar Johnson">
@@ -44,8 +44,19 @@
 <p class="mut">Jamar Johnson · Independent researcher · 2026-12-02 · Preprint (Zenodo) · DOI <a href="https://doi.org/10.5281/zenodo.24760158">10.5281/zenodo.24760158</a></p>
 <p class="mut">Version 2.0.0 (2026-12-02)</p>
 
+<h2>Plain summary</h2>
+<p>For a set of n distinct integers let D count missing unordered pair sums and S_2 count positive-difference occurrences beyond multiplicity two. This paper proves S_2 &lt;= 2^(-1/4) D^(3/2) + 2D. When D = o(n^(4/3)), the largest gap between successive positive differences and the largest gap between successive pair sums both tend to infinity.</p>
+<p><strong>Main result.</strong> S_2 &lt;= 2^(-1/4) D^(3/2) + 2D; when D = o(n^(4/3)) both the largest gap between successive positive differences and between successive pair sums tend to infinity.</p>
 <h2>Abstract</h2>
 <p>Version 2 corrects an omission in the attribution of the triple-difference target. On November 30, 2026, the Left to Solve contributor MBimrose proposed controlling difference occurrences beyond two, reported small-deficit computations, and recorded the window-count implication for density. This revision cites notes 726521 and 731453. An explicit 512-element example disproves the proposed finite linear inequality. The density-scale target remains open here. For a set of n distinct integers, let D count missing unordered pair sums relative to the maximum n(n+1)/2, and let S_2 count positive-difference occurrences beyond multiplicity two. This paper proves S_2 is at most 2^(-1/4) D^(3/2) + 2D. When D=o(n^(4/3)), both the largest gap between successive positive differences and the largest gap between successive pair sums tend to infinity. If every growing prefix of an infinite sequence satisfies the same deficit bound, then limsup a_n/n^2 is infinite, giving a restricted answer to a question of Cilleruelo. The paper also gives a finite density bound, a quantitative prefix bound and a criterion using a bounded number of reflections. The general quasi-Sidon questions remain open in this work. OpenAI Codex developed the arguments and computations under the author&#x27;s direction. The preprint has not been peer reviewed. Source and verification files: https://github.com/alchemist2014/left-to-solve-research/tree/91da2587c945f9febeb6f5e3d7a38b2627dd951f/additive/quasi-sidon-difference-multiplicity</p>
+<h2>Data</h2>
+<table>
+<tr><th>Quantity</th><th>Value</th></tr>
+<tr><td>bound on S_2</td><td>2^(-1/4) D^(3/2) + 2D</td></tr>
+<tr><td>deficit scale for the gap divergence</td><td>D = o(n^(4/3))</td></tr>
+<tr><td>example disproving the proposed finite linear inequality</td><td>512 elements</td></tr>
+</table>
+<p class="mut">The bounds and the counterexample.</p>
 <h2>Access</h2>
 <ul class="plain">
 <li>Full text: <a href="manuscript.pdf">manuscript.pdf</a> (PDF, CC BY 4.0)</li>
@@ -67,6 +78,7 @@
 </table>
 <h2>How to check</h2>
 <ul class="plain">
+<li><strong>This paper:</strong> The paper&#x27;s bound is a written proof; an explicit 512-element example disproves the proposed finite linear inequality.</li>
 <li>The PDF above is the full text; the proof or the argument is in the text.</li>
 <li>The Zenodo record <a href="https://doi.org/10.5281/zenodo.24760158">https://doi.org/10.5281/zenodo.24760158</a> keeps the version history and any deposited code or data.</li>
 <li>The <a href="https://alchemist2014.github.io/verification.html">Verification</a> page says which results in the corpus are machine-checked in Lean 4 and which rest on computation.</li>
