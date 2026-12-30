@@ -12,5 +12,6 @@ Publications: https://alchemist2014.github.io/publications.html (98 Zenodo prepr
 Citations: https://alchemist2014.github.io/citations.html (14 independent citing works, verified December 30, 2026)
 Research impact: https://alchemist2014.github.io/research-impact.html
 Manuscript pages: https://alchemist2014.github.io/papers/
+Datasets: https://huggingface.co/datasets/jamarjohnson/research-paper-tables and https://www.kaggle.com/datasets/jamarjohnson/research-paper-tables (counts and tables from the 98 papers, each tied to its paper, DOI and check)
 Topics: https://alchemist2014.github.io/topics/ (modular subset sums, Sidon sets, sumsets and dilates, program management and audit, stable matchings, permutation patterns, ice transfer matrices, S_h-sets)
 Independent acknowledgement: https://itsdavis.com/solved-conjectures/results/johnson-nearly-sidon-blocks/
