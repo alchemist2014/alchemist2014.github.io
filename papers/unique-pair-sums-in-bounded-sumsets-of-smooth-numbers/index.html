@@ -47,6 +47,18 @@
 <h2>Plain summary</h2>
 <p>For an infinite set of nonnegative integers contained in a sum of boundedly many positive smooth numbers from one fixed finite set of primes, assume sufficiently large integers have at most two unordered representations as sums of two members. Then there is an infinite subset whose every sum of two distinct elements has exactly one representation in the ambient set.</p>
 <p><strong>Main result.</strong> For an infinite set inside a bounded sum of positive smooth numbers for one finite prime set, with at most two unordered pair representations eventually, there is an infinite subset whose sums of two distinct elements each have exactly one representation in the ambient set.</p>
+<p><strong>The question in plain words.</strong> Suppose an infinite set of nonnegative integers sits inside a bounded sum of smooth numbers from one fixed finite prime set, and every large integer has at most two unordered representations as a sum of two members. The paper proves there is an infinite subset in which every sum of two distinct elements has exactly one representation in the ambient set, which answers restricted cases of a question of Sárközy. The unrestricted question remains open, and the paper gives examples showing that diagonals and a prescribed infinite subset cannot be required.</p>
+<p><strong>Who asked it.</strong> A. Sárközy <a href="https://doi.org/10.1007/978-3-540-32439-3_15">https://doi.org/10.1007/978-3-540-32439-3_15</a>. Sárközy asked the question for arbitrary infinite sets [1, Section 4, Problem 1].</p>
+<h2>Known values</h2>
+<table>
+<tr><th>example</th><th>property</th></tr>
+<tr><td>A = {0} union {2^i : i &gt;= 0}</td><td>difference cap two holds, yet every diagonal sum 2 * 2^i also equals 0 + 2^(i+1)</td></tr>
+<tr><td>A = {4^(2i) + 4^(2j+1) : i, j &gt;= 0} (Erdős two-lane construction)</td><td>no base-four carries in pair sums, and every sum of two distinct elements 4^(2i) + 4^(2i+1) has a second representation</td></tr>
+<tr><td>digit-sum hypothesis s_B(a) &lt;= d in base B</td><td>number of nonzero digits may replace digit sum with a change of constant</td></tr>
+</table>
+<p class="mut">The two examples in the paper that block stronger conclusions (not in the page&#x27;s Data table).</p>
+<h2>A worked example</h2>
+<p>In A = {0} union {2^i : i &gt;= 0} the cap of two holds, but no diagonal can be forced to have a unique representation: for every i &gt;= 0 the sum 2 * 2^i equals 0 + 2^(i+1). Check: 2 * 2^i = 2^(i+1) = 0 + 2^(i+1) is a second unordered representation of the same target in A, so singleton sums with equal summands cannot be required.</p>
 <h2>Abstract</h2>
 <p>For every infinite set of nonnegative integers contained in a sum of boundedly many positive smooth numbers for one fixed finite set of primes, assume sufficiently large integers have at most two unordered representations as sums of two members. Version two proves there is an infinite subset whose every sum of two distinct elements has exactly one representation in the ambient set. Two examples explain why diagonals and containment in a prescribed infinite subset cannot be required. The manuscript also gives an elementary proof for bounded digit sum in every fixed base. Six finite checkers and three supplementary Lean declarations accompany the written proof. The Lean statements concern the four-slot parity identity. The unrestricted Sárközy question remains open. OpenAI Codex developed the arguments and implementations under the author’s direction. The preprint has not been peer reviewed. Source and verification files are at https://github.com/alchemist2014/left-to-solve-research/tree/dd16e258b18f8bc7b2980cb86311aab5436d0ed9/additive/bounded-digit-singleton-sums</p>
 <h2>Data</h2>

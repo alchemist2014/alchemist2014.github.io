@@ -46,6 +46,20 @@
 <h2>Plain summary</h2>
 <p>A binary m-sequence of degree d is a periodic sequence of period M = 2^d - 1. For a window of length r, the degree discrepancy measures how unevenly the window hits the positions of each degree. Question 4 of a 2026 preprint by Joonas Paakkonen asks for an exhaustive check of the maximizing window lengths at degrees 12 and 14. This paper checks the five degrees 12 to 16 exhaustively: each has exactly two maximizing lengths, and at degree 15 the peak exceeds the square-root reference line.</p>
 <p><strong>Main result.</strong> For the five binary registers of degrees 12 to 16, each has exactly two maximizing window lengths; at degree 15 the maximum is 6154944/32767 at lengths 2687 and 30080, and the normalized peak 1.037678 exceeds 1.</p>
+<p><strong>The question in plain words.</strong> A binary m-sequence of degree d is a register of period M = 2^d - 1 whose states cycle through the M nonzero bit patterns. A window of r consecutive states hits the positions of degree j (states whose highest set bit is j) some number c_j of times; the discrepancy measures how far the c_j are from the expected r 2^j / M. Which window lengths r maximize that discrepancy over all offsets?</p>
+<p><strong>Who asked it.</strong> Joonas Pääkkönen (Question 4 of his preprint) <a href="https://arxiv.org/abs/2611.15635">https://arxiv.org/abs/2611.15635</a>. Question 4 of Joonas Pääkkönen&#x27;s An Empirical Square-Root Law for the Degree Discrepancy of Binary m-Sequences asks for an exhaustive check of the window length, naming degrees 12 and 14.</p>
+<h2>Known values</h2>
+<table>
+<tr><th>degree d</th><th>period M</th><th>maximizing lengths</th><th>maximum Delta</th><th>Delta / sqrt(M+1)</th></tr>
+<tr><td>3</td><td>7</td><td>3 and 4</td><td>6/7 = 0.857143</td><td>0.303046</td></tr>
+<tr><td>4</td><td>15</td><td>6 and 9</td><td>8/5 = 1.600000</td><td>0.400000</td></tr>
+<tr><td>12</td><td>4095</td><td>739 and 3356</td><td>151997/4095</td><td>0.579964</td></tr>
+<tr><td>14</td><td>16383</td><td>7617 and 8766</td><td>1568280/16383</td><td>0.747860</td></tr>
+<tr><td>15</td><td>32767</td><td>2687 and 30080</td><td>6154944/32767</td><td>1.037678</td></tr>
+</table>
+<p class="mut">The existing Data table on the page already gives the paper&#x27;s values for degrees 12 to 16 (period, both maximizing lengths, maximum discrepancy and its normalized value). Small degrees below were computed here from the paper&#x27;s definitions with the primitive polynomial x^3+x+1 and x^4+x+1; the paper does not tabulate them, and the author&#x27;s chosen polynomial at each degree is not given for these degrees.</p>
+<h2>A worked example</h2>
+<p>Degree 3, M = 7, polynomial x^3 + x + 1: the states are 1, x, x^2, 1+x, x+x^2, 1+x+x^2, 1+x^2 (degrees 0, 1, 2, 1, 2, 2, 2), so class sizes are 1, 2, 4. For r = 3 the integer sums S(t,3) = sum_j |7 c_j - 3*2^j| over the 7 offsets t range from 12 to 24, so 2M*Delta = 12 and Delta = 12/14 = 6/7; r = 3 and its complement r = 4 are the only maximizing lengths. Verify: slide a length-3 window over the 7 states, count c_0, c_1, c_2 in each window, and take the largest minus the smallest of S(t,3).</p>
 <h2>Abstract</h2>
 <p>For the five primitive binary registers of degrees 12 through 16 specified by Joonas Pääkkönen, exhaustive integer enumeration determines every maximizing window length in Question 4 of arXiv:2611.15635. At degree 15 the peak is 6154944/32767 at lengths 2687 and 30080, exceeding the square-root reference line. A second program confirms all five cases. The asymptotic square-root conjecture remains open. The author directed the project. OpenAI Codex developed the argument, drafted the manuscript and produced the verification programs. A separate Codex agent audited the result. This preprint has not received peer review or end-to-end Lean verification. Code and data: https://github.com/alchemist2014/msequence-exhaustive-windows/releases/tag/v1.0.0.</p>
 <h2>Data</h2>

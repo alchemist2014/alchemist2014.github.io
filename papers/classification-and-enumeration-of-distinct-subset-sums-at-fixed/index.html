@@ -47,6 +47,21 @@
 <h2>Plain summary</h2>
 <p>For every fixed positive odd shift t, all sufficiently large n-element residue sets with distinct subset sums modulo N = 2^n + t are, up to signs and units, perturbations of the binary powers given by a finite carry rule. For t &gt; 1 the number of ordinary sets is asymptotic to (c_t/2) 2^n phi(N) n^(Omega(t)-1) with a computable constant c_t; for an odd prime p the count is eventually exactly c_p 2^(n-1) phi(N).</p>
 <p><strong>Main result.</strong> For every fixed odd t &gt; 1 the number of ordinary exact n-element sets modulo 2^n + t is asymptotic to (c_t/2) 2^n phi(N) n^(Omega(t)-1) with a computable c_t; for an odd prime p it is eventually exactly c_p 2^(n-1) phi(N).</p>
+<p><strong>The question in plain words.</strong> For a fixed odd shift t, how many n-element subsets of Z/(2^n+t) have all 2^n subset sums distinct, and what do they look like once n is large? The paper shows that every sufficiently large exact set is, up to signs and multiplication by a unit, a perturbation of the binary powers governed by a finite carry rule, and it counts such sets. The count is asymptotic for every odd shift and eventually exact at prime shifts; the starting rank is ineffective.</p>
+<p><strong>Who asked it.</strong> Stijn Cambie, Jun Gao, Younjin Kim and Hong Liu <a href="https://arxiv.org/abs/2308.03748">https://arxiv.org/abs/2308.03748</a>. In Section 7 of their author preprint they asked about the number and structure of exact sets at fixed shifts.</p>
+<h2>Known values</h2>
+<table>
+<tr><th>shift t</th><th>n</th><th>N = 2^n + t</th><th>enumerated exact sets</th><th>c_t 2^(n-1) phi(N)</th></tr>
+<tr><td>3</td><td>3</td><td>11</td><td>40</td><td>1 * 4 * 10 = 40</td></tr>
+<tr><td>3</td><td>4</td><td>19</td><td>144</td><td>1 * 8 * 18 = 144</td></tr>
+<tr><td>3</td><td>5</td><td>35</td><td>384</td><td>1 * 16 * 24 = 384</td></tr>
+<tr><td>5</td><td>3</td><td>13</td><td>96</td><td>3 * 4 * 12 = 144 (not yet equal)</td></tr>
+<tr><td>5</td><td>4</td><td>21</td><td>288</td><td>3 * 8 * 12 = 288</td></tr>
+<tr><td>5</td><td>5</td><td>37</td><td>1728</td><td>3 * 16 * 36 = 1728</td></tr>
+</table>
+<p class="mut">Exact counts of n-element sets with distinct subset sums modulo 2^n + t, obtained here by exhaustive enumeration and compared with the prime-shift formula c_p 2^(n-1) phi(N).</p>
+<h2>A worked example</h2>
+<p>Take t = 3 and n = 3, so N = 2^3 + 3 = 11. Of the C(11,3) = 165 three-element subsets of Z/11, exactly 40 have 2^3 subset sums that are distinct modulo 11, matching c_3 2^(n-1) phi(N) = 1 * 2^2 * phi(11) = 4 * 10 = 40. Check: the enumerated count 40 equals 4 * 10; the prime shift t = 5 shows the &#x27;eventually&#x27; clause, since n = 3 gives 96 sets while 3 * 2^2 * phi(13) = 144, and n = 4 gives 288 = 3 * 2^3 * phi(21).</p>
 <h2>Abstract</h2>
 <p>Version 2 corrects the background statement in version 1 that described the classical integer distinct subset sums conjecture (Erdős problem 1) as open. The FrontierMath Erdős benchmark reports a Lean-checked disproof. Proof and benchmark provenance: https://github.com/tadamcz/erdos1 . Formal statement: https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1.lean . The main results in this manuscript have written proofs and concern modular subset sums. For every fixed positive odd shift, all sufficiently large sets of distinct modular subset sums belong to the binary perturbation family described by a finite carry rule. The paper gives the asymptotic count for each odd shift and an eventual exact count for prime shifts. For shift nine the count is asymptotic to n times 2 to the n times the totient of the modulus divided by four. The proof treats finite components in the limiting group by rational localization of binomial logarithms. The compactness argument gives no explicit starting rank. OpenAI Codex developed the arguments and computations under the author&#x27;s direction. The preprint has not been peer reviewed. Source and verification files: https://github.com/alchemist2014/left-to-solve-research/tree/63d382b759bc75acb75775b906cfb5295147e114/additive/odd-shift-classification</p>
 <h2>Data</h2>

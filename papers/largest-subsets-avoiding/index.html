@@ -46,6 +46,20 @@
 <h2>Plain summary</h2>
 <p>For each fixed positive integer L, this paper determines the asymptotic maximum proportion of an affine integer lift of a planar Singer, quadratic Bose-Chowla or Ruzsa Sidon set that can avoid Lx+y+z = w. The answer is (L+1)/(L+2), also when only solutions on four distinct marks are forbidden. The upper interval attains it.</p>
 <p><strong>Main result.</strong> For every fixed positive integer L the asymptotic maximum proportion of an affine lift avoiding Lx+y+z = w is (L+1)/(L+2), also when only solutions on four distinct marks are forbidden.</p>
+<p><strong>The question in plain words.</strong> Fix an integer L &gt;= 1 and take a classical cyclic Sidon set (Singer, Bose-Chowla or Ruzsa) in Z/vZ, then lift it to ordinary integers in {1, ..., v} by an affine map. How large a subset can avoid every ordinary integer solution of Lx + y + z = w? The same question is asked when only solutions on four distinct marks are forbidden.</p>
+<p><strong>Who asked it.</strong> P. Erdős (Erdős problem 864, the reflected Sidon construction); the L-weighted four-variable version is the author&#x27;s own <a href="https://www.erdosproblems.com/864">https://www.erdosproblems.com/864</a>. In the reflected construction for Erdős problem 864, S union (-S) has only its central sum repeated if S is positive Sidon and has no ordinary solution of x + y + z = w. ... Erdős and Freud studied such symmetric constructions [4]. The problem discussion records the reduction, shifted Singer experiments, and a parity obstruction [5].</p>
+<h2>Known values</h2>
+<table>
+<tr><th>L</th><th>asymptotic maximum proportion (L+1)/(L+2)</th><th>exact maximum for the Singer set at q = 2 (v = 7, k = 3)</th></tr>
+<tr><td>1</td><td>2/3 = 0.666667</td><td>2 of 3</td></tr>
+<tr><td>2</td><td>3/4 = 0.750000</td><td>not computed here</td></tr>
+<tr><td>3</td><td>4/5 = 0.800000</td><td>not computed here</td></tr>
+<tr><td>5</td><td>6/7 = 0.857143</td><td>not computed here</td></tr>
+<tr><td>8</td><td>9/10 = 0.900000</td><td>not computed here</td></tr>
+</table>
+<p class="mut">The existing Data table on the page reports the size of the finite tests, not the answer. The answer is the relative size (L+1)/(L+2) for every fixed L; the values below are that formula plus one exact small case computed here.</p>
+<h2>A worked example</h2>
+<p>L = 1, Singer set at q = 2: v = q^2 + q + 1 = 7, k = q + 1 = 3, and T = {1, 2, 4} (a perfect difference set: its 6 ordered differences are 1,...,6). The full set fails, since 1 + 1 + 2 = 4 is a solution of x + y + z = w. Each two-element subset avoids the equation (the only sums of three terms from {1,2} are 3, 4, 5, 6 and neither 1 nor 2 equals one of them), so the maximum is 2 = (L+1)/(L+2) * k = 2/3 * 3. Verify: check the 6 ordered triples (x,y,z) from T and see whether x+y+z is in T.</p>
 <h2>Abstract</h2>
 <p>For each fixed positive integer L, this paper determines the asymptotic maximum proportion of an affine integer lift of a planar Singer, quadratic Bose-Chowla or Ruzsa Sidon set that can avoid Lx+y+z=w. The answer is (L+1)/(L+2), also when only solutions on four distinct marks are forbidden. The same constant is the leading exponent in the number of avoiding subsets, in base two per mark. The upper interval attains it, and for L greater than one every asymptotically extremal subset differs from it on a vanishing proportion of the marks. At L equal to one, the result gives a sharp limitation on exactly reflected sets built from the three families in their natural enclosing interval. The general extremal question in Erdős problem 864 remains open. OpenAI Codex developed the arguments and computations under the author&#x27;s direction. The preprint has not been peer reviewed. Source and verification files: https://github.com/alchemist2014/left-to-solve-research/tree/a0fd0d229cf0ad991952f09e31d1786897f7cff8/additive/reflected-sidon-deletion</p>
 <h2>Data</h2>

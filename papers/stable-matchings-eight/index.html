@@ -47,6 +47,19 @@
 <h2>Plain summary</h2>
 <p>Eight workers and eight positions, each with a strict ranking of the other side. A matching is stable when no worker and position would both rather pair with each other. How many stable matchings can one market have at most? At order eight the answer is 268. A construction of Irving and Leather attains it, and this paper proves that no market has more, by a computer-assisted case check.</p>
 <p><strong>Main result.</strong> The maximum number of stable perfect matchings in an eight-by-eight market with strict complete preferences is 268 (attained by the Irving-Leather construction); the Ghorbani-Mnich degree-dependent bound gives 545, and the paper&#x27;s frontier and overlapping-window certificates give 268.</p>
+<p><strong>The question in plain words.</strong> Take n workers and n positions, each with a strict ranking of the other side. A matching is stable when no worker and position would both rather pair with each other than with their assigned partners. How many stable matchings can a single market have at most? At order eight the question is whether the Irving-Leather construction of 268 is the most any market allows.</p>
+<p><strong>Who asked it.</strong> Left to Solve problem page IrvingLeather.irving_leather_pow_two (built on Irving and Leather&#x27;s 1986 construction and Thurber&#x27;s computations) <a href="https://lefttosolve.com/p/IrvingLeather.irving_leather_pow_two">https://lefttosolve.com/p/IrvingLeather.irving_leather_pow_two</a>. This gives the case of eight per side of the power-of-two conjecture. ... Irving and Leather · Left to Solve problem · Thurber</p>
+<h2>Known values</h2>
+<table>
+<tr><th>order n</th><th>maximum number of stable matchings</th><th>source</th></tr>
+<tr><td>1</td><td>1</td><td>computed here over the 1 profile</td></tr>
+<tr><td>2</td><td>2</td><td>computed here over all 16 profiles</td></tr>
+<tr><td>3</td><td>3</td><td>computed here over all 46,656 profiles</td></tr>
+<tr><td>8</td><td>268</td><td>paper (Theorem), attained by Irving-Leather; upper bound 268</td></tr>
+</table>
+<p class="mut">The existing Data table on the page already covers the paper&#x27;s values (268 attained, 545 from the Ghorbani-Mnich bound). Small orders below are exact counts computed by brute force over all preference profiles for this entry.</p>
+<h2>A worked example</h2>
+<p>n = 2. Workers 1, 2 and positions 0, 1; workers rank 0 above 1 and 1 above 0 respectively, while positions rank worker 1 above 0 and worker 0 above 1. Both matchings (1-&gt;0, 2-&gt;1) and (1-&gt;1, 2-&gt;0) are stable, and no profile has more: checking all 16 profiles (2! orderings per side, 4 profiles per side, 4 x 4 = 16) gives maximum 2. Verify: list the 16 profiles and test each of the 2 matchings for a blocking pair.</p>
 <h2>Abstract</h2>
 <p>A computer-assisted proof bounds the number of stable matchings by 268 at order eight, matching the earlier Irving-Leather construction. Version 1.0.1 credits the exchange-history normalization of Ghorbani and Mnich (Lemma 2.4, Lemma 3.2 and Proposition 3.5), and records the upper bound of 545 obtained by specializing their degree-dependent estimate. The finite frontier and overlapping-window arguments give the upper bound of 268. The author directed the research. OpenAI Codex developed the proof and programs. This preprint awaits external peer review.</p>
 <h2>Data</h2>

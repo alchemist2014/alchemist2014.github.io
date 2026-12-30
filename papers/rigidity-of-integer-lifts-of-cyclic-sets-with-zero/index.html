@@ -46,6 +46,20 @@
 <h2>Plain summary</h2>
 <p>In a prime cyclic group, take a set A in which every sum that occurs has exactly two representations a + b (a &lt;= b allowed). Write A as an integer set in [0, M] with both endpoints present and set D = 2M - p. This paper shows that the overlap of the lift beyond half the modulus, together with the sums represented once in [0, D], determine the whole lift and the prime - apart from one exception shared by p = 3 and p = 5.</p>
 <p><strong>Main result.</strong> D and the integer sums represented once in [0, D] determine the entire lift and the prime, with exactly one exception shared by primes 3 and 5; for every epsilon &gt; 0 at most O_epsilon(X^epsilon) primes p &lt;= X admit a lift with D &lt;= c_epsilon (log p)^2.</p>
+<p><strong>The question in plain words.</strong> In a prime cyclic group Z/pZ, call a set A of at least two residues balanced if every sum that occurs has exactly two unordered representations (a + b with a &lt;= b allowed, repeats of an element inside a pair permitted). Normalize an affine image to integers in [0, M] with both 0 and M present and put D = 2M - p. Which such sets exist, and do the two fringes of the lift determine it?</p>
+<p><strong>Who asked it.</strong> The question is the author&#x27;s own (no external question cited in the paper); it caps the uncapped problem of Granville and Kopparty recorded as Problem 27 in Green&#x27;s 100 Open Problems <a href="https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf">https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf</a>. The full group at p = 3 and any four residues at p = 5 have this property; Scheinerman&#x27;s Table 3.1 [10] explicitly exhibits the full set and the four-element interval. These witnesses also appear in OEIS A398173 [9]. Are there any others? The question here imposes an upper multiplicity on the uncapped problem of Granville and Kopparty recorded by Green [13, Problem 27].</p>
+<h2>Known values</h2>
+<table>
+<tr><th>prime p</th><th>number of sets A in Z/pZ with r_A(s) in {0,2} for all s</th><th>sets</th></tr>
+<tr><td>3</td><td>1</td><td>the full set {0,1,2}</td></tr>
+<tr><td>5</td><td>5</td><td>the full set and the four 4-element subsets (including the interval {0,1,2,3})</td></tr>
+<tr><td>7</td><td>0</td><td>none</td></tr>
+<tr><td>11</td><td>0</td><td>none</td></tr>
+<tr><td>13</td><td>0</td><td>none</td></tr>
+</table>
+<p class="mut">The existing Data table on the page gives the uncapped minima m(p) and caps u(p) for primes 53 to 79. Small primes below were enumerated here: every set with all sum multiplicities equal to 2, over all primes p &lt;= 13.</p>
+<h2>A worked example</h2>
+<p>The exceptional pair of Theorem 2. At p = 3, A = {0,1,2}: sums 0 = 0+0 = 1+2, 1 = 0+1 = 2+2, 2 = 0+2 = 1+1, each exactly twice; M = 2 and D = 2M - p = 1, with singleton sum set L = {0,1}. At p = 5, A = {0,1,2,3}: sums 0 = 0+0 = 2+3, 1 = 0+1 = 3+3, 2 = 0+2 = 1+1, 3 = 0+3 = 1+2, 4 = 1+3 = 2+2, again each exactly twice; M = 3, D = 2M - p = 1, L = {0,1}. Both lifts have the same signature (D, L) = (1, {0,1}), the one signature shared by two primes. Verify: tally the C(k+1,2) unordered pairs of each set modulo p.</p>
 <h2>Abstract</h2>
 <p>For sets in a group of prime order whose occupied sums each have exactly two unordered representations, the overlap of an interval lift beyond half the modulus and its low singleton sums determine the whole lift. One signature is shared by primes 3 and 5. A counting theorem for bounded colour multiplicity in proper edge colourings gives a logarithm-squared overlap bound outside a zero-density set of primes. The manuscript distinguishes its two-ended reconstruction and independent exhaustive checks from earlier computations for unrestricted multiplicities. The existence of further examples remains open. OpenAI Codex developed the arguments and computations under the author&#x27;s direction. The preprint has not been peer reviewed. Source and verification files: https://github.com/alchemist2014/left-to-solve-research/tree/4acfe7ca9cfd3cc8d468eb526b1e8834f633f612/additive/cyclic-zero-or-two</p>
 <h2>Data</h2>
