@@ -7,6 +7,8 @@ GitHub: https://github.com/alchemist2014
 OpenAlex: https://openalex.org/A5165068269
 OSF: https://osf.io/8mrf7/
 SciProfiles: https://sciprofiles.com/profile/jamar-johnson
+Hugging Face: https://huggingface.co/jamarjohnson
+Kaggle: https://www.kaggle.com/jamarjohnson
 Profiles: https://alchemist2014.github.io/research-profiles.html (ORCID, Google Scholar, OpenAlex, Semantic Scholar, SSRN, Zenodo, GitHub, OEIS, Academia.edu, LinkedIn, OpenReview, Loop, Synapse, OSF, SciProfiles, HAL, Figshare)
 Publications: https://alchemist2014.github.io/publications.html (98 Zenodo preprints + 1 SSRN working paper)
 Citations: https://alchemist2014.github.io/citations.html (14 independent citing works, verified December 30, 2026)
