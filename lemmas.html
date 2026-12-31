@@ -27,7 +27,7 @@
 <p class="crumbs"><a href="https://alchemist2014.github.io/">Home</a> / Research / Lemma library</p>
 <article class="prose">
 <h1>Open problem lemmas</h1>
-<p><strong>Open problem lemmas</strong> is a library of checked Lean 4 files for steps, lemmas and partial bounds in open problems. Version 1.3.0 contains 89 checked Lean 4 files in 28 problem folders, released December 30, 2026, under the Apache-2.0 license. Every file imports Mathlib only and checks with the Lean kernel on the standard axioms <code>propext</code>, <code>Classical.choice</code> and <code>Quot.sound</code>. The toolchain is Lean 4.33.1 with Mathlib v4.33.1.</p>
+<p><strong>Open problem lemmas</strong> is a library of checked Lean 4 files for steps, lemmas and partial bounds in open problems. Version 1.3.0 contains 89 checked Lean 4 files in 28 problem folders, released December 30, 2026 (Zenodo publication date December 31, 2026), under the Apache-2.0 license. Every file imports Mathlib only and checks with the Lean kernel on the standard axioms <code>propext</code>, <code>Classical.choice</code> and <code>Quot.sound</code>. The toolchain is Lean 4.33.1 with Mathlib v4.33.1.</p>
 <p>The library lives at <a href="https://github.com/alchemist2014/open-problem-lemmas">github.com/alchemist2014/open-problem-lemmas</a> (release v1.3.0) and is archived on Zenodo at <a href="https://doi.org/10.5281/zenodo.25818720">10.5281/zenodo.25818720</a>. Each problem folder has a README that states the result in plain words, its status, what stays open, the axioms, the sources, and the AI model that wrote the files. Correctness rests on the Lean kernel check: a file is in the library because the kernel accepts it, and no step is offered as a proof of the problem it comes from. Partial results are called partial.</p>
 
 <h2>What you can reuse</h2>
@@ -38,7 +38,7 @@
 <li><strong>Helper lemmas with independent value.</strong> Several files prove small results that are useful on their own, such as a Mathlib-only proof of the prime number theorem in the theta form (<code>chebyshev_asymptotic</code>), a Borel-Caratheodory derivative estimate, a four-slot parity rigidity lemma and an unboundedness result for the Thue-Morse reduced abelian complexity.</li>
 <li><strong>Statements to attack.</strong> The CONDITIONAL theorems reduce a target to a named hypothesis, so a reader can work on the hypothesis alone. The folder READMEs list what stays open.</li>
 </ul>
-<p>One naming caution from the index: some helper names repeat across modules (for example <code>Closure</code>, <code>DeletionCounts</code> and <code>Odd</code> in <code>deletion_counts</code>, and <code>L5_lemma1</code> and <code>L5b_lemma1_ox</code> in <code>erdos_950</code>). Where two modules share a name, import them in separate files or separate import groups, not together.</p>
+<p>One naming caution from the index: some helper names repeat across modules (for example <code>Closure</code>, <code>DeletionCounts</code> and <code>Odd</code> in <code>deletion_counts</code>, and <code>L5_lemma1_of_shortInterval</code> in <code>L5_lemma1</code> and <code>L5b_lemma1_ox</code> in <code>erdos_950</code>). Where two modules share a name, import them in separate files or separate import groups, not together.</p>
 
 <h2>Index by subject</h2>
 <p>The 28 problem folders of version 1.3.0 are grouped under the six subject headings of the index. The full list of theorems, with the copyable import line for each, is in <a href="https://github.com/alchemist2014/open-problem-lemmas/blob/main/INDEX.md">INDEX.md</a>.</p>
@@ -120,12 +120,12 @@
 <tr><td>erdos_827</td><td><code>H5Block.exists_rainbow_four</code></td><td>the H5 block</td></tr>
 <tr><td>erdos_827</td><td><code>erdos827_P4_last_step_from_H5</code></td><td>H1 to H5 and htwo</td></tr>
 <tr><td>erdos_827</td><td><code>platform_of_two_dense_radius_step</code></td><td>the named step TwoDenseRadiusStep</td></tr>
-<tr><td>erdos_950</td><td><code>L6_asymptotic_of_PNTReplacement</code> (L6c)</td><td>PNTReplacement</td></tr>
-<tr><td>erdos_950</td><td><code>PNTReplacement_of_inner</code> (L6d)</td><td>InnerReplacement</td></tr>
-<tr><td>erdos_950</td><td><code>thetaRatePow_inv11</code> (L6e)</td><td>ExplicitFormulaBound</td></tr>
-<tr><td>erdos_950</td><td><code>explicitFormulaBound_of_zeroCount_perron</code> (L6g)</td><td>ZeroCountBound and PerronTruncationBound</td></tr>
-<tr><td>fourier_gap</td><td><code>cut_and_repair</code>, <code>arbitrary_targets</code>, <code>unroll_sidon</code> (Repair)</td><td><code>seed : Perfect A v</code> (a cyclic planar difference set, known for prime powers and open in general)</td></tr>
-<tr><td>oeis_a033093</td><td><code>finite_classification</code>, <code>classification_from_coprime_check</code>, <code>classification_from_ternary_check</code></td><td><code>check</code></td></tr>
+<tr><td>erdos_950</td><td><code>L6_asymptotic_of_PNTReplacement</code>, <code>L6_epsilon_form</code> (L6c)</td><td>PNTReplacement</td></tr>
+<tr><td>erdos_950</td><td><code>PNTReplacement_of_inner</code>, <code>PNTReplacement_of_inner_of_ThetaRate</code> (L6d)</td><td>InnerReplacement</td></tr>
+<tr><td>erdos_950</td><td><code>thetaRatePow_inv11</code>, <code>thetaRatePow_inv20</code> (L6e)</td><td>ExplicitFormulaBound</td></tr>
+<tr><td>erdos_950</td><td><code>explicitFormulaBound_of_zeroCount_perron</code>, <code>explicitFormulaBound_of_perron_harmonic</code>, <code>harmonicFinsetSum_of_zeroCount</code>, <code>harmonicZeroBound_of_zeroCount</code> (L6g)</td><td>ZeroCountBound and PerronTruncationBound</td></tr>
+<tr><td>fourier_gap</td><td><code>unroll_sidon</code>, <code>row</code>, <code>rounded</code>, <code>cut_and_repair</code>, <code>arbitrary_targets</code>, <code>initial_run</code> (Repair)</td><td><code>seed : Perfect A v</code> (a cyclic planar difference set, known for prime powers and open in general)</td></tr>
+<tr><td>oeis_a033093</td><td><code>finite_classification</code>, <code>classification_from_coprime_check</code>, <code>classification_from_ternary_check</code>, and the private helper <code>classification_from_mersenne</code></td><td><code>check</code></td></tr>
 <tr><td>wp_hodge_conjecture</td><td>the four ladder main theorems of H3</td><td>the ladder hypotheses H1 to H4</td></tr>
 </table>
 <p>Every other theorem in the library is unconditional and rests only on <code>propext</code>, <code>Classical.choice</code> and <code>Quot.sound</code>. A conditional theorem is a step, not a proof of the problem it comes from. The same holds for the unconditional ones: a step is never a proof of the problem, and partial results are called partial. The Erdos 827 folder states this in its README, and the Erdos 950 folder marks L6j as partial because the truncated Perron kernel estimates named in its docstring are not yet in Lean.</p>
