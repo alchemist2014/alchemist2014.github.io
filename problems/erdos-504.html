@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Erdos problem 504 (Sendov&#x27;s conjecture): two small checked Lean 4 lemmas (the conjecture is not proved here) | Jamar Johnson</title>
-<meta name="description" content="Erdos problem 504 (Sendov&#x27;s conjecture): two small checked Lean 4 lemmas (the cycle independence bound and the five-centre profile bound). The conjecture is not proved here.">
+<title>Erdos problem 504 (Blumenthal&#x27;s minimax angle problem, the angle problem Sendov solved in 1995): two small checked Lean 4 lemmas (the conjecture is not proved here) | Jamar Johnson</title>
+<meta name="description" content="Erdos problem 504 (Blumenthal&#x27;s minimax angle problem; Sendov 1995 gave the determination, reported with a gap being checked): two small checked Lean 4 lemmas (the cycle independence bound and the five-center profile bound). The conjecture is not proved here.">
 <link rel="canonical" href="https://alchemist2014.github.io/problems/erdos-504.html">
 <meta property="og:type" content="profile">
-<meta property="og:title" content="Erdos problem 504 (Sendov&#x27;s conjecture): two small checked Lean 4 lemmas (the conjecture is not proved here) | Jamar Johnson">
-<meta property="og:description" content="Erdos problem 504 (Sendov&#x27;s conjecture): two small checked Lean 4 lemmas (the cycle independence bound and the five-centre profile bound). The conjecture is not proved here.">
+<meta property="og:title" content="Erdos problem 504 (Blumenthal&#x27;s minimax angle problem, the angle problem Sendov solved in 1995): two small checked Lean 4 lemmas (the conjecture is not proved here) | Jamar Johnson">
+<meta property="og:description" content="Erdos problem 504 (Blumenthal&#x27;s minimax angle problem; Sendov 1995 gave the determination, reported with a gap being checked): two small checked Lean 4 lemmas (the cycle independence bound and the five-center profile bound). The conjecture is not proved here.">
 <meta property="og:url" content="https://alchemist2014.github.io/problems/erdos-504.html">
 <meta name="author" content="Jamar Johnson">
 <meta name="citation_author" content="Jamar Johnson">
@@ -26,11 +26,11 @@
 <main id="main">
 <p class="crumbs"><a href="https://alchemist2014.github.io/">Home</a> / Problems / Erdos 504</p>
 <article class="prose">
-<h1>Erdos problem 504 (Sendov's conjecture): two small checked Lean 4 lemmas (the conjecture is not proved here)</h1>
-<p>These are two small checked Lean 4 lemmas toward Erdos problem 504 (Sendov's conjecture); the conjecture is not proved here. The folder holds two files with three unconditional theorems: a bound on 2-separated subsets of a cycle, and a weight bound for a five-element profile. Both are partial lemmas toward a Lean formalization of the determination of the angle &alpha;_n, and neither one settles the problem.</p>
+<h1>Erdos problem 504 (Blumenthal's minimax angle problem, the angle problem Sendov solved in 1995): two small checked Lean 4 lemmas (the conjecture is not proved here)</h1>
+<p>These are two small checked Lean 4 lemmas toward Erdos problem 504, Blumenthal's minimax angle problem (Sendov's 1995 determination is the published solution, not formalized here); the conjecture is not proved here. The folder holds two files with three unconditional theorems: a bound on 2-separated subsets of a cycle, and a weight bound for a five-element profile. Both are partial lemmas toward a Lean formalization of the determination of the angle &alpha;_n, and neither one settles the problem.</p>
 
 <h2>The question in plain words</h2>
-<p>Let &alpha;_n be the supremum of all &alpha; with 0 &le; &alpha; &le; &pi; such that in every set A of n points of the plane there are three distinct points x, y, z in A whose angle xyz is at least &alpha;. The problem, known as Blumenthal's problem, asks for the value of &alpha;_n. Szekeres (1941) proved lower bounds, and Erdős and Szekeres (1960) showed &alpha;_(2^n) = &alpha;_(2^n - 1) = &pi;(1 - 1/n) and suggested &alpha;_N = &pi;(1 - 1/n) for 2^(n-1) &lt; N &le; 2^n. Sendov (1992) disproved the suggestion, and Sendov (1995) gave the complete determination: &alpha;_N = &pi;(1 - 1/n) when 2^(n-1) + 2^(n-3) &lt; N &le; 2^n, and &alpha;_N = &pi;(1 - 2/(2n-1)) when 2^(n-1) &lt; N &le; 2^(n-1) + 2^(n-3).</p>
+<p>Let &alpha;_n be the supremum of all &alpha; with 0 &le; &alpha; &le; &pi; such that in every set A of n points of the plane there are three distinct points x, y, z in A whose angle xyz is at least &alpha;. The problem, known as Blumenthal's problem, asks for the value of &alpha;_n. Szekeres (1941) proved the upper bound &alpha;_(2^n) &le; &pi;(1 - 1/n) and a lower bound for 2^n + 1 points, and Erdős and Szekeres (1960) showed &alpha;_(2^n) = &alpha;_(2^n - 1) = &pi;(1 - 1/n) and suggested &alpha;_N = &pi;(1 - 1/n) for 2^(n-1) &lt; N &le; 2^n. Sendov (1992) disproved the suggestion, and Sendov (1995) gave the complete determination: &alpha;_N = &pi;(1 - 1/n) when 2^(n-1) + 2^(n-3) &lt; N &le; 2^n, and &alpha;_N = &pi;(1 - 2/(2n-1)) when 2^(n-1) &lt; N &le; 2^(n-1) + 2^(n-3). The Left to Solve page lists the variant both as a known result to formalize and as reported solved elsewhere and being checked; a public report on the erdosproblems repository (issue 494, 26 October 2026) reports a gap in the lower-bound argument of the 1995 proof (Lemma 4.1) and suggests the problem be marked open for non-dyadic N &ge; 21.</p>
 <p>The problem page is <a href="https://www.erdosproblems.com/504">erdosproblems.com/504</a>; the statement the library works toward is the variant <a href="https://lefttosolve.com/p/Erdos504.erdos_504.variants.sendov">Erdos504.erdos_504.variants.sendov</a> on Left to Solve. That page notes that erdosproblems.com prints the second branch as &pi;(1 - 1/(2n-1)), which would give &alpha;_5 = 4&pi;/5 &gt; &alpha;_6 = 2&pi;/3 even though &alpha;_N is nondecreasing in N, and it uses 1 - 2/(2n-1) with n shifted by one.</p>
 
 <h2>What is known and who proved it</h2>
