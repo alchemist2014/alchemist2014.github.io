@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gao and Huang coefficients: nonnegativity of ordinary coefficients in Lean 4 | Jamar Johnson</title>
+<meta name="description" content="Gao and Huang coefficients: the alternating sign pattern and nonnegativity of the ordinary coefficients of the normalized walk polynomial, checked in Lean 4.">
+<link rel="canonical" href="https://alchemist2014.github.io/problems/gao-huang-coefficients.html">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Gao and Huang coefficients: nonnegativity of ordinary coefficients in Lean 4 | Jamar Johnson">
+<meta property="og:description" content="Gao and Huang coefficients: the alternating sign pattern and nonnegativity of the ordinary coefficients of the normalized walk polynomial, checked in Lean 4.">
+<meta property="og:url" content="https://alchemist2014.github.io/problems/gao-huang-coefficients.html">
+<meta name="author" content="Jamar Johnson">
+<meta name="citation_author" content="Jamar Johnson">
+<link rel="stylesheet" href="https://alchemist2014.github.io/assets/style.css">
+<link rel="alternate" type="application/atom+xml" title="Jamar Johnson: research updates" href="https://alchemist2014.github.io/feed.xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <a class="brand" href="https://alchemist2014.github.io/">Jamar Johnson</a>
+  <nav aria-label="Primary"><ul>
+<li><a href="https://alchemist2014.github.io/index.html">Home</a></li><li><a href="https://alchemist2014.github.io/biography.html">Biography</a></li><li><a href="https://alchemist2014.github.io/research-profiles.html">Profiles</a></li><li><a href="https://alchemist2014.github.io/research.html">Research</a></li><li><a href="https://alchemist2014.github.io/topics/index.html">Topics</a></li><li><a href="https://alchemist2014.github.io/publications.html">Publications</a></li><li><a href="https://alchemist2014.github.io/citations.html">Citations</a></li><li><a href="https://alchemist2014.github.io/research-impact.html">Impact</a></li><li><a href="https://alchemist2014.github.io/verification.html">Verification</a></li><li><a href="https://alchemist2014.github.io/software.html">Software</a></li><li><a href="https://alchemist2014.github.io/education.html">Education</a></li><li><a href="https://alchemist2014.github.io/updates.html">Updates</a></li><li><a href="https://alchemist2014.github.io/contact.html">Contact</a></li>
+  </ul></nav>
+</header>
+<main id="main">
+<p class="crumbs"><a href="https://alchemist2014.github.io/">Home</a> / Problems / Gao and Huang coefficients</p>
+<article class="prose">
+<h1>Gao and Huang coefficients: the alternating sign pattern of the normalized walk polynomial</h1>
+<p>One Lean 4 file of the library (version 1.3.0) treats the walk polynomials studied by Gao and Huang, and the library index names two theorems from this folder: the sign pattern of the ordinary coefficients of the normalized walk polynomial, and the nonnegativity of the coefficients of the positive walk polynomial. The folder README calls the work a partial result and a refinement of a known walk enumeration. A step is not a proof of a new enumeration.</p>
+
+<h2>The question in plain words</h2>
+<p>Fix a commutative ring A and a sequence v of elements of A, and set lower v 0 = 0 and lower v (k + 1) = v k. Two arrays of polynomials are defined by recursion. The walk array is walk w 0 k = 1 if k = 0 and 0 otherwise, and walk w (m + 1) k = lower (walk w m) k + w k * walk w m (k + 1). The normalized array is normalized x 0 k = 1 if k = 0 and 0 otherwise, and normalized x (m + 1) k = lower (normalized x m) k + normalized x m k + (k + 1)(x - k - 1) normalized x m (k + 1).</p>
+<p>The question is the sign pattern of the coefficients of normalized X m k as a polynomial in X with integer coefficients. The statement proved here is that for all m, k and j, the coefficient of X^j in normalized X m k multiplied by (-1)^((m - k)/2 + j) is nonnegative; that is, the coefficients of the normalized walk polynomial alternate in sign. The companion statement is that with the weight sequence weight x k = (k + 1)(x - k) replaced by the polynomial weight positiveWeight k = (k + 1)(X + k), every coefficient of walk positiveWeight m k is nonnegative. The README describes these as the polynomials built from the products (h + 1)(x + h) that Gao and Huang study.</p>
+
+<h2>What is known and who proved it</h2>
+<p>The source is R. Gao and J. Huang, <em>Alternating Sums in Compositions</em>, <a href="https://arxiv.org/abs/2611.01919">arXiv:2611.01919</a> (2026), Remarks 4.3 and 7.2: Gao and Huang study the alternating sum of the parts of a composition, with a coin-flipping interpretation, and ask about the coefficients of the associated polynomials. Their Theorem 4.2 evaluates the counts for general k by a spectral sum, and their Corollary 6.2 identifies the k = 0 coefficients through a power of the secant. The powers of tangent and secant, and their permutation interpretations (the tangent and secant numbers count alternating permutations, the classical result of André), are established objects, as is the hypercube walk generating function of Goulden and Jackson. The folder README records that the priority of the coefficient-sign statement is unconfirmed, and that the fixed-k generating function was derived earlier in the project's own work.</p>
+<p>A web search on 31 December 2026 did not identify a published statement of the coefficient-sign inequality, which agrees with the README note that priority is unconfirmed. The Lean file is therefore best read as a checked proof of the sign pattern and of the nonnegativity statement, not as a claim of a new enumeration. The README records that the folder is not submitted to Left to Solve.</p>
+
+<h2>What these files prove</h2>
+<p>The library is version 1.3.0 of <a href="https://github.com/alchemist2014/open-problem-lemmas">open-problem-lemmas</a> (89 checked Lean 4 files in 28 problem folders, Zenodo archive <a href="https://doi.org/10.5281/zenodo.25818720">10.5281/zenodo.25818720</a>, Apache-2.0). The Lean file in this folder was written by OpenAI Codex, and the model column of the index records that Kimi K3.1 Pro supplied the earlier local derivation of the fixed-k generating function; correctness rests on the Lean kernel check. The file reports only the standard axioms propext, Classical.choice and Quot.sound.</p>
+<table>
+<tr><th>Theorem</th><th>What it says</th><th>Assumptions</th><th>Status</th><th>File</th></tr>
+<tr><td><code>GaoHuang.ordinary_sign</code></td><td>For all m, k and j, (-1)^((m - k)/2 + j) times the coefficient of X^j in normalized X m k is nonnegative, the alternating sign pattern of the ordinary coefficients.</td><td>none</td><td>Unconditional</td><td>GaoHuang.lean</td></tr>
+<tr><td><code>GaoHuang.positive_walk</code></td><td>Every coefficient of walk positiveWeight m k is nonnegative, where positiveWeight k = (k + 1)(X + k).</td><td>none</td><td>Unconditional</td><td>GaoHuang.lean</td></tr>
+</table>
+<p>Neither theorem has a hypothesis: both hold for all m, k (and j) over the integer polynomials, so the Assumptions cell is "none" for each. The file also proves the supporting identities the two statements rest on: the expansion of normalized x m k in the walk array (expansion), the vanishing of walk w m k when m &lt; k or the parities of m and k differ (walk_support), the sign change of the walk array under negating the weight sequence (walk_neg), the reflection identity that expresses normalized (-X) m k through walk positiveWeight m k or through (k + 1) times walk positiveWeight m (k + 1) according to the parity of m - k (reflected), and the naturality of normalized under ring homomorphisms (map_normalized). Both indexed theorems are unconditional: no hypothesis is an open problem, and the sign statement is proved, not assumed.</p>
+
+<h2>What stays open</h2>
+<ul class="plain">
+<li>The priority of the coefficient-sign statement is unconfirmed: the folder README records that it is not known whether the inequality appears in the literature on the Gao and Huang walk enumeration.</li>
+<li>The fixed-k generating function was derived earlier, so the folder adds a checked proof of the sign pattern rather than a new enumeration or a new generating function.</li>
+<li>No combinatorial interpretation of the individual normalized coefficients is given in the file; the README calls the work a partial result and a refinement of a known enumeration.</li>
+</ul>
+
+<h2>How to check it</h2>
+<p>Lean 4.33.1 with Mathlib v4.33.1. From a clean directory:</p>
+<pre>git clone https://github.com/alchemist2014/open-problem-lemmas
+cd open-problem-lemmas &amp;&amp; lake exe cache get
+lake env lean OpenProblemLemmas/gao_huang/GaoHuang.lean</pre>
+<p>The copyable import line of both theorems is <code>import OpenProblemLemmas.gao_huang.GaoHuang</code>. The published theorem name with its namespace is the one in INDEX.md: GaoHuang.ordinary_sign and GaoHuang.positive_walk.</p>
+
+<h2>How to cite</h2>
+<p>Jamar Johnson, <em>Open problem lemmas: checked Lean 4 lemmas</em>, version 1.3.0, Zenodo, 2026, DOI <a href="https://doi.org/10.5281/zenodo.25818720">10.5281/zenodo.25818720</a>, Apache-2.0. For a single result cite the declaration <code>GaoHuang.ordinary_sign</code> (or the other one) in <code>OpenProblemLemmas/gao_huang/GaoHuang.lean</code>, version 1.3.0, and keep the credit to the model that wrote the file, OpenAI Codex, together with Kimi K3.1 Pro for the earlier local derivation of the fixed-k generating function.</p>
+
+<h2>Related pages</h2>
+<ul class="plain">
+<li><a href="https://alchemist2014.github.io/problems/thue-morse-abelian-complexity.html">Thue-Morse reduced abelian complexity</a>, the other word and sequence page of the library.</li>
+<li><a href="https://alchemist2014.github.io/problems/grid-step-densities.html">Grid step densities for sums of dilates of one probability law</a>, the other page under extremal, enumerative and graph combinatorics.</li>
+<li><a href="https://alchemist2014.github.io/problems/oeis-a113010.html">OEIS A113010</a>, a digit-recursion page.</li>
+<li>The lemma library index: <a href="https://alchemist2014.github.io/lemmas.html">https://alchemist2014.github.io/lemmas.html</a>.</li>
+</ul>
+
+<h2>Source papers</h2>
+<ul class="plain">
+<li>R. Gao and J. Huang, <em>Alternating Sums in Compositions</em>, <a href="https://arxiv.org/abs/2611.01919">arXiv:2611.01919</a> (2026), Remarks 4.3 and 7.2, Corollary 6.2, Theorem 4.2; no paper page on the author's site and no Zenodo DOI for this folder.</li>
+<li>I. P. Goulden and D. M. Jackson, <em>Combinatorial Enumeration</em> (1986), for the hypercube walk generating function; powers of tangent and secant and their permutation interpretations are standard.</li>
+<li>The folder README and file: <a href="https://github.com/alchemist2014/open-problem-lemmas/tree/main/OpenProblemLemmas/gao_huang">gao_huang</a>. The library index is on the <a href="https://alchemist2014.github.io/lemmas.html">lemma library</a> page.</li>
+</ul>
+</article>
+</main>
+<footer class="site">
+<p>Jamar Johnson, independent researcher. <a href="https://alchemist2014.github.io/privacy.html">Privacy</a> · <a href="https://alchemist2014.github.io/methodology.html">Methodology</a> · <a href="https://alchemist2014.github.io/transparency.html">AI contribution</a> · <a href="https://alchemist2014.github.io/media.html">Media</a> · <a href="https://alchemist2014.github.io/problems.html">Problems</a> · <a href="https://alchemist2014.github.io/mathematics.html">Mathematics</a> · <a href="https://alchemist2014.github.io/computational-mathematics.html">Computational mathematics</a> · <a href="https://alchemist2014.github.io/artificial-intelligence.html">Artificial intelligence</a> · <a href="https://alchemist2014.github.io/physics.html">Physics</a> · <a href="https://alchemist2014.github.io/major-programme-management.html">Program management</a></p>
+<p>Independent of any institution. No tracking, no cookies. Last updated 2026-12-31.</p>
+</footer>
+</body>
+</html>

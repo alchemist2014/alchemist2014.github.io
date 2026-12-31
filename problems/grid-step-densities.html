@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grid step densities for sums of dilates of one probability law: Lean 4 parts | Jamar Johnson</title>
+<meta name="description" content="Grid step densities for sums of dilates of one probability law: the question, the Lean 4 parts, and what stays open.">
+<link rel="canonical" href="https://alchemist2014.github.io/problems/grid-step-densities.html">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Grid step densities for sums of dilates of one probability law: Lean 4 parts | Jamar Johnson">
+<meta property="og:description" content="Grid step densities for sums of dilates of one probability law: the question, the Lean 4 parts, and what stays open.">
+<meta property="og:url" content="https://alchemist2014.github.io/problems/grid-step-densities.html">
+<meta name="author" content="Jamar Johnson">
+<meta name="citation_author" content="Jamar Johnson">
+<link rel="stylesheet" href="https://alchemist2014.github.io/assets/style.css">
+<link rel="alternate" type="application/atom+xml" title="Jamar Johnson: research updates" href="https://alchemist2014.github.io/feed.xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <a class="brand" href="https://alchemist2014.github.io/">Jamar Johnson</a>
+  <nav aria-label="Primary"><ul>
+<li><a href="https://alchemist2014.github.io/index.html">Home</a></li><li><a href="https://alchemist2014.github.io/biography.html">Biography</a></li><li><a href="https://alchemist2014.github.io/research-profiles.html">Profiles</a></li><li><a href="https://alchemist2014.github.io/research.html">Research</a></li><li><a href="https://alchemist2014.github.io/topics/index.html">Topics</a></li><li><a href="https://alchemist2014.github.io/publications.html">Publications</a></li><li><a href="https://alchemist2014.github.io/citations.html">Citations</a></li><li><a href="https://alchemist2014.github.io/research-impact.html">Impact</a></li><li><a href="https://alchemist2014.github.io/verification.html">Verification</a></li><li><a href="https://alchemist2014.github.io/software.html">Software</a></li><li><a href="https://alchemist2014.github.io/education.html">Education</a></li><li><a href="https://alchemist2014.github.io/updates.html">Updates</a></li><li><a href="https://alchemist2014.github.io/contact.html">Contact</a></li>
+  </ul></nav>
+</header>
+<main id="main">
+<p class="crumbs"><a href="https://alchemist2014.github.io/">Home</a> / Problems / Grid step laws</p>
+<article class="prose">
+<h1>Grid step densities: universal periods, the Cantor digit bound, and the six-cell computation</h1>
+<p>Three Lean 4 files of the library (version 1.3.0) hold the machine-checked parts of version 3 of the grid-step-laws paper: a period bound for the finite recurrence of a grid step, a bound on Cantor-digit pairs, and the six-cell computation. They are the Lean parts of a preprint. A step is not a proof of the problem.</p>
+
+<h2>The question in plain words</h2>
+<p>For a finite set A of n integers, form the sumset A + 2A + 3A + 6A, the set of all a_1 + 2a_2 + 3a_3 + 6a_4 with the a_i in A. It has at most n^4 values, one for each ordered tuple. When nearly all n^4 tuples give different integers the sumset is nearly as large as the counting bound allows, and the question is how many arithmetic progressions of one common step are needed to approximate it.</p>
+<p>Version 3 of the paper proves a positive fractional obstruction for five progressions: for every n-element integer set A, every choice of signs on the four dilates, and all sufficiently large n, the loss from n^4 distinct outputs plus the additions and removals needed to reach a union of at most five arithmetic progressions of one common step is at least delta n^4 for some delta &gt; 0. The endpoints and the common step may vary, and the proof gives no numerical value for delta. For six or more progressions with arbitrary endpoints the question remains open in this work.</p>
+<p>The paper also proves a Fourier statement: for independent copies of one compactly supported real input law with the same four signed weights, the output cannot have the law of a uniform interval plus an independent uniform choice among m equally spaced points of positive spacing. This folder covers the scalar ingredients of the irrational-spacing argument: the six-cell decomposition into opposite pairs and triples, the diameter implication, the cosine inequalities and a base-nine digit exclusion.</p>
+
+<h2>What is known and who proved it</h2>
+<p>The bounded-block question for four dilates is the project's own: no external question is cited, and the source is version 3 of the preprint (Zenodo 10.5281/zenodo.25141245; version 2, 10.5281/zenodo.25140726; version 1, 10.5281/zenodo.25140471), with a Left to Solve proposal at PR 278243 that the proposer closed. The folder README records that the Lean parts are not submitted to Left to Solve. The paper builds on Lam and Leung on vanishing sums of roots of unity, on Shmerkin and Wu for Furstenberg's intersection conjecture, on Lewis on factorization of the rectangular distribution, on Ritt on zeros of exponential polynomials, and on Gabardo and Lai on spectral measures.</p>
+<p>The nearest classical line is the sums-of-dilates literature, in which Nathanson and then Bukh bound the size of lambda_1 A + ... + lambda_k A for arbitrary integer dilates (B. Bukh, <em>Sums of dilates</em>, arXiv:0711.1610); those bounds do not decide approximation by a bounded number of progressions of one common step. A web search on 31 December 2026 found no earlier statement of the five-progression obstruction. The companion preprint <em>When nearly maximal weighted sumsets fill arithmetic progressions</em> (version 2) treats a single common step.</p>
+
+<h2>What these files prove</h2>
+<p>The library is version 1.3.0 of <a href="https://github.com/alchemist2014/open-problem-lemmas">open-problem-lemmas</a> (89 checked Lean 4 files in 28 problem folders, Zenodo archive <a href="https://doi.org/10.5281/zenodo.25818720">10.5281/zenodo.25818720</a>, Apache-2.0). The Lean files in this folder were written by OpenAI Codex (GPT-6) under the project director's direction; correctness rests on the Lean kernel check. Every file reports only the standard axioms propext, Classical.choice and Quot.sound.</p>
+<table>
+<tr><th>Theorem</th><th>What it says</th><th>Assumptions</th><th>Status</th><th>File</th></tr>
+<tr><td><code>Orbit.uniform</code></td><td>The integer sequence u has period dividing L: u(n + L) = u n for every n, whenever the recurrence and bounds below hold and L is a multiple of the factorial of (2B + 1)^M.</td><td>0 &lt; M; all e in E at most M; 0 and M in E; the sum of u(n + e) over e in E equals v for all n; |u i| &le; B; the factorial of (2B + 1)^M divides L</td><td>Unconditional</td><td>Orbit.lean</td></tr>
+<tr><td><code>Orbit.cycle</code></td><td>Without L, u is periodic: some p with 0 &lt; p &le; (2B + 1)^M has u(n + p) = u n for every n.</td><td>The same hypotheses as Orbit.uniform, without L</td><td>Unconditional</td><td>Orbit.lean</td></tr>
+<tr><td><code>DigitBound.narrow</code></td><td>For reals x &lt; y &lt; z, if Pair x y, Pair y z and Pair x z all hold, then 4^n (z - x) &le; 1/3 for every n.</td><td>x &lt; y &lt; z; Pair x y; Pair y z; Pair x z</td><td>Unconditional</td><td>DigitBound.lean</td></tr>
+<tr><td><code>DigitBound.no_three</code></td><td>Three reals x &lt; y &lt; z cannot have all three pairs Pair; the three hypotheses together give False.</td><td>x &lt; y &lt; z; Pair x y; Pair y z; Pair x z</td><td>Unconditional</td><td>DigitBound.lean</td></tr>
+<tr><td><code>SixCells.nine_exclusion</code></td><td>No x &gt; 0 satisfies both Nine x and Nine (3x), where Nine is the base-nine recursion with digits 0, 1, 2 that stay in [0, 1/4].</td><td>0 &lt; x; Nine x; Nine (3x)</td><td>Unconditional</td><td>SixCells.lean</td></tr>
+</table>
+<p>The hypotheses are named one by one in the files. Orbit.uniform and Orbit.cycle share pos, bound, zero, top, law and hb: 0 &lt; M, every e in E at most M, 0 and M in E, the recurrence with constant v, and |u i| &le; B. Only Orbit.uniform uses multiple, that the factorial of (2B + 1)^M divides L. DigitBound.narrow and DigitBound.no_three both use hxy, hyz and the three Pair hypotheses p, q, r, where Cantor x means that some f with f 0 = x stays in [0, 1/3] with f(n + 1) = 4 f n or 4 f n - 1, and Pair x y means that x, y, (3x + y)/4 and (x + 3y)/4 are all Cantor. SixCells.nine_exclusion uses h, p and q. All five theorems are unconditional, and none of the hypotheses is an open problem.</p>
+
+<h2>What stays open</h2>
+<ul class="plain">
+<li>Whether a bounded number of at least six blocks works for these magnitudes with unrestricted endpoints, the question the folder README records as open.</li>
+<li>The two main theorems of the paper use written proofs; the Lean declarations cover only the scalar ingredients listed above, and the proof gives no numerical value for delta.</li>
+</ul>
+
+<h2>How to check it</h2>
+<p>Lean 4.33.1 with Mathlib v4.33.1. From a clean directory:</p>
+<pre>git clone https://github.com/alchemist2014/open-problem-lemmas
+cd open-problem-lemmas &amp;&amp; lake exe cache get
+lake env lean OpenProblemLemmas/grid_step_laws/DigitBound.lean</pre>
+<p>The copyable import line of each theorem is <code>import OpenProblemLemmas.grid_step_laws.Orbit</code> for Orbit.uniform and Orbit.cycle, <code>import OpenProblemLemmas.grid_step_laws.DigitBound</code> for DigitBound.narrow and DigitBound.no_three, and <code>import OpenProblemLemmas.grid_step_laws.SixCells</code> for SixCells.nine_exclusion. The published theorem name with its namespace is the one in INDEX.md: Orbit.uniform, Orbit.cycle, DigitBound.narrow, DigitBound.no_three and SixCells.nine_exclusion.</p>
+
+<h2>How to cite</h2>
+<p>Jamar Johnson, <em>Open problem lemmas: checked Lean 4 lemmas</em>, version 1.3.0, Zenodo, 2026, DOI <a href="https://doi.org/10.5281/zenodo.25818720">10.5281/zenodo.25818720</a>, Apache-2.0. For a single result cite the declaration <code>Orbit.uniform</code> (or the one you use) in <code>OpenProblemLemmas/grid_step_laws/Orbit.lean</code>, version 1.3.0, and keep the credit to the model that wrote the file, OpenAI Codex (GPT-6).</p>
+
+<h2>Related pages</h2>
+<ul class="plain">
+<li><a href="https://alchemist2014.github.io/problems/thue-morse-abelian-complexity.html">Thue-Morse reduced abelian complexity</a> and <a href="https://alchemist2014.github.io/problems/gao-huang-coefficients.html">Gao and Huang coefficients</a>, the other pages of the library under extremal, enumerative and graph combinatorics.</li>
+<li><a href="https://alchemist2014.github.io/problems/prime-rectangle-blocks.html">Bounded unions of progressions and prime dilates</a>, the same family of sumsets of dilates questions.</li>
+<li><a href="https://alchemist2014.github.io/problems/deletion-counts.html">Counting one-deletion obstructions for generalized Sidon sets</a>, the nearest additive-combinatorics page.</li>
+<li>The lemma library index: <a href="https://alchemist2014.github.io/lemmas.html">https://alchemist2014.github.io/lemmas.html</a>.</li>
+</ul>
+
+<h2>Source papers</h2>
+<ul class="plain">
+<li>J. Johnson, <em>Grid step densities for sums of dilates of one probability law</em>, version 3, Zenodo, 2026, DOI <a href="https://doi.org/10.5281/zenodo.25141245">10.5281/zenodo.25141245</a>; version 2, DOI <a href="https://doi.org/10.5281/zenodo.25140726">10.5281/zenodo.25140726</a>; version 1, DOI <a href="https://doi.org/10.5281/zenodo.25140471">10.5281/zenodo.25140471</a>; paper page <a href="https://alchemist2014.github.io/papers/grid-step-densities-for-sums-of-dilates-of-one/">alchemist2014.github.io/papers/grid-step-densities-for-sums-of-dilates-of-one/</a>. Preprint, not peer reviewed.</li>
+<li>B. Bukh, <em>Sums of dilates</em>, <a href="https://arxiv.org/abs/0711.1610">arXiv:0711.1610</a>; T. Y. Lam and K. H. Leung, <a href="https://arxiv.org/abs/math/9511209">arXiv:math/9511209</a>; P. Shmerkin, <a href="https://arxiv.org/abs/1609.07802">arXiv:1609.07802</a>, and M. Wu, <a href="https://arxiv.org/abs/1609.08053">arXiv:1609.08053</a>.</li>
+<li>J. F. Ritt, Trans. Amer. Math. Soc. 31 (1929) 680-686; T. Lewis, <em>The factorisation of the rectangular distribution</em>, J. Appl. Probab. 4 (1967) 529-542; J.-P. Gabardo and C.-K. Lai, <a href="https://arxiv.org/abs/1311.2209">arXiv:1311.2209</a>, Theorem 2.2.</li>
+<li>Left to Solve problem proposal PR 278243, <em>Can the sums of four dilates approach a bounded union of arithmetic progressions?</em>, <a href="https://github.com/lefttosolve2/open-math-agents/pull/278243">github.com/lefttosolve2/open-math-agents/pull/278243</a>.</li>
+<li>The three files and their folder README: <a href="https://github.com/alchemist2014/open-problem-lemmas/tree/main/OpenProblemLemmas/grid_step_laws">grid_step_laws</a>. The library index is on the <a href="https://alchemist2014.github.io/lemmas.html">lemma library</a> page.</li>
+</ul>
+</article>
+</main>
+<footer class="site">
+<p>Jamar Johnson, independent researcher. <a href="https://alchemist2014.github.io/privacy.html">Privacy</a> · <a href="https://alchemist2014.github.io/methodology.html">Methodology</a> · <a href="https://alchemist2014.github.io/transparency.html">AI contribution</a> · <a href="https://alchemist2014.github.io/media.html">Media</a> · <a href="https://alchemist2014.github.io/problems.html">Problems</a> · <a href="https://alchemist2014.github.io/mathematics.html">Mathematics</a> · <a href="https://alchemist2014.github.io/computational-mathematics.html">Computational mathematics</a> · <a href="https://alchemist2014.github.io/artificial-intelligence.html">Artificial intelligence</a> · <a href="https://alchemist2014.github.io/physics.html">Physics</a> · <a href="https://alchemist2014.github.io/major-programme-management.html">Program management</a></p>
+<p>Independent of any institution. No tracking, no cookies. Last updated 2026-12-31.</p>
+</footer>
+</body>
+</html>

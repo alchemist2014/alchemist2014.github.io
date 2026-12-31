@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thue-Morse reduced abelian complexity: sign, closed form, recursion, unboundedness in Lean 4 | Jamar Johnson</title>
+<meta name="description" content="The Thue-Morse reduced abelian complexity: the sign question of Campbell, Currie and Rampersad, the Lean 4 results, and what stays open.">
+<link rel="canonical" href="https://alchemist2014.github.io/problems/thue-morse-abelian-complexity.html">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Thue-Morse reduced abelian complexity: sign, closed form, recursion, unboundedness in Lean 4 | Jamar Johnson">
+<meta property="og:description" content="The Thue-Morse reduced abelian complexity: the sign question of Campbell, Currie and Rampersad, the Lean 4 results, and what stays open.">
+<meta property="og:url" content="https://alchemist2014.github.io/problems/thue-morse-abelian-complexity.html">
+<meta name="author" content="Jamar Johnson">
+<meta name="citation_author" content="Jamar Johnson">
+<link rel="stylesheet" href="https://alchemist2014.github.io/assets/style.css">
+<link rel="alternate" type="application/atom+xml" title="Jamar Johnson: research updates" href="https://alchemist2014.github.io/feed.xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <a class="brand" href="https://alchemist2014.github.io/">Jamar Johnson</a>
+  <nav aria-label="Primary"><ul>
+<li><a href="https://alchemist2014.github.io/index.html">Home</a></li><li><a href="https://alchemist2014.github.io/biography.html">Biography</a></li><li><a href="https://alchemist2014.github.io/research-profiles.html">Profiles</a></li><li><a href="https://alchemist2014.github.io/research.html">Research</a></li><li><a href="https://alchemist2014.github.io/topics/index.html">Topics</a></li><li><a href="https://alchemist2014.github.io/publications.html">Publications</a></li><li><a href="https://alchemist2014.github.io/citations.html">Citations</a></li><li><a href="https://alchemist2014.github.io/research-impact.html">Impact</a></li><li><a href="https://alchemist2014.github.io/verification.html">Verification</a></li><li><a href="https://alchemist2014.github.io/software.html">Software</a></li><li><a href="https://alchemist2014.github.io/education.html">Education</a></li><li><a href="https://alchemist2014.github.io/updates.html">Updates</a></li><li><a href="https://alchemist2014.github.io/contact.html">Contact</a></li>
+  </ul></nav>
+</header>
+<main id="main">
+<p class="crumbs"><a href="https://alchemist2014.github.io/">Home</a> / Problems / Thue-Morse reduced abelian complexity</p>
+<article class="prose">
+<h1>The sign of &rho;(4n+2) - &rho;(4n) for the Thue-Morse reduced abelian complexity</h1>
+<p>One Lean 4 file with four unconditional theorems on the reduced abelian complexity &rho; of the Thue-Morse word: the sign formula that Campbell, Currie and Rampersad left open, a closed form, a recursion at 4n, and unboundedness. The statements were stated earlier elsewhere, and the sign theorem is concurrent at best; what this folder adds is a kernel-checked Lean development of them.</p>
+
+<h2>The question in plain words</h2>
+<p>The abelian complexity of an infinite word counts the distinct letter multisets among its length-n factors. Campbell, Currie and Rampersad introduced a reduced version: collapse each maximal run of equal letters to one letter, then count the distinct multisets of the collapsed factors of length n. Call this &rho;. For the Thue-Morse word t, the parity of the binary digit sum, they listed &rho;(1), ..., &rho;(10) = 2, 3, 3, 4, 3, 5, 4, 5, 3, 4 and observed |&rho;(4n+2) - &rho;(4n)| in {0, 1}. In Section 3, equation (11), they write that it is unclear how the sign of &rho;(4n+2) - &rho;(4n) could be evaluated in an explicit way for the nonzero case, and they leave it as an open problem; they also ask for a recursion for &rho;(4n).</p>
+<p>The question of the problem, then, is the sign of the difference &rho;(4n+2) - &rho;(4n) for n &ge; 1. The source is J. M. Campbell, J. Currie and N. Rampersad, <em>Reduced complexities for sequences over finite alphabets</em>, Integers 26 (2026), A34, <a href="https://arxiv.org/abs/2509.16034">arXiv:2509.16034</a>.</p>
+
+<h2>What is known and who proved it</h2>
+<p>The paper proves a recursion for the reduced factor complexity of the Thue-Morse word and deduces that the reduced abelian complexity is 2-regular, and it leaves the sign of equation (11) open. The earlier public work is the-omega-institute/trureturing. Its blueprint note <code>ThueMorseReducedAbelianEven.md</code> was committed on 2026-09-08 saying that it settles equation (11) of Campbell-Currie-Rampersad for the Thue-Morse word, and its <code>ThueMorseReducedAbelianOdd.md</code> covers the odd recurrence &rho;(2n+1) = &rho;(n+1). Its note <code>ThueMorseReducedAbelianRecurrence.md</code>, "Signed Gap and Recurrence for Reduced Abelian Thue-Morse Complexity", states the sign and the even recurrence and was frozen on 2026-12-11. The docstring of <code>rho_unbounded</code> credits trureturing with the first write-up, without a kernel check, of the consequence that &rho; is not k-automatic for any k; trureturing records that consequence from 2026-09-14.</p>
+<p>Lean4Human then published releases that build on trureturing: L4H-20261210-123746-4387 for equation (11), created 2026-12-10, and L4H-20261211-072634-E0B2 for the signed difference and the recurrence and L4H-20261211-080558-CBC6 for nonautomaticity, both created 2026-12-11. The <code>Solution.lean</code> of the signed difference release imports trureturing's <code>ThueMorseReducedAbelianRecurrence</code> module. The library's sign theorem is therefore concurrent at best: the sibling repository <a href="https://github.com/alchemist2014/thue-morse-reduced-abelian-sign">thue-morse-reduced-abelian-sign</a> was created on 2026-11-29, after trureturing's 2026-09-08 settlement of equation (11) and before trureturing's 2026-12-11 freeze and the Lean4Human releases of 2026-12-10 and 2026-12-11. The sibling README records an earlier manuscript generated by Machina Mathematica and released by Korea Superintelligence Labs (Ideosphere IS-MM-redab-tm, claim ledger dated 3 September 2026, snapshot 7 September 2026) that states a closed form, the sign rule, a recursion, unboundedness and 2-regularity; the prior-art search did not locate a public copy of that manuscript, so the public earlier record found is trureturing and Lean4Human.</p>
+<p>What this folder adds is a Lean development in which the interval and counting statements that connect the closed form to the definition of &rho; are themselves formalized, together with a kernel-checked proof of the sign formula.</p>
+
+<h2>What these files prove</h2>
+<p>The library holds one Lean 4 file for this problem, in version 1.3.0 of <a href="https://github.com/alchemist2014/open-problem-lemmas">open-problem-lemmas</a> (89 checked files in 28 problem folders, Zenodo archive <a href="https://doi.org/10.5281/zenodo.25818720">10.5281/zenodo.25818720</a>, Apache-2.0). The file was written by Claude Opus 5.5 (claude-opus-5-5), directed by alchemist2014; correctness rests on the Lean kernel check. The file reports only the standard axioms propext, Classical.choice and Quot.sound. It has 46 theorem and lemma declarations, and the table lists the four rows published in the dataset and INDEX.md.</p>
+<table>
+<tr><th>Theorem</th><th>What it says</th><th>Assumptions</th><th>Status</th><th>File</th></tr>
+<tr><td><code>ThueMorseSign.rho_sign</code></td><td>Sign formula: &rho;(4n+2) - &rho;(4n) = (hi n mod 2) - (lo n mod 2) for the Thue-Morse reduced abelian complexity, where (lo n, hi n) = lh n is given by an explicit recursion and is the least and greatest number of letter changes in a Thue-Morse factor with n+1 letters.</td><td>n &ge; 1</td><td>Unconditional</td><td>ThueMorseRho.lean</td></tr>
+<tr><td><code>ThueMorseSign.rho_closed</code></td><td>Closed form: &rho;(L+1) = (H - L + 1) + floor((H+2)/2) - floor((L+1)/2) with (L, H) = lh L.</td><td>none</td><td>Unconditional</td><td>ThueMorseRho.lean</td></tr>
+<tr><td><code>ThueMorseSign.rho_four_mul</code></td><td>Recursion for &rho; at 4n: for n &ge; 1, &rho;(4n) = (H - L + 2) + floor((H+2)/2) - floor(L/2) with (L, H) = lh n.</td><td>n &ge; 1</td><td>Unconditional</td><td>ThueMorseRho.lean</td></tr>
+<tr><td><code>ThueMorseSign.rho_unbounded</code></td><td>The Thue-Morse reduced abelian complexity &rho; is unbounded: for every M there is L with M &lt; &rho; L.</td><td>none</td><td>Unconditional</td><td>ThueMorseRho.lean</td></tr>
+</table>
+<p>None of the four theorems is conditional. rho_sign assumes n &ge; 1, which the recursion for lh needs; rho_four_mul assumes n &ge; 1 as well. rho_closed and rho_unbounded assume nothing: rho_closed holds for every L, and rho_unbounded states that for every M there is L with M &lt; &rho; L, taking L = b M + 1 for the recursion b 0 = 1, b (j+1) = 4 b j + 1. The same file also declares rho_four_mul_rec, the recursion &rho;(4n) = &rho;(n+1) + 1 + (lo n mod 2) and &rho;(4n+2) = &rho;(n+1) + 1 + (hi n mod 2) for n &ge; 1, and alternations_eq_Icc, that the numbers of letter changes in a factor of length L+1 are exactly the integers in [lo L, hi L]; neither is a separate row of the dataset. The word t is checked against the binary digit sum in the file, and &rho; is defined from the paper's definition as the number of distinct multisets of run-reduced factors.</p>
+
+<h2>What stays open</h2>
+<ul class="plain">
+<li>The 2-regularity argument, which is written mathematics in the preprint and is not formalized in this file.</li>
+<li>The discussion of earlier work, which is written.</li>
+</ul>
+
+<h2>How to check it</h2>
+<p>Lean 4.33.1 with Mathlib v4.33.1.</p>
+<pre>git clone https://github.com/alchemist2014/open-problem-lemmas
+cd open-problem-lemmas &amp;&amp; lake exe cache get
+lake env lean OpenProblemLemmas/thue_morse_rho/ThueMorseRho.lean</pre>
+<p>The copyable import line for all four theorems is <code>import OpenProblemLemmas.thue_morse_rho.ThueMorseRho</code>. The published theorem names with their namespace are the ones listed in INDEX.md.</p>
+
+<h2>How to cite</h2>
+<p>Jamar Johnson, <em>Open problem lemmas: checked Lean 4 lemmas</em>, version 1.3.0, Zenodo, 2026, DOI <a href="https://doi.org/10.5281/zenodo.25818720">10.5281/zenodo.25818720</a>, Apache-2.0.</p>
+<p>For a single result cite the declaration <code>ThueMorseSign.rho_sign</code> in <code>OpenProblemLemmas/thue_morse_rho/ThueMorseRho.lean</code>, version 1.3.0, and keep the credit to the model that wrote the file, Claude Opus 5.5.</p>
+
+<h2>Related pages</h2>
+<ul class="plain">
+<li><a href="https://alchemist2014.github.io/problems/shift-ten-classification.html">Distinct subset sums modulo 2^n + 10</a> and <a href="https://alchemist2014.github.io/problems/deletion-counts.html">counting one-deletion obstructions for generalized Sidon sets</a>, the additive combinatorics pages of the library.</li>
+<li><a href="https://alchemist2014.github.io/problems/erdos-142.html">Erdős problem 142</a>, diagonal values of r_k(N) and a failed reversed bound.</li>
+<li><a href="https://alchemist2014.github.io/lemmas.html">The lemma library</a>, with all 28 problem folders of version 1.3.0.</li>
+</ul>
+
+<h2>Source papers</h2>
+<ul class="plain">
+<li>J. M. Campbell, J. Currie and N. Rampersad, <em>Reduced complexities for sequences over finite alphabets</em>, Integers 26 (2026), A34, <a href="https://arxiv.org/abs/2509.16034">arXiv:2509.16034</a>: equation (11) and the open sign question in Section 3.</li>
+<li>Jamar Johnson, <em>The sign of &rho;(4n+2) - &rho;(4n) for the reduced abelian complexity of the Thue-Morse word</em>, preprint, DOI <a href="https://doi.org/10.5281/zenodo.24652304">10.5281/zenodo.24652304</a>, version v3, 30 November 2026, <a href="https://alchemist2014.github.io/papers/the-sign-of-4n-2-4n-for-the-reduced/">paper page</a>. The sibling repository is <a href="https://github.com/alchemist2014/thue-morse-reduced-abelian-sign">thue-morse-reduced-abelian-sign</a>, which records the earlier Ideosphere work.</li>
+<li>the-omega-institute/trureturing, blueprint notes <code>ThueMorseReducedAbelianEven.md</code> (equation (11) settled 2026-09-08), <code>ThueMorseReducedAbelianOdd.md</code> and <code>ThueMorseReducedAbelianRecurrence.md</code> (signed gap and even recurrence, frozen 2026-12-11).</li>
+<li>Lean4Human releases L4H-20261210-123746-4387 (equation (11), created 2026-12-10) and L4H-20261211-072634-E0B2 and L4H-20261211-080558-CBC6 (created 2026-12-11), which build on trureturing.</li>
+<li>Ideosphere IS-MM-redab-tm (Machina Mathematica, Korea Superintelligence Labs), claim ledger dated 3 September 2026, as recorded in the sibling repository README: an earlier statement of the closed form, the sign rule, a recursion, unboundedness and 2-regularity. No public copy was located.</li>
+<li>The four theorems and their folder README: <a href="https://github.com/alchemist2014/open-problem-lemmas/tree/main/OpenProblemLemmas/thue_morse_rho">thue_morse_rho</a>. The library index is on the <a href="https://alchemist2014.github.io/lemmas.html">lemma library</a> page, and the wider record is on the <a href="https://alchemist2014.github.io/research.html">research</a> page.</li>
+</ul>
+</article>
+</main>
+<footer class="site">
+<p>Jamar Johnson, independent researcher. <a href="https://alchemist2014.github.io/privacy.html">Privacy</a> · <a href="https://alchemist2014.github.io/methodology.html">Methodology</a> · <a href="https://alchemist2014.github.io/transparency.html">AI contribution</a> · <a href="https://alchemist2014.github.io/media.html">Media</a> · <a href="https://alchemist2014.github.io/problems.html">Problems</a> · <a href="https://alchemist2014.github.io/mathematics.html">Mathematics</a> · <a href="https://alchemist2014.github.io/computational-mathematics.html">Computational mathematics</a> · <a href="https://alchemist2014.github.io/artificial-intelligence.html">Artificial intelligence</a> · <a href="https://alchemist2014.github.io/physics.html">Physics</a> · <a href="https://alchemist2014.github.io/major-programme-management.html">Program management</a></p>
+<p>Independent of any institution. No tracking, no cookies. Last updated 2026-12-31.</p>
+</footer>
+</body>
+</html>

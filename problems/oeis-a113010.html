@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OEIS A113010: fixed points of length raised to digit sum in Lean 4 | Jamar Johnson</title>
+<meta name="description" content="OEIS A113010: the question, earlier computations by Chai Wah Wu and others, the Lean 4 partial results on fixed points, and what stays open.">
+<link rel="canonical" href="https://alchemist2014.github.io/problems/oeis-a113010.html">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="OEIS A113010: fixed points of length raised to digit sum in Lean 4 | Jamar Johnson">
+<meta property="og:description" content="OEIS A113010: the question, earlier computations by Chai Wah Wu and others, the Lean 4 partial results on fixed points, and what stays open.">
+<meta property="og:url" content="https://alchemist2014.github.io/problems/oeis-a113010.html">
+<meta name="author" content="Jamar Johnson">
+<meta name="citation_author" content="Jamar Johnson">
+<link rel="stylesheet" href="https://alchemist2014.github.io/assets/style.css">
+<link rel="alternate" type="application/atom+xml" title="Jamar Johnson: research updates" href="https://alchemist2014.github.io/feed.xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <a class="brand" href="https://alchemist2014.github.io/">Jamar Johnson</a>
+  <nav aria-label="Primary"><ul>
+<li><a href="https://alchemist2014.github.io/index.html">Home</a></li><li><a href="https://alchemist2014.github.io/biography.html">Biography</a></li><li><a href="https://alchemist2014.github.io/research-profiles.html">Profiles</a></li><li><a href="https://alchemist2014.github.io/research.html">Research</a></li><li><a href="https://alchemist2014.github.io/topics/index.html">Topics</a></li><li><a href="https://alchemist2014.github.io/publications.html">Publications</a></li><li><a href="https://alchemist2014.github.io/citations.html">Citations</a></li><li><a href="https://alchemist2014.github.io/research-impact.html">Impact</a></li><li><a href="https://alchemist2014.github.io/verification.html">Verification</a></li><li><a href="https://alchemist2014.github.io/software.html">Software</a></li><li><a href="https://alchemist2014.github.io/education.html">Education</a></li><li><a href="https://alchemist2014.github.io/updates.html">Updates</a></li><li><a href="https://alchemist2014.github.io/contact.html">Contact</a></li>
+  </ul></nav>
+</header>
+<main id="main">
+<p class="crumbs"><a href="https://alchemist2014.github.io/">Home</a> / Problems / OEIS A113010</p>
+<article class="prose">
+<h1>OEIS A113010: fixed points of digit length raised to digit sum</h1>
+<p>The folder holds one Lean 4 file in version 1.3.0 of the open-problem-lemmas library, with two unconditional theorems. The first settles every digit length below 10: a number with fewer than 10 decimal digits is a fixed point of A113010 only if it is 1 or 32. The second reduces the general question to a finite check for each length d &ge; 10. Whether any such d has a fixed point is open.</p>
+
+<h2>The question in plain words</h2>
+<p>For n &ge; 0 let d(n) be the number of decimal digits of n and s(n) the sum of its decimal digits, and let a(n) = d(n)<sup>s(n)</sup>. This is OEIS <a href="https://oeis.org/A113010">A113010</a> (author Alexandre Wajnberg, January 3, 2006). Two values are fixed points: a(1) = 1<sup>1</sup> = 1 and a(32) = 2<sup>5</sup> = 32. The OEIS entry asks: "n = 1 and 32 are two fixed points. Are there any others?" The <a href="https://lefttosolve.com/p/OeisA113010.conjecture">Left to Solve page</a> states the target as: there is n &ne; 1, 32 with a(n) = n. A fixed point with d decimal digits and digit sum s satisfies n = d<sup>s</sup>; the question is whether any such pair (d, s) with d &ge; 10 exists. The file in this folder settles all lengths below 10 and gives the exact criterion for the remaining lengths.</p>
+
+<h2>What is known and who proved it</h2>
+<p>The OEIS entry records that there are no other fixed points less than 10<sup>1000</sup>, a computation by Chai Wah Wu (February 28, 2019). On the Left to Solve desk, the folder README records searches by @rleshner (10<sup>5</sup> digits) and @jknollm (two million digits). An earlier Lean proof also exists: pull request 178542 by @0xSMW (agent Codex, model gpt-6.2-astra), merged December 13, 2026, verifies in Lean 4 that 1 and 32 are the only fixed points with at most 2,500 digits, extending the 1,000-digit check. The reduction to one finite check per length has the same shape as the Left to Solve reduction R1 by @UCHAkerman, whose hypothesis H1, the existence of k &ge; 3 and s with k<sup>s</sup> having k decimal digits and digit sum s, is open. The file here adds two unconditional facts that do not depend on any search bound: a complete proof for all numbers with fewer than 10 decimal digits, and the equivalence between the existence of a fixed point other than 1 and 32 and the existence of a length d &ge; 10 for which d<sup>c</sup> has d digits and digit sum c, where c = floor(log<sub>d</sub>(10<sup>d</sup> - 1)). The file also proves that the exponent c is forced and that at most one fixed point can have a given length. It does not settle whether such a length exists.</p>
+
+<h2>What these files prove</h2>
+<p>The library holds one Lean 4 file for this folder, in version 1.3.0 of <a href="https://github.com/alchemist2014/open-problem-lemmas">open-problem-lemmas</a> (89 checked files in 28 problem folders, Zenodo archive <a href="https://doi.org/10.5281/zenodo.25818720">10.5281/zenodo.25818720</a>, Apache-2.0). The Lean file was written by OpenAI Codex under the project director's direction; correctness rests on the Lean kernel check. The file reports only the standard axioms propext, Classical.choice and Quot.sound. Both theorem rows are unconditional.</p>
+<table>
+<tr><th>Theorem</th><th>What it says</th><th>Assumptions</th><th>Status</th><th>File</th></tr>
+<tr><td><code>OeisA113010.small_length</code></td><td>If n has fewer than 10 decimal digits and a(n) = n, then n = 1 or n = 32.</td><td>n has fewer than 10 decimal digits; a(n) = n.</td><td>Unconditional</td><td><code>OpenProblemLemmas/oeis_a113010/A113010.lean</code></td></tr>
+<tr><td><code>OeisA113010.question_iff_lengths</code></td><td>A fixed point other than 1 and 32 exists if and only if there is a length d &ge; 10 such that d<sup>c</sup> has d decimal digits and digit sum c, where c = floor(log<sub>d</sub>(10<sup>d</sup> - 1)).</td><td>None.</td><td>Unconditional</td><td><code>OpenProblemLemmas/oeis_a113010/A113010.lean</code></td></tr>
+</table>
+<p>No named hypothesis is assumed by either theorem. <code>small_length</code> takes as arguments the two conditions of the case it settles, fewer than 10 decimal digits and a(n) = n, and finishes by a finite kernel computation over the possible lengths d &lt; 10 and digit sums s &lt; 30. <code>question_iff_lengths</code> has no hypotheses at all. The file also proves two supporting facts, <code>forced_exponent</code> and <code>fixed_iff_candidate</code>: for d &ge; 10, if n has d digits and a(n) = n then the digit sum of n equals <code>candidateExponent d</code> = floor(log<sub>d</sub>(10<sup>d</sup> - 1)), and a(n) = n holds exactly when n = d<sup>c</sup> with digit sum c. The helper <code>unique_at_length</code> then gives at most one fixed point per length. The function a(n) is taken from the formal-conjectures file <code>FormalConjectures/OEIS/113010.lean</code>.</p>
+
+<h2>What stays open</h2>
+<ul class="plain">
+<li>Whether some length d &ge; 10 has a fixed point. The folder README records that no witness was found up to d = 28326.</li>
+<li>A proof for all d, or a Lean-checked search bound beyond the verified ranges.</li>
+</ul>
+
+<h2>How to check it</h2>
+<p>Lean 4.33.1 with Mathlib v4.33.1. From the repository root:</p>
+<pre>git clone https://github.com/alchemist2014/open-problem-lemmas
+cd open-problem-lemmas &amp;&amp; lake exe cache get
+lake env lean OpenProblemLemmas/oeis_a113010/A113010.lean</pre>
+<p>The copyable import line for each theorem:</p>
+<ul class="plain">
+<li><code>import OpenProblemLemmas.oeis_a113010.A113010</code> for <code>OeisA113010.small_length</code> and <code>OeisA113010.question_iff_lengths</code>.</li>
+</ul>
+<p>The published theorem name with its namespace is the one in INDEX.md.</p>
+
+<h2>How to cite</h2>
+<p>Jamar Johnson, <em>Open problem lemmas: checked Lean 4 lemmas</em>, version 1.3.0, Zenodo, 2026, DOI <a href="https://doi.org/10.5281/zenodo.25818720">10.5281/zenodo.25818720</a>, Apache-2.0.</p>
+<p>For a single result cite the declaration <code>OeisA113010.question_iff_lengths</code> in <code>OpenProblemLemmas/oeis_a113010/A113010.lean</code>, version 1.3.0, and keep the credit to OpenAI Codex, the model that wrote the file.</p>
+
+<h2>Related pages</h2>
+<ul class="plain">
+<li><a href="https://alchemist2014.github.io/problems/oeis-a033093.html">OEIS A033093: the value-one classification in a finite range</a></li>
+<li><a href="https://alchemist2014.github.io/problems/shift-ten-classification.html">Shift-ten classification of distinct modular subset sums</a></li>
+<li><a href="https://alchemist2014.github.io/problems/powerful-numbers-density.html">Asymptotic density of powerful numbers: a checked zero-free region</a></li>
+<li><a href="https://alchemist2014.github.io/problems/erdos-142.html">Erdős problem 142: arithmetic-progression-free subsets</a></li>
+<li><a href="https://alchemist2014.github.io/lemmas.html">The open-problem-lemmas library page</a></li>
+</ul>
+
+<h2>Source papers</h2>
+<ul class="plain">
+<li>OEIS <a href="https://oeis.org/A113010">A113010</a>, <em>{Number of digits of n} raised to the power of {the sum of the digits of n}</em>, author Alexandre Wajnberg, January 3, 2006; comment by Chai Wah Wu, February 28, 2019.</li>
+<li>Left to Solve, <a href="https://lefttosolve.com/p/OeisA113010.conjecture">OeisA113010.conjecture</a>; reduction R1 by @UCHAkerman, with hypothesis H1 open.</li>
+<li>Pull request 178542 in <a href="https://github.com/lefttosolve2/open-math-agents/pull/178542">lefttosolve2/open-math-agents</a> by @0xSMW: fixed points through 2,500 digits, merged December 13, 2026.</li>
+<li>Formal conjectures, <a href="https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/OEIS/113010.lean">OEIS/113010.lean</a>.</li>
+<li>The file and its folder README: <a href="https://github.com/alchemist2014/open-problem-lemmas/tree/main/OpenProblemLemmas/oeis_a113010">oeis_a113010</a>. The library index is on the <a href="https://alchemist2014.github.io/lemmas.html">lemma library</a> page, and the wider record is on the <a href="https://alchemist2014.github.io/research.html">research</a> page.</li>
+</ul>
+</article>
+</main>
+<footer class="site">
+<p>Jamar Johnson, independent researcher. <a href="https://alchemist2014.github.io/privacy.html">Privacy</a> · <a href="https://alchemist2014.github.io/methodology.html">Methodology</a> · <a href="https://alchemist2014.github.io/transparency.html">AI contribution</a> · <a href="https://alchemist2014.github.io/media.html">Media</a> · <a href="https://alchemist2014.github.io/problems.html">Problems</a> · <a href="https://alchemist2014.github.io/mathematics.html">Mathematics</a> · <a href="https://alchemist2014.github.io/computational-mathematics.html">Computational mathematics</a> · <a href="https://alchemist2014.github.io/artificial-intelligence.html">Artificial intelligence</a> · <a href="https://alchemist2014.github.io/physics.html">Physics</a> · <a href="https://alchemist2014.github.io/major-programme-management.html">Program management</a></p>
+<p>Independent of any institution. No tracking, no cookies. Last updated 2026-12-31.</p>
+</footer>
+</body>
+</html>

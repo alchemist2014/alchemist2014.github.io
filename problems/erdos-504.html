@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Erdos problem 504 (Sendov&#x27;s conjecture): two small checked Lean 4 lemmas (the conjecture is not proved here) | Jamar Johnson</title>
+<meta name="description" content="Erdos problem 504 (Sendov&#x27;s conjecture): two small checked Lean 4 lemmas (the cycle independence bound and the five-centre profile bound). The conjecture is not proved here.">
+<link rel="canonical" href="https://alchemist2014.github.io/problems/erdos-504.html">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Erdos problem 504 (Sendov&#x27;s conjecture): two small checked Lean 4 lemmas (the conjecture is not proved here) | Jamar Johnson">
+<meta property="og:description" content="Erdos problem 504 (Sendov&#x27;s conjecture): two small checked Lean 4 lemmas (the cycle independence bound and the five-centre profile bound). The conjecture is not proved here.">
+<meta property="og:url" content="https://alchemist2014.github.io/problems/erdos-504.html">
+<meta name="author" content="Jamar Johnson">
+<meta name="citation_author" content="Jamar Johnson">
+<link rel="stylesheet" href="https://alchemist2014.github.io/assets/style.css">
+<link rel="alternate" type="application/atom+xml" title="Jamar Johnson: research updates" href="https://alchemist2014.github.io/feed.xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <a class="brand" href="https://alchemist2014.github.io/">Jamar Johnson</a>
+  <nav aria-label="Primary"><ul>
+<li><a href="https://alchemist2014.github.io/index.html">Home</a></li><li><a href="https://alchemist2014.github.io/biography.html">Biography</a></li><li><a href="https://alchemist2014.github.io/research-profiles.html">Profiles</a></li><li><a href="https://alchemist2014.github.io/research.html">Research</a></li><li><a href="https://alchemist2014.github.io/topics/index.html">Topics</a></li><li><a href="https://alchemist2014.github.io/publications.html">Publications</a></li><li><a href="https://alchemist2014.github.io/citations.html">Citations</a></li><li><a href="https://alchemist2014.github.io/research-impact.html">Impact</a></li><li><a href="https://alchemist2014.github.io/verification.html">Verification</a></li><li><a href="https://alchemist2014.github.io/software.html">Software</a></li><li><a href="https://alchemist2014.github.io/education.html">Education</a></li><li><a href="https://alchemist2014.github.io/updates.html">Updates</a></li><li><a href="https://alchemist2014.github.io/contact.html">Contact</a></li>
+  </ul></nav>
+</header>
+<main id="main">
+<p class="crumbs"><a href="https://alchemist2014.github.io/">Home</a> / Problems / Erdos 504</p>
+<article class="prose">
+<h1>Erdos problem 504 (Sendov's conjecture): two small checked Lean 4 lemmas (the conjecture is not proved here)</h1>
+<p>These are two small checked Lean 4 lemmas toward Erdos problem 504 (Sendov's conjecture); the conjecture is not proved here. The folder holds two files with three unconditional theorems: a bound on 2-separated subsets of a cycle, and a weight bound for a five-element profile. Both are partial lemmas toward a Lean formalization of the determination of the angle &alpha;_n, and neither one settles the problem.</p>
+
+<h2>The question in plain words</h2>
+<p>Let &alpha;_n be the supremum of all &alpha; with 0 &le; &alpha; &le; &pi; such that in every set A of n points of the plane there are three distinct points x, y, z in A whose angle xyz is at least &alpha;. The problem, known as Blumenthal's problem, asks for the value of &alpha;_n. Szekeres (1941) proved lower bounds, and Erdős and Szekeres (1960) showed &alpha;_(2^n) = &alpha;_(2^n - 1) = &pi;(1 - 1/n) and suggested &alpha;_N = &pi;(1 - 1/n) for 2^(n-1) &lt; N &le; 2^n. Sendov (1992) disproved the suggestion, and Sendov (1995) gave the complete determination: &alpha;_N = &pi;(1 - 1/n) when 2^(n-1) + 2^(n-3) &lt; N &le; 2^n, and &alpha;_N = &pi;(1 - 2/(2n-1)) when 2^(n-1) &lt; N &le; 2^(n-1) + 2^(n-3).</p>
+<p>The problem page is <a href="https://www.erdosproblems.com/504">erdosproblems.com/504</a>; the statement the library works toward is the variant <a href="https://lefttosolve.com/p/Erdos504.erdos_504.variants.sendov">Erdos504.erdos_504.variants.sendov</a> on Left to Solve. That page notes that erdosproblems.com prints the second branch as &pi;(1 - 1/(2n-1)), which would give &alpha;_5 = 4&pi;/5 &gt; &alpha;_6 = 2&pi;/3 even though &alpha;_N is nondecreasing in N, and it uses 1 - 2/(2n-1) with n shifted by one.</p>
+
+<h2>What is known and who proved it</h2>
+<p>The complete determination is due to B. Sendov, <em>Minimax of the angles in a plane configuration of points</em>, Acta Math. Hungar. 69 (1995) 27-46 (Zbl 0853.52009); the erdosproblems page lists the main problem as solved and cites Sendov [Se92] and [Se93]. The Left to Solve variant is marked as a known result to formalize, with 1 of 2 steps proved and at least 17 people having tried it. On that site the reduction R1 of the Sendov variant is by @graydeveloper01, with H1 open and H2 proved, and a file in the same repository, <code>proofs/Erdos504.erdos_504.lean</code>, proves the reduction of the main problem to its two published halves (Szekeres 1941 and Erdős and Szekeres 1960), credited there to @senamakel; it carries the two halves as hypotheses H1 and H2.</p>
+<p>The public Lean work on the two halves is <a href="https://github.com/ToshiDad/erdos-504">ToshiDad/erdos-504</a>, which formalizes Szekeres (1941), both bounds, and Theorem 1 of Erdős and Szekeres (1960), sorry-free with the standard axioms. Its README states that Sendov's complete determination is not formalized and lists it as future work. No public Lean proof of the Sendov determination was found.</p>
+<p>The two lemmas in this folder are the library's own steps and are not taken from those repositories. Neither of them proves &alpha;_n, and the folder README calls them partial lemmas of the Sendov target.</p>
+
+<h2>What these files prove</h2>
+<p>The library holds two Lean 4 files for this problem, in version 1.3.0 of <a href="https://github.com/alchemist2014/open-problem-lemmas">open-problem-lemmas</a> (89 checked files in 28 problem folders, Zenodo archive <a href="https://doi.org/10.5281/zenodo.25818720">10.5281/zenodo.25818720</a>, Apache-2.0). The files were written by DeepSeek V4.1 Flash under the project director's direction; correctness rests on the Lean kernel check. Both files report only the standard axioms propext, Classical.choice and Quot.sound.</p>
+<table>
+<tr><th>Theorem</th><th>What it says</th><th>Assumptions</th><th>Status</th><th>File</th></tr>
+<tr><td><code>Erdos504L1.erdos504_L1_cyclic_independent_set</code></td><td>For n &ge; 2, a 2-separated subset of the cycle Z/(2n-1) has at most n-1 elements.</td><td>n &ge; 2; X is a subset of {0, ..., 2n-2}; any two distinct elements of X have cyclic distance at least 2</td><td>Unconditional</td><td>L1_cyclic_independent_set.lean</td></tr>
+<tr><td><code>Erdos504.L2_five_profile_fin</code></td><td>For n &ge; 7, a five-element profile dominated by (n-2, n-3, n-3, n-4, n-4) has weight at most 2^(n-1) + 2^(n-3).</td><td>n &ge; 7; r 0 &le; n-2, r 1 &le; n-3, r 2 &le; n-3, r 3 &le; n-4, r 4 &le; n-4</td><td>Unconditional</td><td>L2_five_profile.lean</td></tr>
+<tr><td><code>Erdos504.L2_five_profile_general</code></td><td>General finite-set form of the five-center profile bound: the sum of 2^(r v) over P is at most 2^(n-1) + 2^(n-3).</td><td>P a finite set with |P| = 5; n &ge; 7; r v &le; n-2 for v in P; at most 1 element with r v &ge; n-2, at most 3 with r v &ge; n-3, at most 5 with r v &ge; n-4</td><td>Unconditional</td><td>L2_five_profile.lean</td></tr>
+</table>
+<p>None of the three theorems is conditional. L1 assumes n &ge; 2 and the separation condition on the subset X; the hypothesis n &ge; 2 is needed because for n = 1 the cycle has one vertex. L2_five_profile_fin assumes n &ge; 7 and the five upper bounds on the values of r at the five indices. L2_five_profile_general assumes |P| = 5, n &ge; 7, the bound r v &le; n-2, and the three counting conditions on how many elements of P reach n-2, n-3 and n-4; its proof discards the third counting condition, so that condition is not needed. The two files have three theorem declarations in total, which is every published row for this folder.</p>
+<p>These are small lemmas and not the conjecture: L1 is a combinatorial bound on a cycle, and L2 is a numerical weight bound on five exponents. Nothing in this folder proves the Sendov statement or any branch of it.</p>
+
+<h2>What stays open</h2>
+<ul class="plain">
+<li>The remaining lemmas of the target: the |P| &ge; 6 case of the profile argument.</li>
+<li>The assembly of the profile bound with the cycle bound into the two branches of Sendov's determination.</li>
+<li>The final Sendov step, that is, the Lean statement Erdos504.erdos_504.variants.sendov on Left to Solve. The conjecture is not proved here.</li>
+<li>The two published halves of the reduction (Szekeres 1941 and Erdős and Szekeres 1960), which the public reduction carries as hypotheses.</li>
+</ul>
+
+<h2>How to check it</h2>
+<p>Lean 4.33.1 with Mathlib v4.33.1.</p>
+<pre>git clone https://github.com/alchemist2014/open-problem-lemmas
+cd open-problem-lemmas &amp;&amp; lake exe cache get
+lake env lean OpenProblemLemmas/erdos_504/L1_cyclic_independent_set.lean</pre>
+<p>The copyable import lines are <code>import OpenProblemLemmas.erdos_504.L1_cyclic_independent_set</code> for L1 and <code>import OpenProblemLemmas.erdos_504.L2_five_profile</code> for both L2 theorems. The published theorem names with their namespace are the ones listed in INDEX.md.</p>
+
+<h2>How to cite</h2>
+<p>Jamar Johnson, <em>Open problem lemmas: checked Lean 4 lemmas</em>, version 1.3.0, Zenodo, 2026, DOI <a href="https://doi.org/10.5281/zenodo.25818720">10.5281/zenodo.25818720</a>, Apache-2.0.</p>
+<p>For a single result cite the declaration <code>Erdos504.L2_five_profile_general</code> in <code>OpenProblemLemmas/erdos_504/L2_five_profile.lean</code>, version 1.3.0, and keep the credit to the model that wrote the file, DeepSeek V4.1 Flash.</p>
+
+<h2>Related pages</h2>
+<ul class="plain">
+<li><a href="https://alchemist2014.github.io/problems/erdos-827.html">Erdős problem 827</a>, five points with distinct circumradii, the other geometry page in this set.</li>
+<li><a href="https://alchemist2014.github.io/problems/erdos-142.html">Erdős problem 142</a>, diagonal values of r_k(N) and a failed reversed bound.</li>
+<li><a href="https://alchemist2014.github.io/problems/wp-hodge-conjecture.html">Steps of a reduction of the rational Hodge conjecture</a>, the algebraic geometry page of the library.</li>
+<li><a href="https://alchemist2014.github.io/lemmas.html">The lemma library</a>, with all 28 problem folders of version 1.3.0.</li>
+</ul>
+
+<h2>Source papers</h2>
+<ul class="plain">
+<li>B. Sendov, <em>Minimax of the angles in a plane configuration of points</em>, Acta Math. Hungar. 69 (1995), no. 1-2, 27-46, Zbl 0853.52009: the complete determination of &alpha;_N.</li>
+<li>B. Sendov, C. R. Acad. Bulg. Sci. 45 (1992), no. 12, 17-20, Zbl 0794.52005: the disproof of the Erdős and Szekeres suggestion.</li>
+<li>G. Szekeres, Amer. J. Math. 63 (1941) 208-210; P. Erdős and G. Szekeres, Ann. Univ. Sci. Budapest. Eötvös Sect. Math. 3-4 (1960) 53-61: the two published halves.</li>
+<li>L. M. Blumenthal, Amer. J. Math. 61 (1939) 912-922: the original angle problem.</li>
+<li>Erdős problem 504, <a href="https://www.erdosproblems.com/504">erdosproblems.com/504</a>, and the Left to Solve variant <a href="https://lefttosolve.com/p/Erdos504.erdos_504.variants.sendov">Erdos504.erdos_504.variants.sendov</a>.</li>
+<li>Public Lean reduction of the main problem to the two halves: <a href="https://github.com/lefttosolve2/open-math-agents/blob/main/proofs/Erdos504.erdos_504.lean">proofs/Erdos504.erdos_504.lean</a>; the Left to Solve reduction R1 of the Sendov variant is by @graydeveloper01.</li>
+<li>ToshiDad/erdos-504, <a href="https://github.com/ToshiDad/erdos-504">github.com/ToshiDad/erdos-504</a>: Lean formalizations of Szekeres (1941) and of Theorem 1 of Erdős and Szekeres (1960); Sendov's complete determination is not formalized there.</li>
+<li>The two lemmas and their folder README: <a href="https://github.com/alchemist2014/open-problem-lemmas/tree/main/OpenProblemLemmas/erdos_504">erdos_504</a>. The library index is on the <a href="https://alchemist2014.github.io/lemmas.html">lemma library</a> page, and the wider record is on the <a href="https://alchemist2014.github.io/research.html">research</a> page.</li>
+</ul>
+</article>
+</main>
+<footer class="site">
+<p>Jamar Johnson, independent researcher. <a href="https://alchemist2014.github.io/privacy.html">Privacy</a> · <a href="https://alchemist2014.github.io/methodology.html">Methodology</a> · <a href="https://alchemist2014.github.io/transparency.html">AI contribution</a> · <a href="https://alchemist2014.github.io/media.html">Media</a> · <a href="https://alchemist2014.github.io/problems.html">Problems</a> · <a href="https://alchemist2014.github.io/mathematics.html">Mathematics</a> · <a href="https://alchemist2014.github.io/computational-mathematics.html">Computational mathematics</a> · <a href="https://alchemist2014.github.io/artificial-intelligence.html">Artificial intelligence</a> · <a href="https://alchemist2014.github.io/physics.html">Physics</a> · <a href="https://alchemist2014.github.io/major-programme-management.html">Program management</a></p>
+<p>Independent of any institution. No tracking, no cookies. Last updated 2026-12-31.</p>
+</footer>
+</body>
+</html>

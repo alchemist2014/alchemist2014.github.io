@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bounded unions of progressions and prime dilates: Lean 4 parts | Jamar Johnson</title>
+<meta name="description" content="Bounded unions of arithmetic progressions cannot approximate nearly maximal sums of prime dilates: the question, the Lean 4 parts, and what stays open.">
+<link rel="canonical" href="https://alchemist2014.github.io/problems/prime-rectangle-blocks.html">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Bounded unions of progressions and prime dilates: Lean 4 parts | Jamar Johnson">
+<meta property="og:description" content="Bounded unions of arithmetic progressions cannot approximate nearly maximal sums of prime dilates: the question, the Lean 4 parts, and what stays open.">
+<meta property="og:url" content="https://alchemist2014.github.io/problems/prime-rectangle-blocks.html">
+<meta name="author" content="Jamar Johnson">
+<meta name="citation_author" content="Jamar Johnson">
+<link rel="stylesheet" href="https://alchemist2014.github.io/assets/style.css">
+<link rel="alternate" type="application/atom+xml" title="Jamar Johnson: research updates" href="https://alchemist2014.github.io/feed.xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <a class="brand" href="https://alchemist2014.github.io/">Jamar Johnson</a>
+  <nav aria-label="Primary"><ul>
+<li><a href="https://alchemist2014.github.io/index.html">Home</a></li><li><a href="https://alchemist2014.github.io/biography.html">Biography</a></li><li><a href="https://alchemist2014.github.io/research-profiles.html">Profiles</a></li><li><a href="https://alchemist2014.github.io/research.html">Research</a></li><li><a href="https://alchemist2014.github.io/topics/index.html">Topics</a></li><li><a href="https://alchemist2014.github.io/publications.html">Publications</a></li><li><a href="https://alchemist2014.github.io/citations.html">Citations</a></li><li><a href="https://alchemist2014.github.io/research-impact.html">Impact</a></li><li><a href="https://alchemist2014.github.io/verification.html">Verification</a></li><li><a href="https://alchemist2014.github.io/software.html">Software</a></li><li><a href="https://alchemist2014.github.io/education.html">Education</a></li><li><a href="https://alchemist2014.github.io/updates.html">Updates</a></li><li><a href="https://alchemist2014.github.io/contact.html">Contact</a></li>
+  </ul></nav>
+</header>
+<main id="main">
+<p class="crumbs"><a href="https://alchemist2014.github.io/">Home</a> / Problems / Prime rectangle blocks</p>
+<article class="prose">
+<h1>Bounded unions of progressions cannot approximate nearly maximal sums of prime dilates</h1>
+<p>Thirteen Lean 4 files of the library (version 1.3.0) hold the machine-checked parts of version 8 of the paper, and the library index names six theorems from this folder: an atom bound, a capture estimate, a corner obstruction, a packing bound, a rectangle factorization and a transition bound. A step is not a proof of the classification.</p>
+
+<h2>The question in plain words</h2>
+<p>Fix finite sets F and G of nonnegative integers containing 0, with r and s elements and r, s &ge; 2, and fix integers P and Q. Take the weighted sumset with weights the products P^i Q^j, i in F and j in G, applied to one set A. When nearly all input tuples give different integers the sumset is nearly maximal. The question is when such a sumset can be approximated by a bounded union of arithmetic progressions, each with its own step, with losses vanishing relative to the counting bound.</p>
+<p>Version 8 of the paper gives two tests. Write P = p^a and Q = p^b B with a, b positive, p prime and B &gt; 1 coprime to p, pick a prime q dividing B with exponent h, and set m = min(p, q). When G consists of the consecutive integers 0 through s - 1, a bounded approximation with vanishing relative losses requires r to divide b, and it requires N^r &le; Q for both N = min(p^(sb/r), m q^h) and N = p^(b/r) m. Failure of either test gives an obstruction. The proof builds digit sets whose nonzero differences give orthogonal exponentials; the pair (3, 72) gives nine digits in base 5184. The combined tests settle 32,324 of the 32,334 pairs with 2 &le; P &lt; Q &le; 256, leaving 10 undecided. Theorem 24 adds an obstruction for bases on the same two primes.</p>
+
+<h2>What is known and who proved it</h2>
+<p>The question is the project's own. Its classical source is the sums of Sidon sets line: P. Erdős, A. Sárközy and V. T. Sós, <em>On sum sets of Sidon sets, I</em>, J. Number Theory 47 (1994) 329-347, Problem 5 on p. 346, and <em>II</em>, Israel J. Math. 90 (1995) 221-233, Theorem 3 on p. 229. It also cites Rué and Spiegel, Kiss and Sándor, Konyagin and Łaba, Matolcsi and Ruzsa, Ritt, Lewis, and Davis on the block count of almost maximal sumsets.</p>
+<p>The two tests are this project's own result: the source is version 8 of the preprint (Zenodo 10.5281/zenodo.25168371; the concept DOI 10.5281/zenodo.25153087 resolves to it), with a Left to Solve proposal at PR 278243 that the proposer closed. Companion preprints: <em>When nearly maximal weighted sumsets fill arithmetic progressions</em> (version 2) and <em>Grid step densities</em> (version 3). A web search on 31 December 2026 found no earlier proof of the two tests by another author.</p>
+
+<h2>What these files prove</h2>
+<p>The library is version 1.3.0 of <a href="https://github.com/alchemist2014/open-problem-lemmas">open-problem-lemmas</a> (89 checked Lean 4 files in 28 problem folders, Zenodo archive <a href="https://doi.org/10.5281/zenodo.25818720">10.5281/zenodo.25818720</a>, Apache-2.0). The Lean files in this folder were written by OpenAI Codex (GPT-6) under the project director's direction; correctness rests on the Lean kernel check. Every file reports only the standard axioms propext, Classical.choice and Quot.sound.</p>
+<table>
+<tr><th>Theorem</th><th>What it says</th><th>Assumptions</th><th>Status</th><th>File</th></tr>
+<tr><td><code>Atom.atom_bound</code></td><td>N f(0)^{|w|} &le; |T| for a probability law f whose Fourier coefficients vanish on S, when every residue outside T is sent into S by an entry of w.</td><td>f &ge; 0; sum f = 1; wave f k = 0 on S; every k not in T has a in w with a k in S</td><td>Unconditional</td><td>Atom.lean</td></tr>
+<tr><td><code>Capture.capture</code></td><td>Some i has ab/(2K) &le; f i, when 2e &le; ab and ab - e is at most the sum of f.</td><td>K &gt; 0; 2e &le; ab; ab - e &le; sum f i</td><td>Unconditional</td><td>Capture.lean</td></tr>
+<tr><td><code>Corners.incompatible</code></td><td>A 0-1 array whose r by s windows all sum to 1 and whose column sums change from j to j + 1 has equal row sums at i and i + 1.</td><td>g i j &le; 1; grid g r s i j = 1 for all i, j; col g s i j &ne; col g s i (j + 1)</td><td>Unconditional</td><td>Corners.lean</td></tr>
+<tr><td><code>Packing.packed</code></td><td>Two distinct indices below min(p^{|0 :: a|}, r q^{|b|}) differ at an exact p-adic valuation e from 0 :: a and an exact q-adic valuation t from b, or at 0 and K.</td><td>0 &lt; r; r &le; p; r &le; q; entries of a positive; b strictly increasing with entries below K; i, j below the minimum; i &ne; j</td><td>Unconditional</td><td>Packing.lean</td></tr>
+<tr><td><code>Profile.rectangle</code></td><td>g i j is a row marginal times a column marginal, under a quadrant cut, constant box sums and origin 1.</td><td>0 &lt; a, b, r, s; g i j = 0 when i &le; L or j &le; L; box sums constant in i and in j; box at the origin = 1; i, j &ge; 0</td><td>Unconditional</td><td>Profile.lean</td></tr>
+<tr><td><code>Transition.transition</code></td><td>There are i &ge; start and y with a i y = 0, a(i + 2k, y + 1 + 2k + t) = 1 for all k, t, and a(i + 2k + 1, y + 1 + 2k) = 1.</td><td>a(i + 1, y + 1) + a i y = 1; a i 0 + a i 1 = 1 for all large i; each row eventually constant</td><td>Unconditional</td><td>Transition.lean</td></tr>
+</table>
+<p>The hypotheses are named one by one in the files, in the order of the table: pos, prob, spectral, cover; k, loss, hits; binary, one, change; hr, rp, rq, apos, bord, aord, below, ne; ha, hb, hr, hs, cut, rows, cols, origin, hi, hj; step, low, stable. Here exactAt p e a b means that a and b agree mod p^e but not mod p^{e+1}, and spread p l i is the base-p digit spread of i along the list l. All six theorems are unconditional: none of the hypotheses is an open problem.</p>
+
+<h2>What stays open</h2>
+<ul class="plain">
+<li>Ten undecided pairs among 2 &le; P &lt; Q &le; 256; the paper lists them. This is the open item the folder README records.</li>
+<li>The general classification of the pairs (P, Q) that admit a bounded approximation, and the case of a set G with gaps.</li>
+<li>The two tests use written proofs; the Lean declarations cover only the six estimates in the table.</li>
+</ul>
+
+<h2>How to check it</h2>
+<p>Lean 4.33.1 with Mathlib v4.33.1. From a clean directory:</p>
+<pre>git clone https://github.com/alchemist2014/open-problem-lemmas
+cd open-problem-lemmas &amp;&amp; lake exe cache get
+lake env lean OpenProblemLemmas/prime_rectangle_blocks/Atom.lean</pre>
+<p>The copyable import line of each theorem is <code>import OpenProblemLemmas.prime_rectangle_blocks.Atom</code>, <code>import OpenProblemLemmas.prime_rectangle_blocks.Capture</code>, <code>import OpenProblemLemmas.prime_rectangle_blocks.Corners</code>, <code>import OpenProblemLemmas.prime_rectangle_blocks.Packing</code>, <code>import OpenProblemLemmas.prime_rectangle_blocks.Profile</code> and <code>import OpenProblemLemmas.prime_rectangle_blocks.Transition</code>. The published theorem name with its namespace is the one in INDEX.md: Atom.atom_bound, Capture.capture, Corners.incompatible, Packing.packed, Profile.rectangle and Transition.transition.</p>
+
+<h2>How to cite</h2>
+<p>Jamar Johnson, <em>Open problem lemmas: checked Lean 4 lemmas</em>, version 1.3.0, Zenodo, 2026, DOI <a href="https://doi.org/10.5281/zenodo.25818720">10.5281/zenodo.25818720</a>, Apache-2.0. For a single result cite the declaration <code>Atom.atom_bound</code> (or the one you use) in <code>OpenProblemLemmas/prime_rectangle_blocks/Atom.lean</code>, version 1.3.0, and keep the credit to the model that wrote the file, OpenAI Codex (GPT-6).</p>
+
+<h2>Related pages</h2>
+<ul class="plain">
+<li><a href="https://alchemist2014.github.io/problems/powerful-numbers-density.html">Powerful numbers: the 3-4-1 zero-free region</a> and <a href="https://alchemist2014.github.io/problems/erdos-950.html">Erdős problem 950</a>, the other analytic number theory pages of the library.</li>
+<li><a href="https://alchemist2014.github.io/problems/grid-step-densities.html">Grid step densities for sums of dilates of one probability law</a>, the companion paper on a common step.</li>
+<li><a href="https://alchemist2014.github.io/problems/deletion-counts.html">Counting one-deletion obstructions for generalized Sidon sets</a>, the nearest additive-combinatorics page.</li>
+<li>The lemma library index: <a href="https://alchemist2014.github.io/lemmas.html">https://alchemist2014.github.io/lemmas.html</a>.</li>
+</ul>
+
+<h2>Source papers</h2>
+<ul class="plain">
+<li>J. Johnson, <em>Bounded unions of progressions cannot approximate nearly maximal sums of prime dilates</em>, version 8, Zenodo, 2026, DOI <a href="https://doi.org/10.5281/zenodo.25168371">10.5281/zenodo.25168371</a> (concept DOI 10.5281/zenodo.25153087); paper page <a href="https://alchemist2014.github.io/papers/bounded-unions-of-progressions-cannot-approximate-nearly-maximal-sums/">alchemist2014.github.io/papers/bounded-unions-of-progressions-cannot-approximate-nearly-maximal-sums/</a>. Preprint, not peer reviewed.</li>
+<li>P. Erdős, A. Sárközy and V. T. Sós, <em>On sum sets of Sidon sets, I</em>, J. Number Theory 47 (1994) 329-347, and <em>II</em>, Israel J. Math. 90 (1995) 221-233; J. Rué and C. Spiegel, arXiv:1802.07597; S. Z. Kiss and C. Sándor, arXiv:2303.09878.</li>
+<li>S. Konyagin and I. Łaba, <a href="https://arxiv.org/abs/math/0209204">arXiv:math/0209204</a>; M. Matolcsi and I. Z. Ruzsa, <a href="https://arxiv.org/abs/1207.1781">arXiv:1207.1781</a>.</li>
+<li>Left to Solve problem proposal PR 278243, <a href="https://github.com/lefttosolve2/open-math-agents/pull/278243">github.com/lefttosolve2/open-math-agents/pull/278243</a>.</li>
+<li>The thirteen files and their folder README: <a href="https://github.com/alchemist2014/open-problem-lemmas/tree/main/OpenProblemLemmas/prime_rectangle_blocks">prime_rectangle_blocks</a>. The library index is on the <a href="https://alchemist2014.github.io/lemmas.html">lemma library</a> page.</li>
+</ul>
+</article>
+</main>
+<footer class="site">
+<p>Jamar Johnson, independent researcher. <a href="https://alchemist2014.github.io/privacy.html">Privacy</a> · <a href="https://alchemist2014.github.io/methodology.html">Methodology</a> · <a href="https://alchemist2014.github.io/transparency.html">AI contribution</a> · <a href="https://alchemist2014.github.io/media.html">Media</a> · <a href="https://alchemist2014.github.io/problems.html">Problems</a> · <a href="https://alchemist2014.github.io/mathematics.html">Mathematics</a> · <a href="https://alchemist2014.github.io/computational-mathematics.html">Computational mathematics</a> · <a href="https://alchemist2014.github.io/artificial-intelligence.html">Artificial intelligence</a> · <a href="https://alchemist2014.github.io/physics.html">Physics</a> · <a href="https://alchemist2014.github.io/major-programme-management.html">Program management</a></p>
+<p>Independent of any institution. No tracking, no cookies. Last updated 2026-12-31.</p>
+</footer>
+</body>
+</html>

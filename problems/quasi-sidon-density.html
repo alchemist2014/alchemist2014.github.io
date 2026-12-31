@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>An upper bound for the density of quasi-Sidon sets: Lean 4 parts | Jamar Johnson</title>
+<meta name="description" content="Erdos problem 840 (quasi-Sidon sets): the question, the upper bound and the lower construction, the Lean 4 parts, and what stays open.">
+<link rel="canonical" href="https://alchemist2014.github.io/problems/quasi-sidon-density.html">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="An upper bound for the density of quasi-Sidon sets: Lean 4 parts | Jamar Johnson">
+<meta property="og:description" content="Erdos problem 840 (quasi-Sidon sets): the question, the upper bound and the lower construction, the Lean 4 parts, and what stays open.">
+<meta property="og:url" content="https://alchemist2014.github.io/problems/quasi-sidon-density.html">
+<meta name="author" content="Jamar Johnson">
+<meta name="citation_author" content="Jamar Johnson">
+<link rel="stylesheet" href="https://alchemist2014.github.io/assets/style.css">
+<link rel="alternate" type="application/atom+xml" title="Jamar Johnson: research updates" href="https://alchemist2014.github.io/feed.xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <a class="brand" href="https://alchemist2014.github.io/">Jamar Johnson</a>
+  <nav aria-label="Primary"><ul>
+<li><a href="https://alchemist2014.github.io/index.html">Home</a></li><li><a href="https://alchemist2014.github.io/biography.html">Biography</a></li><li><a href="https://alchemist2014.github.io/research-profiles.html">Profiles</a></li><li><a href="https://alchemist2014.github.io/research.html">Research</a></li><li><a href="https://alchemist2014.github.io/topics/index.html">Topics</a></li><li><a href="https://alchemist2014.github.io/publications.html">Publications</a></li><li><a href="https://alchemist2014.github.io/citations.html">Citations</a></li><li><a href="https://alchemist2014.github.io/research-impact.html">Impact</a></li><li><a href="https://alchemist2014.github.io/verification.html">Verification</a></li><li><a href="https://alchemist2014.github.io/software.html">Software</a></li><li><a href="https://alchemist2014.github.io/education.html">Education</a></li><li><a href="https://alchemist2014.github.io/updates.html">Updates</a></li><li><a href="https://alchemist2014.github.io/contact.html">Contact</a></li>
+  </ul></nav>
+</header>
+<main id="main">
+<p class="crumbs"><a href="https://alchemist2014.github.io/">Home</a> / Problems / Quasi-Sidon density</p>
+<article class="prose">
+<h1>Erdős problem 840: an upper bound for the density of quasi-Sidon sets</h1>
+<p>One Lean 4 file of the library (version 1.3.0) gives three finite inequalities behind an upper bound on the size of a quasi-Sidon subset of {1, ..., N}. They are steps in the proof of the density bound, not a proof of the problem, and the analytic input on the autoconvolution constant is quoted rather than formalized.</p>
+
+<h2>The question in plain words</h2>
+<p>Let f(N) be the size of the largest quasi-Sidon subset A of {1, ..., N}, where A is quasi-Sidon when its sumset is nearly as large as possible: |A + A| = (1 + o(1)) C(|A|, 2), counting distinct integer sums of two elements and allowing repeated summands. How does f(N) grow? This is Erdős problem 840, asked by Erdős and Freud.</p>
+<p>The source paper of this folder is <em>An upper bound for the density of quasi-Sidon sets from autoconvolution</em> (Jamar Johnson, 2026). It proves n &le; 2&radic;(N/C<sub>1</sub>) + &radic;(2D) for a quasi-Sidon set A &sub; {1, ..., N} of size n, where D = C(n+1, 2) - |A + A| is the deficit and C<sub>1</sub> is the classical first autocorrelation constant for nonnegative functions supported on an interval of length 1/2. For quasi-Sidon sets, where D = o(n^2), this gives the upper coefficient 2/&radic;C<sub>1</sub>. With the published bound C<sub>1</sub> &ge; 32/25 the coefficient is 2/&radic;(32/25) = 1.767767; with Tomar's preprint bound C<sub>1</sub> &ge; 1337/1000 it is 1.729674. The exact value of C<sub>1</sub> and the exact growth of f(N) stay open.</p>
+
+<h2>What is known and who proved it</h2>
+<p>Erdős and Freud (<em>On sums of a Sidon-sequence</em>, J. Number Theory 38 (1991) 196-205) proved (2/&radic;3 + o(1))&radic;N &le; f(N) &le; (2 + o(1))&radic;N; both bounds were already given by Erdős in 1981. O. Pikhurko (<em>Dense edge-magic graphs and thin additive bases</em>, Discrete Math. 306 (2006) 2097-2107) improved the upper bound to the constant ((1/4 + 1/(&pi;+2)^2)^(-1/2)) = 1.863949. The analogous question with A - A in place of A + A is simpler: the maximal size is asymptotic to &radic;N, as proved by Cilleruelo. On the autocorrelation side, A. Cloninger and S. Steinerberger (<em>On suprema of autoconvolutions with an application to Sidon sets</em>, Proc. Amer. Math. Soc. 145 (2017) 3191-3200) proved C<sub>1</sub> &ge; 32/25, and T. S. Tomar (preprint, 2026) proves C<sub>1</sub> &ge; 1337/1000.</p>
+<p>On the upper inequality, Jamar Johnson's preprint already had the upper bound, and this is recorded on Cinna Davis's project page: "For 840, Jamar Johnson already had the upper inequality. The contribution here is the matching lower construction." Davis's project (itsdavis.com, listed in the Recent developments section of erdosproblems.com/840) has the matching lower construction and claims a sharp asymptotic f(N) ~ C&radic;N together with a Lean verification of the sharp coefficient. The formal-conjectures file ErdosProblems/840.lean states the problem, with the main theorems left as sorry. The five finite inequalities in the Lean file are new; no earlier proof of them was found.</p>
+
+<h2>What these files prove</h2>
+<p>The library holds one Lean 4 file for this problem, in version 1.3.0 of <a href="https://github.com/alchemist2014/open-problem-lemmas">open-problem-lemmas</a> (89 checked files in 28 problem folders, Zenodo archive <a href="https://doi.org/10.5281/zenodo.25818720">10.5281/zenodo.25818720</a>, Apache-2.0). The Lean file was written by OpenAI Codex (GPT-6) under the project director's direction; correctness rests on the Lean kernel check. The file reports only the standard axioms propext, Classical.choice and Quot.sound.</p>
+<table>
+<tr><th>Theorem</th><th>What it says</th><th>Assumptions</th><th>Status</th></tr>
+<tr><td>QuasiSidonDeficitTransfer.finite_smoothing_le</td><td>For a finite set S, real weights r and a nonnegative kernel k on S with total mass at most 1 and each value at most cap, the sum of r i times k i is at most g + cap times the sum of max (r i - g) 0. A kernel row of mass at most one converts excess above a baseline into a uniform bound.</td><td>0 &le; g; 0 &le; k i for i in S; k i &le; cap for i in S; the sum of k over S is at most 1.</td><td>Unconditional</td></tr>
+<tr><td>QuasiSidonDeficitTransfer.ordered_excess_diagonal</td><td>At each sum s, the ordered excess (orderedCount A s - 2) plus the diagonal indicator (1 if 2 &le; unorderedCount A s, else 0) equals twice the unordered excess (unorderedCount A s - 1).</td><td>none</td><td>Unconditional</td></tr>
+<tr><td>QuasiSidonDeficitTransfer.convolution_le_of_unordered_deficit</td><td>For a real point x and a nonnegative kernel K evaluated at the translates x - s over a finite set of sums, if K has mass at most 1 and cap at each point, the convolution sum of orderedCount A s times K (x - s) is at most 2 + 2 cap times the total unordered deficit sum (unorderedCount A s - 1).</td><td>0 &le; cap; 0 &le; K (x - s) for s in sums; K (x - s) &le; cap for s in sums; the sum of K (x - s) over sums is at most 1.</td><td>Unconditional</td></tr>
+</table>
+<p>The assumptions are ordinary parameters, not open hypotheses. finite_smoothing_le assumes nonnegativity of g and of k, the cap on k and the mass bound on k. convolution_le_of_unordered_deficit assumes nonnegativity of cap, nonnegativity and the cap on K at the sample points, and the mass bound on K. The file also defines the representation counts orderedCount, unorderedCount, diagonalCount and the helper lemmas ordered_add_diagonal and sum_ordered_excess_le that feed the three table rows. All three table rows are unconditional, so the folder has no conditional theorem. A step is not a proof of the problem, and none of these files proves the asymptotic for f(N).</p>
+
+<h2>What stays open</h2>
+<ul class="plain">
+<li>The sharp constant and the general quasi-Sidon bound.</li>
+<li>The analytic inequality C<sub>1</sub> &ge; 32/25 of Cloninger and Steinerberger, or Tomar's C<sub>1</sub> &ge; 1337/1000, is quoted in the paper and not proved in the Lean file.</li>
+<li>The numerical value of C<sub>1</sub> is open, and the exact growth of f(N) remains open; the matching lower construction is Davis's project's claim, not a theorem of this folder.</li>
+</ul>
+
+<h2>How to check it</h2>
+<p>Lean 4.33.1 with Mathlib v4.33.1. From the repository root:</p>
+<pre>git clone https://github.com/alchemist2014/open-problem-lemmas
+cd open-problem-lemmas &amp;&amp; lake exe cache get
+lake env lean OpenProblemLemmas/quasi_sidon_density/QuasiSidonDeficitTransfer.lean</pre>
+<p>Import line for the three theorems:</p>
+<p><code>import OpenProblemLemmas.quasi_sidon_density.QuasiSidonDeficitTransfer</code></p>
+<p>The published theorem name with its namespace is the one in INDEX.md.</p>
+
+<h2>How to cite</h2>
+<p>Jamar Johnson, <em>Open problem lemmas: checked Lean 4 lemmas</em>, version 1.3.0, Zenodo, 2026, DOI <a href="https://doi.org/10.5281/zenodo.25818720">10.5281/zenodo.25818720</a>, Apache-2.0. For a single result cite the declaration <code>QuasiSidonDeficitTransfer.convolution_le_of_unordered_deficit</code> in <code>OpenProblemLemmas/quasi_sidon_density/QuasiSidonDeficitTransfer.lean</code>, version 1.3.0, and keep the credit to OpenAI Codex (GPT-6), which wrote the file.</p>
+
+<h2>Related pages</h2>
+<p><a href="https://alchemist2014.github.io/problems/fourier-gap.html">fourier-gap</a>, <a href="https://alchemist2014.github.io/problems/weighted-blocks.html">weighted-blocks</a>, <a href="https://alchemist2014.github.io/problems/prime-rectangle-blocks.html">prime-rectangle-blocks</a>, <a href="https://alchemist2014.github.io/problems/deletion-counts.html">deletion-counts</a>, <a href="https://alchemist2014.github.io/problems/four-sum-exclusion.html">four-sum-exclusion</a>, <a href="https://alchemist2014.github.io/problems/erdos-827.html">erdos-827</a>, and the <a href="https://alchemist2014.github.io/lemmas.html">lemma library</a> page.</p>
+
+<h2>Source papers</h2>
+<ul class="plain">
+<li>Jamar Johnson, <em>An upper bound for the density of quasi-Sidon sets from autoconvolution</em>, preprint, 2026, <a href="https://doi.org/10.5281/zenodo.24760299">10.5281/zenodo.24760299</a>, <a href="https://alchemist2014.github.io/papers/an-upper-bound-for-the-density-of-quasi-sidon/">paper page</a>.</li>
+<li>P. Erdős and R. Freud, <em>On sums of a Sidon-sequence</em>, J. Number Theory 38 (1991) 196-205, <a href="https://doi.org/10.1016/0022-314X(91)90083-N">doi:10.1016/0022-314X(91)90083-N</a>.</li>
+<li>O. Pikhurko, <em>Dense edge-magic graphs and thin additive bases</em>, Discrete Math. 306 (2006) 2097-2107, <a href="https://doi.org/10.1016/j.disc.2006.05.003">doi:10.1016/j.disc.2006.05.003</a>, <a href="https://arxiv.org/abs/math/0309029">arXiv:math/0309029</a>.</li>
+<li>A. Cloninger and S. Steinerberger, <em>On suprema of autoconvolutions with an application to Sidon sets</em>, Proc. Amer. Math. Soc. 145 (2017) 3191-3200, <a href="https://doi.org/10.1090/proc/13690">doi:10.1090/proc/13690</a>.</li>
+<li>T. S. Tomar, <em>Certified lower bounds for the first and the signed third autocorrelation constants</em>, preprint, <a href="https://hexagonmath.org/pdf/2611.00395v1">hexagonmath.org/pdf/2611.00395v1</a>, Theorem 1.1 (C<sub>1</sub> &ge; 1.337).</li>
+<li>J. Cilleruelo, I. Z. Ruzsa and C. Vinuesa, <em>Generalized Sidon sets</em>, Adv. Math. 225 (2010) 2786-2807, <a href="https://doi.org/10.1016/j.aim.2010.05.010">doi:10.1016/j.aim.2010.05.010</a>.</li>
+<li>Erdős problem 840, <a href="https://www.erdosproblems.com/840">erdosproblems.com/840</a>; Cinna Davis, <a href="https://itsdavis.com/solved-conjectures/results/erdos-819-quasi-sidon/">Erdős-Freud sumsets and quasi-Sidon sets</a>.</li>
+<li>Formal conjectures, <a href="https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/840.lean">ErdosProblems/840.lean</a>.</li>
+<li>The file and its folder README: <a href="https://github.com/alchemist2014/open-problem-lemmas/tree/main/OpenProblemLemmas/quasi_sidon_density">quasi_sidon_density</a>.</li>
+</ul>
+</article>
+</main>
+<footer class="site">
+<p>Jamar Johnson, independent researcher. <a href="https://alchemist2014.github.io/privacy.html">Privacy</a> · <a href="https://alchemist2014.github.io/methodology.html">Methodology</a> · <a href="https://alchemist2014.github.io/transparency.html">AI contribution</a> · <a href="https://alchemist2014.github.io/media.html">Media</a> · <a href="https://alchemist2014.github.io/problems.html">Problems</a> · <a href="https://alchemist2014.github.io/mathematics.html">Mathematics</a> · <a href="https://alchemist2014.github.io/computational-mathematics.html">Computational mathematics</a> · <a href="https://alchemist2014.github.io/artificial-intelligence.html">Artificial intelligence</a> · <a href="https://alchemist2014.github.io/physics.html">Physics</a> · <a href="https://alchemist2014.github.io/major-programme-management.html">Program management</a></p>
+<p>Independent of any institution. No tracking, no cookies. Last updated 2026-12-31.</p>
+</footer>
+</body>
+</html>

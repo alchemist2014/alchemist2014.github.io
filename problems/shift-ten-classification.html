@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Distinct subset sums modulo 2^n + 10 (shift ten): Lean 4 partial results | Jamar Johnson</title>
+<meta name="description" content="Distinct subset sums modulo a power of two plus ten: the question of Cambie, Gao, Kim and Liu, the Lean 4 partial results, and what stays open.">
+<link rel="canonical" href="https://alchemist2014.github.io/problems/shift-ten-classification.html">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Distinct subset sums modulo 2^n + 10 (shift ten): Lean 4 partial results | Jamar Johnson">
+<meta property="og:description" content="Distinct subset sums modulo a power of two plus ten: the question of Cambie, Gao, Kim and Liu, the Lean 4 partial results, and what stays open.">
+<meta property="og:url" content="https://alchemist2014.github.io/problems/shift-ten-classification.html">
+<meta name="author" content="Jamar Johnson">
+<meta name="citation_author" content="Jamar Johnson">
+<link rel="stylesheet" href="https://alchemist2014.github.io/assets/style.css">
+<link rel="alternate" type="application/atom+xml" title="Jamar Johnson: research updates" href="https://alchemist2014.github.io/feed.xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <a class="brand" href="https://alchemist2014.github.io/">Jamar Johnson</a>
+  <nav aria-label="Primary"><ul>
+<li><a href="https://alchemist2014.github.io/index.html">Home</a></li><li><a href="https://alchemist2014.github.io/biography.html">Biography</a></li><li><a href="https://alchemist2014.github.io/research-profiles.html">Profiles</a></li><li><a href="https://alchemist2014.github.io/research.html">Research</a></li><li><a href="https://alchemist2014.github.io/topics/index.html">Topics</a></li><li><a href="https://alchemist2014.github.io/publications.html">Publications</a></li><li><a href="https://alchemist2014.github.io/citations.html">Citations</a></li><li><a href="https://alchemist2014.github.io/research-impact.html">Impact</a></li><li><a href="https://alchemist2014.github.io/verification.html">Verification</a></li><li><a href="https://alchemist2014.github.io/software.html">Software</a></li><li><a href="https://alchemist2014.github.io/education.html">Education</a></li><li><a href="https://alchemist2014.github.io/updates.html">Updates</a></li><li><a href="https://alchemist2014.github.io/contact.html">Contact</a></li>
+  </ul></nav>
+</header>
+<main id="main">
+<p class="crumbs"><a href="https://alchemist2014.github.io/">Home</a> / Problems / Shift ten classification</p>
+<article class="prose">
+<h1>Distinct subset sums modulo 2^n + 10: the shift-ten case</h1>
+<p>Seven Lean 4 files with four published theorems, all unconditional, on the shift-ten case of the even-shift question of Cambie, Gao, Kim and Liu: a parity criterion for subset-sum fibers, a pairing criterion for odd moduli, a dichotomy, and a rigidity statement. They are Lean parts of the project's own preprint, and they are steps, not a proof of the classification.</p>
+
+<h2>The question in plain words</h2>
+<p>An n-element set A of positive integers is sumset-distinct modulo N if its 2^n subset sums (the empty set included) are all distinct modulo N. Write N = 2^n + t. Cambie, Gao, Kim and Liu introduced this modular version of the Erdős distinct subset sums problem, proved that every such set satisfies max A &ge; (1/3 - o(1)) N (their Theorem 1.2, with the constant 1/3 best possible), and they characterise the sumset-distinct n-element sets only for 0 &le; t &le; 3, leaving larger t open. The third bullet of Section 7, for t even and n large, asks whether every sumset-distinct n-element set modulo N = 2^n + t either contains N/2, or contains exactly one odd number, or is a perturbation of the powers of 2.</p>
+<p>The shift-ten case is t = 10, so N = 2^n + 10 = 2M with M = 2^(n-1) + 5 odd. The question of the preprint, for all sufficiently large n, is which n-element sets are sumset-distinct modulo 2M once M is absent and at least two elements are odd: the answer is twelve classes under independent sign changes and multiplication by a unit, and the total count of exact sets is 3 * 2^(n-1) * (M+1) * phi(M).</p>
+
+<h2>What is known and who proved it</h2>
+<p>The source paper is S. Cambie, J. Gao, Y. Kim and H. Liu, <em>The Erdős distinct subset sums problem in a modular setting</em>, Acta Arithmetica 217 (2025), no. 4, 295-307, DOI 10.4064/aa231107-13-9, arXiv:2308.03748. It builds on the classical distinct subset sums problem of Erdős and Moser (lower bound 2^n/n, improved by Dubroff, Fox and Xu to order 2^n/sqrt(n)) and on the Conway-Guy construction; the modular constant 1/3 is compared there with 0.22002 of Bohman.</p>
+<p>The classification is not from that paper: it is the project's own preprint, <em>Distinct subset sums modulo a power of two plus ten</em> (Zenodo, DOI 10.5281/zenodo.25126008, version 1.2.0, 12 December 2026), which holds the written proof of the classification and the count. The preprint states that its compactness argument gives no effective starting rank, and that the least stabilization rank remains open. The Lean files are the machine-checked part of that work; the preprint records that OpenAI Codex developed the mathematics, the software and the manuscript under the author's direction, and that independent human review is pending.</p>
+
+<h2>What these files prove</h2>
+<p>The library holds seven Lean 4 files for this problem, in version 1.3.0 of <a href="https://github.com/alchemist2014/open-problem-lemmas">open-problem-lemmas</a> (89 checked files in 28 problem folders, Zenodo archive <a href="https://doi.org/10.5281/zenodo.25818720">10.5281/zenodo.25818720</a>, Apache-2.0). The files were written by OpenAI Codex under the project director's direction; correctness rests on the Lean kernel check. Every file reports only the standard axioms propext, Classical.choice and Quot.sound. The seven files contain 131 theorem and lemma declarations in all; the table lists the four rows published in the dataset and INDEX.md.</p>
+<table>
+<tr><th>Theorem</th><th>What it says</th><th>Assumptions</th><th>Status</th><th>File</th></tr>
+<tr><td><code>EvenSubsetStarts.even_support_iff</code></td><td>Stated in the dataset as: for odd M, a subset-sum fiber modulo M has even size exactly when a coin equals M. In the Lean file the statement is about the support: every residue that occurs as a subset sum modulo M is even if and only if every coin is even and the total of the coins is less than M.</td><td>M odd; every coin a i &lt; M for i in I</td><td>Unconditional</td><td>EvenSubsetStarts.lean</td></tr>
+<tr><td><code>ShiftTen.shift_ten_dichotomy</code></td><td>Dichotomy for the shift-ten case modulo 2^n + 10: either c has seven consecutive zero indices below h, or all a i = 0, or all b i = 0.</td><td>h &ge; 15; a (q+1) = a 0; a i + b i &ge; 2^h and b i + a (i+1) &ge; 2^h for i &le; q; the sum of the a i + b i is odd; twice that sum equals 2(q+1) 2^h + 10; and each positive coin below 2^h overlaps the sheet c at level h</td><td>Unconditional</td><td>ShiftTenSharp.lean</td></tr>
+<tr><td><code>PairedProjection.odd_pairing_iff_kernel</code></td><td>Parity pairing for odd M: all projected subset-sum fibers modulo M have even size if and only if some coin equals M.</td><td>M odd; 0 &lt; a i &lt; 2M for i in s</td><td>Unconditional</td><td>PairedProjection.lean</td></tr>
+<tr><td><code>NarrowRigidity.narrow_rigidity</code></td><td>Narrow rigidity for the shift-ten subset-sum structure: some b in S has r {b} = 0, and every fiber of r is a pair {X, X &cup; {b}} with X contained in S without b.</td><td>t &ge; 1; |S| = t+1; r empty = 0; every fiber of r has exactly 2 subsets; e monotone with 0 &le; e j &le; 5; w even with 0 &le; w X &le; 4; a geometric identity for the sums of p modulo 16 * 2^t + 5</td><td>Unconditional</td><td>NarrowRigidity.lean</td></tr>
+</table>
+<p>None of the four theorems is conditional, and the hypotheses are structural side conditions from the preprint: the table states them and the folder README names them one by one. even_support_iff assumes M odd and every coin below M; shift_ten_dichotomy assumes the cyclic shift-ten configuration at level h, with the pair bounds, the odd total slack, the circular identity and the overlap hypotheses; odd_pairing_iff_kernel assumes M odd and every coin between 0 and 2M; narrow_rigidity assumes the narrow profile, with fibers of size 2 and the geometric identity modulo 16 * 2^t + 5.</p>
+<p>A step is not a proof of the classification, and none of these four theorems alone gives the twelve classes or the count.</p>
+
+<h2>What stays open</h2>
+<ul class="plain">
+<li>The remaining cases of the even-shift question of Cambie, Gao, Kim and Liu; the paper states them in Section 7.</li>
+<li>The complete lifting and analytic classification arguments, which are written proofs in the preprint and not formalized in these files.</li>
+<li>The least stabilization rank of the twelve-class classification, which the preprint states remains open.</li>
+</ul>
+
+<h2>How to check it</h2>
+<p>Lean 4.33.1 with Mathlib v4.33.1.</p>
+<pre>git clone https://github.com/alchemist2014/open-problem-lemmas
+cd open-problem-lemmas &amp;&amp; lake exe cache get
+lake env lean OpenProblemLemmas/shift_ten_classification/ShiftTenSharp.lean</pre>
+<p>The copyable import lines are <code>import OpenProblemLemmas.shift_ten_classification.EvenSubsetStarts</code>, <code>import OpenProblemLemmas.shift_ten_classification.ShiftTenSharp</code>, <code>import OpenProblemLemmas.shift_ten_classification.PairedProjection</code> and <code>import OpenProblemLemmas.shift_ten_classification.NarrowRigidity</code>. The published theorem names with their namespace are the ones listed in INDEX.md.</p>
+
+<h2>How to cite</h2>
+<p>Jamar Johnson, <em>Open problem lemmas: checked Lean 4 lemmas</em>, version 1.3.0, Zenodo, 2026, DOI <a href="https://doi.org/10.5281/zenodo.25818720">10.5281/zenodo.25818720</a>, Apache-2.0.</p>
+<p>For a single result cite the declaration <code>ShiftTen.shift_ten_dichotomy</code> in <code>OpenProblemLemmas/shift_ten_classification/ShiftTenSharp.lean</code>, version 1.3.0, and keep the credit to the model that wrote the file, OpenAI Codex.</p>
+
+<h2>Related pages</h2>
+<ul class="plain">
+<li><a href="https://alchemist2014.github.io/problems/deletion-counts.html">Counting one-deletion obstructions for generalized Sidon sets</a> and <a href="https://alchemist2014.github.io/problems/erdos-142.html">Erdős problem 142</a>,</li>
+<li><a href="https://alchemist2014.github.io/problems/grid-step-densities.html">Grid step densities for sums of dilates</a>.</li>
+<li><a href="https://alchemist2014.github.io/problems/thue-morse-abelian-complexity.html">The Thue-Morse reduced abelian complexity</a>,</li>
+<li><a href="https://alchemist2014.github.io/lemmas.html">The lemma library</a>, with all 28 problem folders of version 1.3.0.</li>
+</ul>
+
+<h2>Source papers</h2>
+<ul class="plain">
+<li>S. Cambie, J. Gao, Y. Kim and H. Liu, <em>The Erdős distinct subset sums problem in a modular setting</em>, Acta Arithmetica 217 (2025), no. 4, 295-307, DOI <a href="https://doi.org/10.4064/aa231107-13-9">10.4064/aa231107-13-9</a>, <a href="https://arxiv.org/abs/2308.03748">arXiv:2308.03748</a>. The paper characterises the sumset-distinct sets only for 0 &le; t &le; 3; Section 7 states the even-shift question as its third bullet, and Theorem 1.2 gives the 1/3 bound.</li>
+<li>Jamar Johnson, <em>Radius and enumeration of modular subset-sum sets near powers of two</em>, <a href="https://arxiv.org/abs/2612.47194">arXiv:2612.47194</a> (2026): a negative answer to the counting question of Section 7 for shifts whose odd part is composite.</li>
+<li>Jamar Johnson, <em>Distinct subset sums modulo a power of two plus ten</em>, preprint, DOI <a href="https://doi.org/10.5281/zenodo.25126008">10.5281/zenodo.25126008</a>, version 1.2.0, 12 December 2026, <a href="https://alchemist2014.github.io/papers/distinct-subset-sums-modulo-a-power-of-two-plus/">paper page</a>: the project's own preprint, with the written proof of the classification.</li>
+<li>The seven files and their folder README: <a href="https://github.com/alchemist2014/open-problem-lemmas/tree/main/OpenProblemLemmas/shift_ten_classification">shift_ten_classification</a>. The library index is on the <a href="https://alchemist2014.github.io/lemmas.html">lemma library</a> page, and the wider record is on the <a href="https://alchemist2014.github.io/research.html">research</a> page.</li>
+</ul>
+</article>
+</main>
+<footer class="site">
+<p>Jamar Johnson, independent researcher. <a href="https://alchemist2014.github.io/privacy.html">Privacy</a> · <a href="https://alchemist2014.github.io/methodology.html">Methodology</a> · <a href="https://alchemist2014.github.io/transparency.html">AI contribution</a> · <a href="https://alchemist2014.github.io/media.html">Media</a> · <a href="https://alchemist2014.github.io/problems.html">Problems</a> · <a href="https://alchemist2014.github.io/mathematics.html">Mathematics</a> · <a href="https://alchemist2014.github.io/computational-mathematics.html">Computational mathematics</a> · <a href="https://alchemist2014.github.io/artificial-intelligence.html">Artificial intelligence</a> · <a href="https://alchemist2014.github.io/physics.html">Physics</a> · <a href="https://alchemist2014.github.io/major-programme-management.html">Program management</a></p>
+<p>Independent of any institution. No tracking, no cookies. Last updated 2026-12-31.</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When nearly maximal weighted sumsets fill arithmetic progressions: Lean 4 parts | Jamar Johnson</title>
+<meta name="description" content="When nearly maximal weighted sumsets fill arithmetic progressions: the question, the Lean 4 parts (prefix recurrence, splice argument), and what stays open.">
+<link rel="canonical" href="https://alchemist2014.github.io/problems/weighted-blocks.html">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="When nearly maximal weighted sumsets fill arithmetic progressions: Lean 4 parts | Jamar Johnson">
+<meta property="og:description" content="When nearly maximal weighted sumsets fill arithmetic progressions: the question, the Lean 4 parts (prefix recurrence, splice argument), and what stays open.">
+<meta property="og:url" content="https://alchemist2014.github.io/problems/weighted-blocks.html">
+<meta name="author" content="Jamar Johnson">
+<meta name="citation_author" content="Jamar Johnson">
+<link rel="stylesheet" href="https://alchemist2014.github.io/assets/style.css">
+<link rel="alternate" type="application/atom+xml" title="Jamar Johnson: research updates" href="https://alchemist2014.github.io/feed.xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <a class="brand" href="https://alchemist2014.github.io/">Jamar Johnson</a>
+  <nav aria-label="Primary"><ul>
+<li><a href="https://alchemist2014.github.io/index.html">Home</a></li><li><a href="https://alchemist2014.github.io/biography.html">Biography</a></li><li><a href="https://alchemist2014.github.io/research-profiles.html">Profiles</a></li><li><a href="https://alchemist2014.github.io/research.html">Research</a></li><li><a href="https://alchemist2014.github.io/topics/index.html">Topics</a></li><li><a href="https://alchemist2014.github.io/publications.html">Publications</a></li><li><a href="https://alchemist2014.github.io/citations.html">Citations</a></li><li><a href="https://alchemist2014.github.io/research-impact.html">Impact</a></li><li><a href="https://alchemist2014.github.io/verification.html">Verification</a></li><li><a href="https://alchemist2014.github.io/software.html">Software</a></li><li><a href="https://alchemist2014.github.io/education.html">Education</a></li><li><a href="https://alchemist2014.github.io/updates.html">Updates</a></li><li><a href="https://alchemist2014.github.io/contact.html">Contact</a></li>
+  </ul></nav>
+</header>
+<main id="main">
+<p class="crumbs"><a href="https://alchemist2014.github.io/">Home</a> / Problems / Weighted blocks</p>
+<article class="prose">
+<h1>When nearly maximal weighted sumsets fill arithmetic progressions: the prefix and splice lemmas</h1>
+<p>Two Lean 4 files of the library (version 1.3.0) prove three lemmas from the paper's prefix recurrence and splice argument, both unconditional. They are steps in the proof of the classification, not a proof of the problem: the ratio criterion for bounded-progression approximations is the paper's written theorem, and the Lean files supply the finite recurrence and the divisibility obstruction on which the splice step rests.</p>
+
+<h2>The question in plain words</h2>
+<p>Fix an integer linear form in h variables with nonzero coefficients and use the same n-element set of integers in every position, counting inputs up to permutations among equal coefficients. When can the image approach the counting bound in cardinality and also be approximated by a bounded number of arithmetic progressions of a common step, up to vanishing relative symmetric difference?</p>
+<p>The source is <em>When nearly maximal weighted sumsets fill arithmetic progressions</em>, version 2 (Jamar Johnson, 2026, <a href="https://doi.org/10.5281/zenodo.25138893">10.5281/zenodo.25138893</a>; version 1 is <a href="https://doi.org/10.5281/zenodo.25138700">10.5281/zenodo.25138700</a>). For a prime number of nonzero coefficients, or when the ratios of their magnitudes generate a cyclic group, the paper's criterion is that after removal of a common factor the magnitudes are distinct powers of a common integer base and the exponents tile the integers by translations. Whenever such a bounded approximation exists in arity h, the multiplicative rank of the ratios is at most the number of prime factors of h counted with multiplicity. One-progression approximations are classified for every arity; the converse for the composite-arity rank condition remains open.</p>
+
+<h2>What is known and who proved it</h2>
+<p>The question is Problem 5 of P. Erdős, A. Sárközy and V. T. Sós, <em>On sum sets of Sidon sets, I</em>, J. Number Theory 47 (1994) 329-347, <a href="https://doi.org/10.1006/jnth.1994.1040">doi:10.1006/jnth.1994.1040</a>, which asks about blocks of sums of nearly Sidon sets. The multivariate form was studied by J. Rué and C. Spiegel, arXiv:1802.07597 (2018), and by S. Z. Kiss and C. Sándor, arXiv:2303.09878, J. Combin. Theory Ser. A (2025), <a href="https://doi.org/10.1016/j.jcta.2025.106007">doi:10.1016/j.jcta.2025.106007</a>. The classification of factorizations of the rectangular distribution goes back to T. Lewis, <em>The factorisation of the rectangular distribution</em>, J. Appl. Probab. 4 (1967) 529-542, with later work by D. W. Boyd, H. B. Mann, J.-P. Gabardo and C.-K. Lai, and J. Marchwicki and P. Miska. A block-count construction of Cinna Davis is cited in the paper, and the project's earlier paper <em>How many blocks can the sums of a nearly Sidon set form?</em> (Zenodo 10.5281/zenodo.24808802, version 2, 2026) precedes this one.</p>
+<p>Who proved what first: the criterion and the rank bound are Jamar Johnson's (paper version 2, 2026). No earlier proof of the same statements was found, and no other Lean formalization of them was found. The problem itself is Erdős, Sárközy and Sós's, and the one-progression and tiling ingredients are the classical factorization literature named above.</p>
+
+<h2>What these files prove</h2>
+<p>The library holds two Lean 4 files for this problem, in version 1.3.0 of <a href="https://github.com/alchemist2014/open-problem-lemmas">open-problem-lemmas</a> (89 checked files in 28 problem folders, Zenodo archive <a href="https://doi.org/10.5281/zenodo.25818720">10.5281/zenodo.25818720</a>, Apache-2.0). The Lean files were written by OpenAI Codex (GPT-6) under the project director's direction; correctness rests on the Lean kernel check. Both files report only the standard axioms propext, Classical.choice and Quot.sound.</p>
+<table>
+<tr><th>Theorem</th><th>What it says</th><th>Assumptions</th><th>Status</th></tr>
+<tr><td>Prefix.zero_return</td><td>Let E be a finite set of natural numbers with 0 and M in E and every element at most M, and let k satisfy the recurrence: for every integer t, the sum of k(t + e) over e in E is 1 if t &ge; 0 and 0 otherwise. Then there is a period P &gt; 0 with k(P + j) = 0 for every j &lt; M.</td><td>E finite with 0 in E, M in E and all e in E at most M; the recurrence sum over E of k(t + e) = 1 if 0 &le; t else 0 for all integers t.</td><td>Unconditional</td></tr>
+<tr><td>Splice.splice_divides</td><td>Let M and N be sums of translates of k and k' over a form with h terms, and suppose N equals M at every t &le; p and equals M(t - 1) for t &gt; p. Then h divides M(p): the mass of a duplicated entry at the splice point is a multiple of the arity.</td><td>M has finite support; M is the profile sum of k over e and N is the profile sum of k' over e'; N matches M for t &le; p and is M shifted by 1 for t &gt; p.</td><td>Unconditional</td></tr>
+<tr><td>Splice.no_unit_splice</td><td>With 2 &le; h, if a profile M that is a sum of translates of k has M(0) = 1, then no splice duplicating the entry at 0 can be a profile of the same arity: the splice divides h into 1, which is impossible.</td><td>2 &le; h; M has finite support; the two profile equations for k and k' with the same coefficient set e; N equals M for t &le; 0 and M(t - 1) for t &gt; 0; M(0) = 1.</td><td>Unconditional</td></tr>
+</table>
+<p>The assumptions are the standing hypotheses of the prefix and splice steps, not open problems. Prefix.zero_return assumes the recurrence and the placement of 0 and M in E; Prefix.lean also proves below_max, boolean_value, back and finite_direct_summand from the same hypotheses. Splice.splice_divides assumes finite support of M, the two profile equations, and the left/right matching of N to M; Splice.lean also proves the support and total-mass lemmas finite_shift, finite_terms, finite_kernel, total, finite_splice and duplicate_total that it uses. Splice.no_unit_splice assumes the same data together with 2 &le; h and M(0) = 1. All three table rows are unconditional, so the folder has no conditional theorem. A step is not a proof of the problem, and the classification is the paper's written proof.</p>
+
+<h2>What stays open</h2>
+<ul class="plain">
+<li>Sufficiency of the ratio condition for arbitrary higher-rank multiplicative groups.</li>
+<li>The converse for the composite-arity rank condition; the paper's criterion covers h prime or coefficient ratios generating a cyclic group.</li>
+</ul>
+
+<h2>How to check it</h2>
+<p>Lean 4.33.1 with Mathlib v4.33.1. From the repository root:</p>
+<pre>git clone https://github.com/alchemist2014/open-problem-lemmas
+cd open-problem-lemmas &amp;&amp; lake exe cache get
+lake env lean OpenProblemLemmas/weighted_blocks/Prefix.lean</pre>
+<p>The Splice file is checked by the same command with <code>OpenProblemLemmas/weighted_blocks/Splice.lean</code>. Import lines for the three theorems:</p>
+<p><code>import OpenProblemLemmas.weighted_blocks.Prefix</code><br>
+<code>import OpenProblemLemmas.weighted_blocks.Splice</code></p>
+<p>The published theorem name with its namespace is the one in INDEX.md.</p>
+
+<h2>How to cite</h2>
+<p>Jamar Johnson, <em>Open problem lemmas: checked Lean 4 lemmas</em>, version 1.3.0, Zenodo, 2026, DOI <a href="https://doi.org/10.5281/zenodo.25818720">10.5281/zenodo.25818720</a>, Apache-2.0. For a single result cite the declaration <code>Splice.no_unit_splice</code> in <code>OpenProblemLemmas/weighted_blocks/Splice.lean</code>, version 1.3.0, and keep the credit to OpenAI Codex (GPT-6), which wrote the file.</p>
+
+<h2>Related pages</h2>
+<p><a href="https://alchemist2014.github.io/problems/quasi-sidon-density.html">quasi-sidon-density</a>, <a href="https://alchemist2014.github.io/problems/fourier-gap.html">fourier-gap</a>, <a href="https://alchemist2014.github.io/problems/prime-rectangle-blocks.html">prime-rectangle-blocks</a>, <a href="https://alchemist2014.github.io/problems/deletion-counts.html">deletion-counts</a>, <a href="https://alchemist2014.github.io/problems/four-sum-exclusion.html">four-sum-exclusion</a>, <a href="https://alchemist2014.github.io/problems/erdos-827.html">erdos-827</a>, and the <a href="https://alchemist2014.github.io/lemmas.html">lemma library</a> page.</p>
+
+<h2>Source papers</h2>
+<ul class="plain">
+<li>Jamar Johnson, <em>When nearly maximal weighted sumsets fill arithmetic progressions</em>, version 2, 2026, <a href="https://doi.org/10.5281/zenodo.25138893">10.5281/zenodo.25138893</a> (version 1: <a href="https://doi.org/10.5281/zenodo.25138700">10.5281/zenodo.25138700</a>), <a href="https://alchemist2014.github.io/papers/when-nearly-maximal-weighted-sumsets-fill-arithmetic-progressions/">paper page</a>.</li>
+<li>P. Erdős, A. Sárközy and V. T. Sós, <em>On sum sets of Sidon sets, I</em>, J. Number Theory 47 (1994) 329-347, Problem 5, <a href="https://doi.org/10.1006/jnth.1994.1040">doi:10.1006/jnth.1994.1040</a>.</li>
+<li>J. Rué and C. Spiegel, arXiv:1802.07597 (2018), <a href="https://arxiv.org/abs/1802.07597">arXiv:1802.07597</a>.</li>
+<li>S. Z. Kiss and C. Sándor, <em>Unique representations of integers by linear forms</em>, arXiv:2303.09878, J. Combin. Theory Ser. A (2025), <a href="https://doi.org/10.1016/j.jcta.2025.106007">doi:10.1016/j.jcta.2025.106007</a>.</li>
+<li>T. Lewis, <em>The factorisation of the rectangular distribution</em>, J. Appl. Probab. 4 (1967) 529-542; H. B. Mann, <em>On linear relations between roots of unity</em>, Mathematika 12 (1965) 107-117; J. Marchwicki and P. Miska, <em>On Kakeya conditions for achievement sets</em>, Results Math. 76 (2021) 181.</li>
+<li>Own earlier paper: <em>How many blocks can the sums of a nearly Sidon set form?</em>, version 2, 2026, <a href="https://doi.org/10.5281/zenodo.24808802">10.5281/zenodo.24808802</a>.</li>
+<li>The files and their folder README: <a href="https://github.com/alchemist2014/open-problem-lemmas/tree/main/OpenProblemLemmas/weighted_blocks">weighted_blocks</a>.</li>
+</ul>
+</article>
+</main>
+<footer class="site">
+<p>Jamar Johnson, independent researcher. <a href="https://alchemist2014.github.io/privacy.html">Privacy</a> · <a href="https://alchemist2014.github.io/methodology.html">Methodology</a> · <a href="https://alchemist2014.github.io/transparency.html">AI contribution</a> · <a href="https://alchemist2014.github.io/media.html">Media</a> · <a href="https://alchemist2014.github.io/problems.html">Problems</a> · <a href="https://alchemist2014.github.io/mathematics.html">Mathematics</a> · <a href="https://alchemist2014.github.io/computational-mathematics.html">Computational mathematics</a> · <a href="https://alchemist2014.github.io/artificial-intelligence.html">Artificial intelligence</a> · <a href="https://alchemist2014.github.io/physics.html">Physics</a> · <a href="https://alchemist2014.github.io/major-programme-management.html">Program management</a></p>
+<p>Independent of any institution. No tracking, no cookies. Last updated 2026-12-31.</p>
+</footer>
+</body>
+</html>

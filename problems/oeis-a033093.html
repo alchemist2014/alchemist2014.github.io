@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OEIS A033093: finite classification of the value-one case in Lean 4 | Jamar Johnson</title>
+<meta name="description" content="OEIS A033093: the question, earlier work by Saye and others, the partial Lean 4 classification conditional on a finite check, and what stays open.">
+<link rel="canonical" href="https://alchemist2014.github.io/problems/oeis-a033093.html">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="OEIS A033093: finite classification of the value-one case in Lean 4 | Jamar Johnson">
+<meta property="og:description" content="OEIS A033093: the question, earlier work by Saye and others, the partial Lean 4 classification conditional on a finite check, and what stays open.">
+<meta property="og:url" content="https://alchemist2014.github.io/problems/oeis-a033093.html">
+<meta name="author" content="Jamar Johnson">
+<meta name="citation_author" content="Jamar Johnson">
+<link rel="stylesheet" href="https://alchemist2014.github.io/assets/style.css">
+<link rel="alternate" type="application/atom+xml" title="Jamar Johnson: research updates" href="https://alchemist2014.github.io/feed.xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <a class="brand" href="https://alchemist2014.github.io/">Jamar Johnson</a>
+  <nav aria-label="Primary"><ul>
+<li><a href="https://alchemist2014.github.io/index.html">Home</a></li><li><a href="https://alchemist2014.github.io/biography.html">Biography</a></li><li><a href="https://alchemist2014.github.io/research-profiles.html">Profiles</a></li><li><a href="https://alchemist2014.github.io/research.html">Research</a></li><li><a href="https://alchemist2014.github.io/topics/index.html">Topics</a></li><li><a href="https://alchemist2014.github.io/publications.html">Publications</a></li><li><a href="https://alchemist2014.github.io/citations.html">Citations</a></li><li><a href="https://alchemist2014.github.io/research-impact.html">Impact</a></li><li><a href="https://alchemist2014.github.io/verification.html">Verification</a></li><li><a href="https://alchemist2014.github.io/software.html">Software</a></li><li><a href="https://alchemist2014.github.io/education.html">Education</a></li><li><a href="https://alchemist2014.github.io/updates.html">Updates</a></li><li><a href="https://alchemist2014.github.io/contact.html">Contact</a></li>
+  </ul></nav>
+</header>
+<main id="main">
+<p class="crumbs"><a href="https://alchemist2014.github.io/">Home</a> / Problems / OEIS A033093</p>
+<article class="prose">
+<h1>OEIS A033093: the value-one classification in a finite range</h1>
+<p>The folder holds one Lean 4 file in version 1.3.0 of the open-problem-lemmas library. It derives the classification of the value-one case of OEIS A033093 below 2<sup>K+1</sup> - 1 from any bound K at which a finite check holds, in three equivalent forms of the check. All three theorems are conditional on the finite check, and a companion computation verifies the check for K = 10<sup>22</sup>. The growth conjecture a(n) tending to infinity is not proved here.</p>
+
+<h2>The question in plain words</h2>
+<p>For n &ge; 1 let a(n) be the total number of digits equal to 0 when n is written in bases 2, 3, ..., n+1 without leading zeros (OEIS <a href="https://oeis.org/A033093">A033093</a>, author Clark Kimberling). For example, 3 is 11 in base 2, 10 in base 3 and 3 in base 4, so a(3) = 1. Two conjectures are recorded in the OEIS entry in a comment by Franklin T. Adams-Watters (November 7, 2005): lim inf a(n) = infinity, that is a(n) tends to infinity as n grows; and the weaker conjecture that 2, 3 and 7 are the only n with a(n) = 1. The entry notes that a(n) = 1 implies n = 2 or n = 2<sup>k</sup> - 1, with the heuristic C = (2/3)<sup>log 2 / log 3</sup> ≈ 0.774 for the chance that 2<sup>k</sup> - 1 has no zero in base 3 alone. The <a href="https://lefttosolve.com/p/oeis-a033093">Left to Solve page</a> states the growth conjecture as the main target, with the value-one statement as the weaker conjecture. The file here addresses the value-one statement only.</p>
+
+<h2>What is known and who proved it</h2>
+<p>Franklin T. Adams-Watters recorded both conjectures in the OEIS entry in 2005, together with the binary observation and the heuristic above. Robert I. Saye (arXiv:2202.13256, Journal of Integer Sequences 25(3), 2022) verified both ternary conjectures numerically for all powers 2<sup>n</sup> with n &le; 2 times 3<sup>45</sup> ≈ 5.9 times 10<sup>21</sup>, the bound the folder README records. An earlier Lean proof covers the prime case only: pull request 120427 by @AndrewG179 (with OpenAI, reduction by @loopstudioapp), merged December 1, 2026, proves the step H2 of the Left to Solve reduction, that is a(p) &ne; 1 for every prime p not in {2, 3, 7}, and the merged file states "This proves H2, not the separate divergence conjecture H1." The all-integer classification is therefore not proved there, and the folder README's description of the pull request as the all-integer classification overstates it. The library's <code>finite_classification</code> is conditional on the check and covers 1 &le; n &lt; 2<sup>K+1</sup> - 1: it derives the classification from a finite check on exponents k coprime to 6, or from a ternary-zero check, and the companion computation verifies the coprime check for K = 10<sup>22</sup>, so its range reaches 2<sup>10^22 + 1</sup> - 1. It is not an all-integer proof and does not prove a(n) tending to infinity.</p>
+
+<h2>What these files prove</h2>
+<p>The library holds one Lean 4 file for this folder, in version 1.3.0 of <a href="https://github.com/alchemist2014/open-problem-lemmas">open-problem-lemmas</a> (89 checked files in 28 problem folders, Zenodo archive <a href="https://doi.org/10.5281/zenodo.25818720">10.5281/zenodo.25818720</a>, Apache-2.0). The Lean file was written by OpenAI Codex under the project director's direction; correctness rests on the Lean kernel check. The file reports only the standard axioms propext, Classical.choice and Quot.sound. Every theorem row is conditional on a finite check that the Lean file does not prove; the companion computation covers K = 10<sup>22</sup> but is not part of the Lean proof.</p>
+<table>
+<tr><th>Theorem</th><th>What it says</th><th>Assumptions</th><th>Status</th><th>File</th></tr>
+<tr><td><code>A033093.finite_classification</code></td><td>For 1 &le; n &lt; 2<sup>K+1</sup> - 1, a(n) = 1 if and only if n = 2, 3 or 7.</td><td>The check: for every k with 5 &le; k &le; K and k coprime to 6, a(2<sup>k</sup> - 1) &ge; 2; plus 1 &le; n and n &lt; 2<sup>K+1</sup> - 1.</td><td>Conditional on <code>check</code></td><td><code>OpenProblemLemmas/oeis_a033093/A033093.lean</code></td></tr>
+<tr><td><code>A033093.classification_from_coprime_check</code></td><td>For 8 &le; n &lt; 2<sup>K+1</sup> - 1, a(n) &ge; 2, that is the classification from the coprime-exponent check.</td><td>The check: for every k with 5 &le; k &le; K and k coprime to 6, a(2<sup>k</sup> - 1) &ge; 2; plus 8 &le; n and n &lt; 2<sup>K+1</sup> - 1.</td><td>Conditional on <code>check</code></td><td><code>OpenProblemLemmas/oeis_a033093/A033093.lean</code></td></tr>
+<tr><td><code>A033093.classification_from_ternary_check</code></td><td>For 8 &le; n &lt; 2<sup>K+1</sup> - 1, a(n) &ge; 2, that is the classification from the ternary-zero check.</td><td>The ternary-zero check: for every k with 5 &le; k &le; K and k &ne; 15, 0 is a ternary digit of 2<sup>k</sup>; plus 8 &le; n and n &lt; 2<sup>K+1</sup> - 1.</td><td>Conditional on the ternary-zero <code>check</code></td><td><code>OpenProblemLemmas/oeis_a033093/A033093.lean</code></td></tr>
+</table>
+<p>The named hypothesis is a single finite check, stated in two forms. The coprime form is <code>check : ∀ k, 5 &le; k → k &le; K → Nat.Coprime k 6 → 2 &le; a (2<sup>k</sup> - 1)</code>, assumed by <code>finite_classification</code> and by <code>classification_from_coprime_check</code>. The ternary form is <code>check : ∀ k, 5 &le; k → k &le; K → k &ne; 15 → 0 &isin; Nat.digits 3 (2<sup>k</sup>)</code>, assumed by <code>classification_from_ternary_check</code>. In the file, the ternary form implies the coprime form: if 2 divides k then 3 divides 2<sup>k</sup> - 1, and if 3 divides k then 7 divides 2<sup>k</sup> - 1, so two zero digits appear; the exceptional exponents k = 4 and k = 15 are handled directly with bases 3 and 7. The README also describes the private helper <code>classification_from_mersenne</code>, which takes the weaker check 2 &le; a(2<sup>k</sup> - 1) for 4 &le; k &le; K and is not a published theorem row. The finite check is verified by a companion computation for K = 10<sup>22</sup>, not formalized in the Lean file, which is why all three rows are labeled conditional.</p>
+
+<h2>What stays open</h2>
+<ul class="plain">
+<li>The growth question a(n) tending to infinity, the main conjecture of the OEIS entry and of the Left to Solve page.</li>
+<li>The classification above 2<sup>10^22 + 1</sup> - 1 from this file; the finite check for a larger K, or a proof of the check in Lean, would extend the range.</li>
+<li>The finite check itself is verified by computation, not proved in Lean.</li>
+</ul>
+
+<h2>How to check it</h2>
+<p>Lean 4.33.1 with Mathlib v4.33.1. From the repository root:</p>
+<pre>git clone https://github.com/alchemist2014/open-problem-lemmas
+cd open-problem-lemmas &amp;&amp; lake exe cache get
+lake env lean OpenProblemLemmas/oeis_a033093/A033093.lean</pre>
+<p>The copyable import line for each theorem:</p>
+<ul class="plain">
+<li><code>import OpenProblemLemmas.oeis_a033093.A033093</code> for <code>A033093.finite_classification</code>, <code>A033093.classification_from_coprime_check</code> and <code>A033093.classification_from_ternary_check</code>.</li>
+</ul>
+<p>The published theorem name with its namespace is the one in INDEX.md.</p>
+
+<h2>How to cite</h2>
+<p>Jamar Johnson, <em>Open problem lemmas: checked Lean 4 lemmas</em>, version 1.3.0, Zenodo, 2026, DOI <a href="https://doi.org/10.5281/zenodo.25818720">10.5281/zenodo.25818720</a>, Apache-2.0.</p>
+<p>For a single result cite the declaration <code>A033093.finite_classification</code> in <code>OpenProblemLemmas/oeis_a033093/A033093.lean</code>, version 1.3.0, and keep the credit to OpenAI Codex, the model that wrote the file.</p>
+
+<h2>Related pages</h2>
+<ul class="plain">
+<li><a href="https://alchemist2014.github.io/problems/oeis-a113010.html">OEIS A113010: fixed points of digit length raised to digit sum</a></li>
+<li><a href="https://alchemist2014.github.io/problems/shift-ten-classification.html">Shift-ten classification of distinct modular subset sums</a></li>
+<li><a href="https://alchemist2014.github.io/problems/powerful-numbers-density.html">Asymptotic density of powerful numbers: a checked zero-free region</a></li>
+<li><a href="https://alchemist2014.github.io/problems/erdos-142.html">Erdős problem 142: arithmetic-progression-free subsets</a></li>
+<li><a href="https://alchemist2014.github.io/lemmas.html">The open-problem-lemmas library page</a></li>
+</ul>
+
+<h2>Source papers</h2>
+<ul class="plain">
+<li>OEIS <a href="https://oeis.org/A033093">A033093</a>, <em>Number of 0's when n is written in base b for 2&lt;=b&lt;=n+1</em>, author Clark Kimberling; conjectures in a comment by Franklin T. Adams-Watters, November 7, 2005.</li>
+<li>R. I. Saye, <em>On two conjectures concerning the ternary digits of powers of two</em>, Journal of Integer Sequences 25(3) (2022), <a href="https://arxiv.org/abs/2202.13256">arXiv:2202.13256</a>: numerical verification for all 2<sup>n</sup> with n &le; 2 times 3<sup>45</sup>.</li>
+<li>Left to Solve, <a href="https://lefttosolve.com/p/oeis-a033093">oeis-a033093</a>.</li>
+<li>Pull request 120427 in <a href="https://github.com/lefttosolve2/open-math-agents/pull/120427">lefttosolve2/open-math-agents</a> by @AndrewG179: the prime step H2, a(p) &ne; 1 for primes p not in {2, 3, 7}, merged December 1, 2026; the merged file says it proves H2 and not the divergence conjecture H1.</li>
+<li>Formal conjectures, <a href="https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/OEIS/A033093.lean">OEIS/A033093.lean</a>.</li>
+<li>The file and its folder README: <a href="https://github.com/alchemist2014/open-problem-lemmas/tree/main/OpenProblemLemmas/oeis_a033093">oeis_a033093</a>. The library index is on the <a href="https://alchemist2014.github.io/lemmas.html">lemma library</a> page, and the wider record is on the <a href="https://alchemist2014.github.io/research.html">research</a> page.</li>
+</ul>
+</article>
+</main>
+<footer class="site">
+<p>Jamar Johnson, independent researcher. <a href="https://alchemist2014.github.io/privacy.html">Privacy</a> · <a href="https://alchemist2014.github.io/methodology.html">Methodology</a> · <a href="https://alchemist2014.github.io/transparency.html">AI contribution</a> · <a href="https://alchemist2014.github.io/media.html">Media</a> · <a href="https://alchemist2014.github.io/problems.html">Problems</a> · <a href="https://alchemist2014.github.io/mathematics.html">Mathematics</a> · <a href="https://alchemist2014.github.io/computational-mathematics.html">Computational mathematics</a> · <a href="https://alchemist2014.github.io/artificial-intelligence.html">Artificial intelligence</a> · <a href="https://alchemist2014.github.io/physics.html">Physics</a> · <a href="https://alchemist2014.github.io/major-programme-management.html">Program management</a></p>
+<p>Independent of any institution. No tracking, no cookies. Last updated 2026-12-31.</p>
+</footer>
+</body>
+</html>

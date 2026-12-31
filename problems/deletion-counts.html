@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Counting one-deletion obstructions for generalized Sidon sets: Lean 4 parts | Jamar Johnson</title>
+<meta name="description" content="Counting one-deletion obstructions for generalized Sidon sets: the question, the Lean 4 parts, and what stays open.">
+<link rel="canonical" href="https://alchemist2014.github.io/problems/deletion-counts.html">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Counting one-deletion obstructions for generalized Sidon sets: Lean 4 parts | Jamar Johnson">
+<meta property="og:description" content="Counting one-deletion obstructions for generalized Sidon sets: the question, the Lean 4 parts, and what stays open.">
+<meta property="og:url" content="https://alchemist2014.github.io/problems/deletion-counts.html">
+<meta name="author" content="Jamar Johnson">
+<meta name="citation_author" content="Jamar Johnson">
+<link rel="stylesheet" href="https://alchemist2014.github.io/assets/style.css">
+<link rel="alternate" type="application/atom+xml" title="Jamar Johnson: research updates" href="https://alchemist2014.github.io/feed.xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <a class="brand" href="https://alchemist2014.github.io/">Jamar Johnson</a>
+  <nav aria-label="Primary"><ul>
+<li><a href="https://alchemist2014.github.io/index.html">Home</a></li><li><a href="https://alchemist2014.github.io/biography.html">Biography</a></li><li><a href="https://alchemist2014.github.io/research-profiles.html">Profiles</a></li><li><a href="https://alchemist2014.github.io/research.html">Research</a></li><li><a href="https://alchemist2014.github.io/topics/index.html">Topics</a></li><li><a href="https://alchemist2014.github.io/publications.html">Publications</a></li><li><a href="https://alchemist2014.github.io/citations.html">Citations</a></li><li><a href="https://alchemist2014.github.io/research-impact.html">Impact</a></li><li><a href="https://alchemist2014.github.io/verification.html">Verification</a></li><li><a href="https://alchemist2014.github.io/software.html">Software</a></li><li><a href="https://alchemist2014.github.io/education.html">Education</a></li><li><a href="https://alchemist2014.github.io/updates.html">Updates</a></li><li><a href="https://alchemist2014.github.io/contact.html">Contact</a></li>
+  </ul></nav>
+</header>
+<main id="main">
+<p class="crumbs"><a href="https://alchemist2014.github.io/">Home</a> / Problems / Deletion counts</p>
+<article class="prose">
+<h1>Counting one-deletion obstructions for generalized Sidon sets</h1>
+<p>Six Lean 4 files of the library (version 1.3.0) hold the machine-checked parts of version 4 of the deletion-counts paper, and the library index names five theorems from this folder. They are Lean parts of a preprint: a missing-anchor count, a no-common-partner rule, an arithmetic-row exclusion, a four-sum extremal lemma and a global bound for three excessive sums. A step is not a proof of the general case.</p>
+
+<h2>The question in plain words</h2>
+<p>Let A be a finite set of integers and let s be a marked sum. Write fiber A s for the set of x in A with s - x in A, half A s for the part of that fiber with 2x &le; s, and starts A d for the set of x in A with x + d in A. A generalized Sidon condition bounds the number of representations of each sum. This paper counts the finite integer sets in which a marked sum exceeds its permitted number of representations and deleting one element cannot repair all sums.</p>
+<p>Version 4 proves that in such a failure with three excessive sums the three loops of the reflection graph can be joined using at most 2k + 3 edges, where k = |A \ fiber A s| is the number of marks without a partner. Consequently the sum of the absolute values of the three primitive noncentral labels is at most (4k + 7)^2/3. Exhaustive computer-assisted checks then exclude such failures for k = 6, 7 and 8 without a bound on the span of A, so the first remaining value is k = 9. Earlier versions give leading counts for each fixed k &ge; 4 of exterior marks and two structural rules: the difference cap cannot equal 2k + 1, and the three noncentral sums cannot form an arithmetic progression.</p>
+
+<h2>What is known and who proved it</h2>
+<p>The question is the project's own line of work. The classical reference the paper cites is A. Sárközy and V. T. Sós, <em>On additive representation functions</em>, in The Mathematics of Paul Erdős I (1997), 129-150, Problem 6.3. It also cites M. Beck, T. Bogart and T. Pham on enumerating Golomb rulers; T. Bogart and D. F. Cuéllar, <em>An Ehrhart theoretic approach to generalized Golomb rulers</em>, Contributions to Discrete Mathematics 20 (2025), no. 2, 481-496; and Y. Mao on Steiner distance. Recent g-Golomb ruler work includes A. Gupta and K. O'Bryant, <em>Optimal diameters of high multiplicity g-Golomb rulers</em>, arXiv:2605.14229 (2026). The companion preprint <em>When one deletion fails for generalized Sidon sets</em> is the parent theorem of this series.</p>
+<p>The tree bound, the two structural rules and the exclusions for k = 6, 7, 8 are this project's own results: the source is version 4 of the preprint (Zenodo 10.5281/zenodo.25135602; version 3, Zenodo 10.5281/zenodo.25135083; parent theorem, Zenodo 10.5281/zenodo.25132459). The folder README records that the Lean parts are not submitted to Left to Solve. A web search on 31 December 2026 found no earlier statement of the tree bound by another author.</p>
+
+<h2>What these files prove</h2>
+<p>The library is version 1.3.0 of <a href="https://github.com/alchemist2014/open-problem-lemmas">open-problem-lemmas</a> (89 checked Lean 4 files in 28 problem folders, Zenodo archive <a href="https://doi.org/10.5281/zenodo.25818720">10.5281/zenodo.25818720</a>, Apache-2.0). The Lean files in this folder were written by OpenAI Codex (GPT-6) under the project director's direction; correctness rests on the Lean kernel check. Every file reports only the standard axioms propext, Classical.choice and Quot.sound.</p>
+<table>
+<tr><th>Theorem</th><th>What it says</th><th>Assumptions</th><th>Status</th><th>File</th></tr>
+<tr><td><code>DeletionCounts.omitted</code></td><td>|A \ (fiber A p &cup; fiber A q)| &le; 1: all but at most one point of A lie in the union of the two excessive fibers.</td><td>|starts A d| &le; b for every d &gt; 0; b + |A \ fiber A s| = 2g + 1; |half A s| = g + 1; s &lt; p &lt; q; g &lt; |half A p| and g &lt; |half A q|</td><td>Unconditional</td><td>DeletionCounts.lean</td></tr>
+<tr><td><code>DeletionCounts.extremum</code></td><td>Some x in C lies in A \ (fiber A p &cup; fiber A q), an extremal point of the four-sum closure.</td><td>u - y in A for every y in A \ fiber A s; s &lt; p; u &lt; p; p &lt; q; C &sube; A; C nonempty; C closed under t - x for t in {s, u, p, q} and t - x in A</td><td>Unconditional</td><td>DeletionCounts.lean</td></tr>
+<tr><td><code>NoCommon.no_common_omission</code></td><td>The odd single-omission case with even steps gives False.</td><td>n, q odd; c, d even and positive; 0 &lt; q; c &ne; 2q; 0, n in A; A inside [0, n]; n + q - c not in A; the degree, exterior, cover, translate and gap hypotheses</td><td>Unconditional</td><td>NoCommon.lean</td></tr>
+<tr><td><code>ArithmeticRows.ap_impossible</code></td><td>Arithmetic rows cannot occur in the odd case with even step: False.</td><td>n, q odd; c even and positive; 0 &lt; q &lt; n; 0, n, n + q - c in A; A nonnegative; the size, use, mid, outer, trans and gap hypotheses</td><td>Unconditional</td><td>ArithmeticRows.lean</td></tr>
+<tr><td><code>OddClosure.global_bound</code></td><td>The three missing sets plus four copies of A \ fiber A s fit inside A.</td><td>|starts A d| &le; b for every d &gt; 0; b + |A \ fiber A s| = 2g + 1; p, q, r distinct and all different from s; g &lt; |half A p|, |half A q|, |half A r|</td><td>Unconditional</td><td>Odd.lean</td></tr>
+</table>
+<p>The hypotheses are named one by one in the files: cap, bound, excess, sp, pq, bp and bq in DeletionCounts.omitted; mate, sp, up, pq, sub, hne and closed in DeletionCounts.extremum; the parity hypotheses hn, hq, hc, hd with degree, exterior, cover, translate, gapC, gapD and gapCD in NoCommon.no_common_omission; the parity hypotheses with size, use, mid, outer, trans and gap in ArithmeticRows.ap_impossible; and cap, bound, the distinctness hypotheses, bp, bq and br in OddClosure.global_bound. All five theorems are unconditional: none of the hypotheses is an open problem.</p>
+
+<h2>What stays open</h2>
+<ul class="plain">
+<li>Existence with three other excessive sums for k &ge; 9; the paper states the remaining case. This is the open item the folder README records.</li>
+<li>The general case and the extraction problem remain open in the work as stated in the paper abstract.</li>
+<li>The tree bound has a written proof and the finite exclusions use exhaustive programs; the Lean declarations cover the five theorems in the table.</li>
+</ul>
+
+<h2>How to check it</h2>
+<p>Lean 4.33.1 with Mathlib v4.33.1. From a clean directory:</p>
+<pre>git clone https://github.com/alchemist2014/open-problem-lemmas
+cd open-problem-lemmas &amp;&amp; lake exe cache get
+lake env lean OpenProblemLemmas/deletion_counts/Odd.lean</pre>
+<p>The copyable import line of each theorem is <code>import OpenProblemLemmas.deletion_counts.DeletionCounts</code> for DeletionCounts.omitted and DeletionCounts.extremum, <code>import OpenProblemLemmas.deletion_counts.NoCommon</code>, <code>import OpenProblemLemmas.deletion_counts.ArithmeticRows</code>, and <code>import OpenProblemLemmas.deletion_counts.Odd</code> for OddClosure.global_bound. The published theorem name with its namespace is the one in INDEX.md: DeletionCounts.omitted, DeletionCounts.extremum, NoCommon.no_common_omission, ArithmeticRows.ap_impossible and OddClosure.global_bound. Some helper names repeat across the modules (Closure, DeletionCounts, Odd); import them separately.</p>
+
+<h2>How to cite</h2>
+<p>Jamar Johnson, <em>Open problem lemmas: checked Lean 4 lemmas</em>, version 1.3.0, Zenodo, 2026, DOI <a href="https://doi.org/10.5281/zenodo.25818720">10.5281/zenodo.25818720</a>, Apache-2.0. For a single result cite the declaration <code>DeletionCounts.omitted</code> (or the one you use) in <code>OpenProblemLemmas/deletion_counts/DeletionCounts.lean</code>, version 1.3.0, and keep the credit to the model that wrote the file, OpenAI Codex (GPT-6).</p>
+
+<h2>Related pages</h2>
+<ul class="plain">
+<li><a href="https://alchemist2014.github.io/problems/shift-ten-classification.html">Distinct subset sums modulo 2^n + 10</a>, the subset-sum page of the library.</li>
+<li><a href="https://alchemist2014.github.io/problems/erdos-142.html">Erdős problem 142</a>, on the largest k-AP-free subset of an interval.</li>
+<li><a href="https://alchemist2014.github.io/problems/prime-rectangle-blocks.html">Bounded unions of progressions and prime dilates</a>, the other sumsets page.</li>
+<li><a href="https://alchemist2014.github.io/problems/grid-step-densities.html">Grid step densities for sums of dilates of one probability law</a>.</li>
+<li>The lemma library index: <a href="https://alchemist2014.github.io/lemmas.html">https://alchemist2014.github.io/lemmas.html</a>.</li>
+</ul>
+
+<h2>Source papers</h2>
+<ul class="plain">
+<li>J. Johnson, <em>Counting one-deletion obstructions for generalized Sidon sets</em>, version 4, Zenodo, 2026, DOI <a href="https://doi.org/10.5281/zenodo.25135602">10.5281/zenodo.25135602</a>; version 3, DOI <a href="https://doi.org/10.5281/zenodo.25135083">10.5281/zenodo.25135083</a>; parent theorem, DOI <a href="https://doi.org/10.5281/zenodo.25132459">10.5281/zenodo.25132459</a>; paper page <a href="https://alchemist2014.github.io/papers/counting-one-deletion-obstructions-for-generalized-sidon-sets/">alchemist2014.github.io/papers/counting-one-deletion-obstructions-for-generalized-sidon-sets/</a>. Preprint, not peer reviewed.</li>
+<li>A. Sárközy and V. T. Sós, <em>On additive representation functions</em>, in The Mathematics of Paul Erdős I (1997), 129-150, Problem 6.3; A. Gupta and K. O'Bryant, <a href="https://arxiv.org/abs/2605.14229">arXiv:2605.14229</a>.</li>
+<li>T. Bogart and D. F. Cuéllar, <em>An Ehrhart theoretic approach to generalized Golomb rulers</em>, Contributions to Discrete Mathematics 20 (2025), no. 2, 481-496; M. Beck, T. Bogart and T. Pham, <em>Enumeration of Golomb rulers and acyclic orientations of mixed graphs</em>.</li>
+<li>The six files and their folder README: <a href="https://github.com/alchemist2014/open-problem-lemmas/tree/main/OpenProblemLemmas/deletion_counts">deletion_counts</a>. The library index is on the <a href="https://alchemist2014.github.io/lemmas.html">lemma library</a> page.</li>
+</ul>
+</article>
+</main>
+<footer class="site">
+<p>Jamar Johnson, independent researcher. <a href="https://alchemist2014.github.io/privacy.html">Privacy</a> · <a href="https://alchemist2014.github.io/methodology.html">Methodology</a> · <a href="https://alchemist2014.github.io/transparency.html">AI contribution</a> · <a href="https://alchemist2014.github.io/media.html">Media</a> · <a href="https://alchemist2014.github.io/problems.html">Problems</a> · <a href="https://alchemist2014.github.io/mathematics.html">Mathematics</a> · <a href="https://alchemist2014.github.io/computational-mathematics.html">Computational mathematics</a> · <a href="https://alchemist2014.github.io/artificial-intelligence.html">Artificial intelligence</a> · <a href="https://alchemist2014.github.io/physics.html">Physics</a> · <a href="https://alchemist2014.github.io/major-programme-management.html">Program management</a></p>
+<p>Independent of any institution. No tracking, no cookies. Last updated 2026-12-31.</p>
+</footer>
+</body>
+</html>

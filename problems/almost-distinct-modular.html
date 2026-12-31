@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Almost distinct modular subset sums: carry lemmas in Lean 4 | Jamar Johnson</title>
+<meta name="description" content="Almost distinct modular subset sums: the question of Cambie, Gao, Kim and Liu, the four carry lemmas checked in Lean 4, and what stays open.">
+<link rel="canonical" href="https://alchemist2014.github.io/problems/almost-distinct-modular.html">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Almost distinct modular subset sums: carry lemmas in Lean 4 | Jamar Johnson">
+<meta property="og:description" content="Almost distinct modular subset sums: the question of Cambie, Gao, Kim and Liu, the four carry lemmas checked in Lean 4, and what stays open.">
+<meta property="og:url" content="https://alchemist2014.github.io/problems/almost-distinct-modular.html">
+<meta name="author" content="Jamar Johnson">
+<meta name="citation_author" content="Jamar Johnson">
+<link rel="stylesheet" href="https://alchemist2014.github.io/assets/style.css">
+<link rel="alternate" type="application/atom+xml" title="Jamar Johnson: research updates" href="https://alchemist2014.github.io/feed.xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <a class="brand" href="https://alchemist2014.github.io/">Jamar Johnson</a>
+  <nav aria-label="Primary"><ul>
+<li><a href="https://alchemist2014.github.io/index.html">Home</a></li><li><a href="https://alchemist2014.github.io/biography.html">Biography</a></li><li><a href="https://alchemist2014.github.io/research-profiles.html">Profiles</a></li><li><a href="https://alchemist2014.github.io/research.html">Research</a></li><li><a href="https://alchemist2014.github.io/topics/index.html">Topics</a></li><li><a href="https://alchemist2014.github.io/publications.html">Publications</a></li><li><a href="https://alchemist2014.github.io/citations.html">Citations</a></li><li><a href="https://alchemist2014.github.io/research-impact.html">Impact</a></li><li><a href="https://alchemist2014.github.io/verification.html">Verification</a></li><li><a href="https://alchemist2014.github.io/software.html">Software</a></li><li><a href="https://alchemist2014.github.io/education.html">Education</a></li><li><a href="https://alchemist2014.github.io/updates.html">Updates</a></li><li><a href="https://alchemist2014.github.io/contact.html">Contact</a></li>
+  </ul></nav>
+</header>
+<main id="main">
+<p class="crumbs"><a href="https://alchemist2014.github.io/">Home</a> / Problems / Almost distinct modular</p>
+<article class="prose">
+<h1>Almost distinct modular subset sums: carry lemmas</h1>
+<p>One Lean 4 file of the library (version 1.3.0) holds four carry lemmas for the almost-distinct modular subset-sum question of Cambie, Gao, Kim and Liu. All four are unconditional. They are the carry part of the project's own preprint, not an answer to the question: the asymptotic order and the exact minimum at shift three are written proofs. A step is not a proof of the problem.</p>
+
+<h2>The question in plain words</h2>
+<p>Let A be an n-element set of integers and let N = 2^n + t. Take the 2^n subset sums of A, the empty sum included, and reduce them modulo N. For a fixed exponent &alpha; &gt; 0, call A almost distinct modulo N at accuracy &alpha; if at least (1 - n^{-&alpha;}) 2^n of those subset sums are pairwise distinct residues. How small can the largest element of A be?</p>
+<p>The exactly-distinct case is the modular form of the Erdős distinct subset sums problem. S. Cambie, J. Gao, Y. Kim and H. Liu proved that for t &ge; 0 and n large, every n-element set with distinct subset sums modulo 2^n + t satisfies max A &ge; (1/3 - o(1)) N, and that the constant 1/3 cannot be improved. They also describe the sumset-distinct sets for small t, and they ask the almost-distinct question in the concluding remarks of the preprint, Section 7. The project's preprint answers it: for each fixed exponent &alpha; &gt; 0 and each fixed integer t, the optimal order of the largest element at modulus N = 2^n + t is N sqrt(log n / n), with a bounded but undetermined leading constant.</p>
+
+<h2>What is known and who proved it</h2>
+<p>The source paper is S. Cambie, J. Gao, Y. Kim and H. Liu, <em>The Erdős distinct subset sums problem in a modular setting</em>, <a href="https://arxiv.org/abs/2308.03748">arXiv:2308.03748</a> (7 August 2023), published in Acta Arithmetica 217 (2025), no. 4, 295-307, DOI <a href="https://doi.org/10.4064/aa231107-13-9">10.4064/aa231107-13-9</a>. Theorem 1.2 is the lower bound (1/3 - o(1)) N, sharp in the constant. The paper sits in the classical distinct subset sums literature: Q. Dubroff, J. Fox and M. W. Xu, <em>A note on the Erdős distinct subset sums problem</em>, <a href="https://arxiv.org/abs/2006.12988">arXiv:2006.12988</a> (2020), give the order 2^n / sqrt(n) for the integer problem, and S. Costa, M. Dalai and S. Della Fiore, <em>Variations on the Erdős distinct-sums problem</em>, study nearby variants.</p>
+<p>The almost-distinct answer and these lemmas are the project's own. The preprint is <em>How small can the largest coin be when almost all modular subset sums are distinct?</em>, Zenodo <a href="https://doi.org/10.5281/zenodo.25125560">10.5281/zenodo.25125560</a>, version 2.1.0, 12 December 2026; it states that OpenAI Codex developed the proofs and the code under the author's direction, and that the work has not been peer reviewed. Version 2 corrects a background statement of version 1: the classical distinct subset sums conjecture for integers, Erdős problem 1, is not open, because the FrontierMath Erdős benchmark reports a Lean-checked disproof. A web search on 31 December 2026 found no earlier statement of the four carry lemmas by another author and no other Lean formalization of them.</p>
+
+<h2>What these files prove</h2>
+<p>The library is version 1.3.0 of <a href="https://github.com/alchemist2014/open-problem-lemmas">open-problem-lemmas</a> (89 checked Lean 4 files in 28 problem folders, Zenodo archive <a href="https://doi.org/10.5281/zenodo.25818720">10.5281/zenodo.25818720</a>, Apache-2.0). The file in this folder was written by OpenAI Codex (GPT-6) under the project director's direction; correctness rests on the Lean kernel check. The file reports only the standard axioms propext, Classical.choice and Quot.sound.</p>
+<table>
+<tr><th>Theorem</th><th>What it says</th><th>Assumptions</th><th>Status</th><th>File</th></tr>
+<tr><td><code>ModularSubset.fiberLossIdentities</code></td><td>Fiber loss identities for positive fiber sizes on a finite set s: the total mass equals |s| plus the excess sum &Sigma; (m y - 1), and also equals the number of fibers of size 1 plus the mass of the fibers larger than 1; the excess sum lies between the mass of the large fibers and twice that mass.</td><td>m y &gt; 0 for every y in s</td><td>Unconditional</td><td>CarryLemmas.lean</td></tr>
+<tr><td><code>ModularSubset.finiteMapLoss</code></td><td>Loss bound for a finite map on words: with support the image of a finite set of words under f and unique the number of images of fiber size 1, the number of lost singleton images is at most twice the number of lost images.</td><td>none</td><td>Unconditional</td><td>CarryLemmas.lean</td></tr>
+<tr><td><code>ModularSubset.carryTelescope</code></td><td>If 2 c(i+1) = c(i) + a(i) - b(i) for every index i, then 2^k c(k) + &Sigma;<sub>i&lt;k</sub> 2^i b(i) = c(0) + &Sigma;<sub>i&lt;k</sub> 2^i a(i) for every k.</td><td>the recurrence 2 c(i+1) = c(i) + a(i) - b(i) for all i</td><td>Unconditional</td><td>CarryLemmas.lean</td></tr>
+<tr><td><code>ModularSubset.clearedCarry</code></td><td>If uy - ux = z (P + t) + ex - ey, c = z t + ex - ey, uy - ux = c and ex = ey, with P &ne; 0, then z = 0, c = 0 and ux = uy: equal upper edits and a cleared low carry force a zero wrap and equal endpoints.</td><td>P &ne; 0 and the four displayed identities</td><td>Unconditional</td><td>CarryLemmas.lean</td></tr>
+</table>
+<p>The hypotheses are named one by one in the file: positive in fiberLossIdentities, which asks that every mass on the support be a positive natural number; no hypothesis in finiteMapLoss; step in carryTelescope, the doubling recurrence; and hP, wrap, start, clear and edits in clearedCarry. All four theorems are unconditional, and none of the hypotheses is an open problem. The file carries no namespace-level hypothesis shared by the four statements.</p>
+
+<h2>What stays open</h2>
+<ul class="plain">
+<li>The sharp asymptotic: the preprint bounds the leading constant of the order N sqrt(log n / n) but leaves its value undetermined.</li>
+<li>The remaining modular question of the preprint, and the exact minimum 3 &times; 2^(n-3) + 1 at shift three, which is a written proof.</li>
+<li>The probabilistic lifetime estimate, the Fourier converse and the asymptotic radius argument keep written proofs; the Lean 4 supplement of preprint version 2.1 is a separate set of files from the four lemmas published in this folder.</li>
+</ul>
+
+<h2>How to check it</h2>
+<p>Lean 4.33.1 with Mathlib v4.33.1. From a clean directory:</p>
+<pre>git clone https://github.com/alchemist2014/open-problem-lemmas
+cd open-problem-lemmas &amp;&amp; lake exe cache get
+lake env lean OpenProblemLemmas/almost_distinct_modular/CarryLemmas.lean</pre>
+<p>The copyable import line for all four theorems is <code>import OpenProblemLemmas.almost_distinct_modular.CarryLemmas</code>. The published theorem names with their namespace are the ones listed in INDEX.md.</p>
+
+<h2>How to cite</h2>
+<p>Jamar Johnson, <em>Open problem lemmas: checked Lean 4 lemmas</em>, version 1.3.0, Zenodo, 2026, DOI <a href="https://doi.org/10.5281/zenodo.25818720">10.5281/zenodo.25818720</a>, Apache-2.0.</p>
+<p>For a single result cite the declaration <code>ModularSubset.carryTelescope</code> (or the one you use) in <code>OpenProblemLemmas/almost_distinct_modular/CarryLemmas.lean</code>, version 1.3.0, and keep the credit to the model that wrote the file, OpenAI Codex (GPT-6).</p>
+
+<h2>Related pages</h2>
+<ul class="plain">
+<li><a href="https://alchemist2014.github.io/problems/last-marked-power.html">A sharp parity threshold for projected powers in distinct modular subset sums</a> and <a href="https://alchemist2014.github.io/problems/shift-ten-classification.html">Distinct subset sums modulo 2^n + 10</a>, the other modular subset-sum pages.</li>
+<li><a href="https://alchemist2014.github.io/problems/quasi-sidon-density.html">Quasi-Sidon density</a> and <a href="https://alchemist2014.github.io/problems/bounded-digit-singleton-sums.html">Unique pair sums in bounded sumsets of smooth numbers</a>, the other Sidon and representation-function pages.</li>
+<li><a href="https://alchemist2014.github.io/problems/fourier-gap.html">A Fourier gap bound for the block count of nearly maximal sumsets</a>, the Fourier page.</li>
+<li>The lemma library index: <a href="https://alchemist2014.github.io/lemmas.html">https://alchemist2014.github.io/lemmas.html</a>.</li>
+</ul>
+
+<h2>Source papers</h2>
+<ul class="plain">
+<li>S. Cambie, J. Gao, Y. Kim and H. Liu, <em>The Erdős distinct subset sums problem in a modular setting</em>, Acta Arithmetica 217 (2025), no. 4, 295-307, DOI <a href="https://doi.org/10.4064/aa231107-13-9">10.4064/aa231107-13-9</a>, <a href="https://arxiv.org/abs/2308.03748">arXiv:2308.03748</a>. Theorem 1.2 is the 1/3 bound; Section 7 of the arXiv version asks the almost-distinct question.</li>
+<li>Jamar Johnson, <em>How small can the largest coin be when almost all modular subset sums are distinct?</em>, preprint, Zenodo, DOI <a href="https://doi.org/10.5281/zenodo.25125560">10.5281/zenodo.25125560</a>, version 2.1.0, 12 December 2026, <a href="https://alchemist2014.github.io/papers/how-small-can-the-largest-coin-be-when-almost/">paper page</a>. Not peer reviewed.</li>
+<li>Q. Dubroff, J. Fox and M. W. Xu, <em>A note on the Erdős distinct subset sums problem</em>, <a href="https://arxiv.org/abs/2006.12988">arXiv:2006.12988</a> (2020).</li>
+<li>The file and its folder README: <a href="https://github.com/alchemist2014/open-problem-lemmas/tree/main/OpenProblemLemmas/almost_distinct_modular">almost_distinct_modular</a>. The library index is on the <a href="https://alchemist2014.github.io/lemmas.html">lemma library</a> page, and the wider record is on the <a href="https://alchemist2014.github.io/research.html">research</a> page.</li>
+</ul>
+</article>
+</main>
+<footer class="site">
+<p>Jamar Johnson, independent researcher. <a href="https://alchemist2014.github.io/privacy.html">Privacy</a> · <a href="https://alchemist2014.github.io/methodology.html">Methodology</a> · <a href="https://alchemist2014.github.io/transparency.html">AI contribution</a> · <a href="https://alchemist2014.github.io/media.html">Media</a> · <a href="https://alchemist2014.github.io/problems.html">Problems</a> · <a href="https://alchemist2014.github.io/mathematics.html">Mathematics</a> · <a href="https://alchemist2014.github.io/computational-mathematics.html">Computational mathematics</a> · <a href="https://alchemist2014.github.io/artificial-intelligence.html">Artificial intelligence</a> · <a href="https://alchemist2014.github.io/physics.html">Physics</a> · <a href="https://alchemist2014.github.io/major-programme-management.html">Program management</a></p>
+<p>Independent of any institution. No tracking, no cookies. Last updated 2026-12-31.</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Erdos problem 142: diagonal values of maxCard and a failed reversed bound in Lean 4 | Jamar Johnson</title>
+<meta name="description" content="Erdos problem 142: the question, what is known, the three Lean 4 partial results on maxCard on the diagonal and the reversed inequality, and what stays open.">
+<link rel="canonical" href="https://alchemist2014.github.io/problems/erdos-142.html">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Erdos problem 142: diagonal values of maxCard and a failed reversed bound in Lean 4 | Jamar Johnson">
+<meta property="og:description" content="Erdos problem 142: the question, what is known, the three Lean 4 partial results on maxCard on the diagonal and the reversed inequality, and what stays open.">
+<meta property="og:url" content="https://alchemist2014.github.io/problems/erdos-142.html">
+<meta name="author" content="Jamar Johnson">
+<meta name="citation_author" content="Jamar Johnson">
+<link rel="stylesheet" href="https://alchemist2014.github.io/assets/style.css">
+<link rel="alternate" type="application/atom+xml" title="Jamar Johnson: research updates" href="https://alchemist2014.github.io/feed.xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <a class="brand" href="https://alchemist2014.github.io/">Jamar Johnson</a>
+  <nav aria-label="Primary"><ul>
+<li><a href="https://alchemist2014.github.io/index.html">Home</a></li><li><a href="https://alchemist2014.github.io/biography.html">Biography</a></li><li><a href="https://alchemist2014.github.io/research-profiles.html">Profiles</a></li><li><a href="https://alchemist2014.github.io/research.html">Research</a></li><li><a href="https://alchemist2014.github.io/topics/index.html">Topics</a></li><li><a href="https://alchemist2014.github.io/publications.html">Publications</a></li><li><a href="https://alchemist2014.github.io/citations.html">Citations</a></li><li><a href="https://alchemist2014.github.io/research-impact.html">Impact</a></li><li><a href="https://alchemist2014.github.io/verification.html">Verification</a></li><li><a href="https://alchemist2014.github.io/software.html">Software</a></li><li><a href="https://alchemist2014.github.io/education.html">Education</a></li><li><a href="https://alchemist2014.github.io/updates.html">Updates</a></li><li><a href="https://alchemist2014.github.io/contact.html">Contact</a></li>
+  </ul></nav>
+</header>
+<main id="main">
+<p class="crumbs"><a href="https://alchemist2014.github.io/">Home</a> / Problems / Erdos 142</p>
+<article class="prose">
+<h1>Erdős problem 142: diagonal values of r_k(N) and a failed reversed bound</h1>
+<p>One Lean 4 file with three theorems, all unconditional, about the function r_k(N) of Erdős problem 142: two values on the diagonal and the refutation of an inequality that runs the wrong way. They are small steps toward the problem and they are called steps here. A step is not a proof of the problem.</p>
+
+<h2>The question in plain words</h2>
+<p>Let r_k(N) be the largest size of a subset of {1, ..., N} that contains no non-trivial k-term arithmetic progression, meaning one with nonzero common difference. Erdős asked for an asymptotic formula for r_k(N), and elsewhere for its order of magnitude, and he asked whether r_k(n)/r_{k+1}(n) tends to 0 for any k &ge; 3. A (k+1)-term progression contains a k-term progression, so a set free of k-term progressions is free of (k+1)-term progressions, and r_k(N) &le; r_{k+1}(N). The function increases in k, and the reversed inequality r_k(N) &le; r_3(N), asserted for all k &ge; 4 in two reduction steps published on Left to Solve, is false.</p>
+<p>The problem is stated on <a href="https://www.erdosproblems.com/142">erdosproblems.com/142</a> and as <a href="https://lefttosolve.com/p/Erdos142.erdos_142">Erdos142.erdos_142</a> on Left to Solve.</p>
+
+<h2>What is known and who proved it</h2>
+<p>Erdős posed the problem and offered $1000 for it in [Er97c] and $10000 in [Er81], writing that it is probably enormously difficult. The asymptotic formula for r_k(N) is open: the erdosproblems page states that it is still far out of reach, even for k = 3, and that the order of magnitude was asked for in [Er80] and is open as well. The formal-conjectures file for problem 142 cites OpenAI, <em>Quasipolynomial Bounds for Arithmetic Progressions</em> (2026), for the bound r_k(N) &le; C N exp(-c (log log N)^(1+eta)) and marks the weaker variant r_k(N) = o(N/log N) as solved there; the asymptotic formula itself is open.</p>
+<p>The Left to Solve page records that Lean accepted a proof of a formal version of this problem: a merged Lean proof by @richardsondx (PR 14031, merged 2026-11-28) of a formal version that turned out not to say what the problem says, because its answer function f_k encodes r_k(N) (the PR itself discloses floor(f_k(N)) = r_k(N)). The asymptotic formula for r_k(N) is open, and the problem itself is not solved there. Two public reviews of the reduction, issue 106755 by @jswiergo and issue 90409 by @trnorga, both of 2026-11-29 in the lefttosolve2/open-math-agents repository, identified the faulty step. The hypothesis H2 read "for all k &ge; 4 and all N, r_k(N) &le; r_3(N)", and the inequality goes the wrong way. Issue 106755 gives the smallest counterexample: at k = 4 and N = 3 the set {1, 2, 3} has only three elements and so no 4-term progression, giving r_4(3) = 3, while {1, 2, 3} is itself a 3-term progression, giving r_3(3) = 2. Issue 90409 gives a second counterexample at k = 4 and N = 6, with r_3(6) = 4 and r_4(6) = 5.</p>
+<p>This folder's file states the refutation as a kernel-checked theorem and adds the two diagonal values. A separate Zenodo note, record 23630881 (Hussam Gad-Allah, 25 October 2026, "Computational Construction and Deterministic Certificate for Erdos Problem #142 (4-AP Free Sets)"), gives an explicit 35-element subset of [1, 100] with no 4-term progression together with a verification script. It is a computational witness for a lower bound on r_4(100), not a Lean development, and it does not overlap the three theorems below.</p>
+
+<h2>What these files prove</h2>
+<p>The library holds one Lean 4 file for this problem, in version 1.3.0 of <a href="https://github.com/alchemist2014/open-problem-lemmas">open-problem-lemmas</a> (89 checked files in 28 problem folders, Zenodo archive <a href="https://doi.org/10.5281/zenodo.25818720">10.5281/zenodo.25818720</a>, Apache-2.0). The file was written by OpenAI Codex under the project director's direction; correctness rests on the Lean kernel check. It reports only the standard axioms propext, Classical.choice and Quot.sound.</p>
+<table>
+<tr><th>Theorem</th><th>What it says</th><th>Assumptions</th><th>Status</th><th>File</th></tr>
+<tr><td><code>Erdos142Diagonal.above_diagonal</code></td><td>For the largest k-AP-free subset of {1, ..., n}: maxCard k n = n when n &lt; k.</td><td>n &lt; k</td><td>Unconditional</td><td>Erdos142Diagonal.lean</td></tr>
+<tr><td><code>Erdos142Diagonal.on_diagonal</code></td><td>On the diagonal, maxCard n n = n - 1 for n &ge; 2.</td><td>n &ge; 2</td><td>Unconditional</td><td>Erdos142Diagonal.lean</td></tr>
+<tr><td><code>Erdos142Diagonal.reversed_bound_fails</code></td><td>The reversed inequality maxCard k N &le; maxCard 3 N for all k &ge; 4 fails.</td><td>none</td><td>Unconditional</td><td>Erdos142Diagonal.lean</td></tr>
+</table>
+<p>None of the three theorems is conditional; the hypotheses are arithmetic side conditions, and the folder README names them one by one. above_diagonal assumes n &lt; k, because no subset of {1, ..., n} can then contain a k-term progression. on_diagonal assumes n &ge; 2, since for n = 1 the interval {1} is a 1-term progression. reversed_bound_fails assumes nothing: the proof instantiates k = 4 and N = 3 and uses above_diagonal for maxCard 4 3 = 3 and on_diagonal for maxCard 3 3 = 2. The file also declares reversed_bound_fails_R20, the same refutation with the quantifiers in the order of the R20 reduction (k first, then N), and it copies the arithmetic progression definitions from FormalConjecturesForMathlib (Apache-2.0) so that it compiles against Mathlib alone. Neither of those is a separate row of the dataset.</p>
+
+<h2>What stays open</h2>
+<ul class="plain">
+<li>The asymptotic formula for r_k(N), the question of the problem, which is open; the erdosproblems page states that it is far out of reach even for k = 3.</li>
+<li>The order of magnitude of r_k(N).</li>
+<li>Whether r_k(n)/r_{k+1}(n) tends to 0 for any k &ge; 3.</li>
+<li>The general Erdős 142 bound and the remaining cases.</li>
+</ul>
+
+<h2>How to check it</h2>
+<p>Lean 4.33.1 with Mathlib v4.33.1.</p>
+<pre>git clone https://github.com/alchemist2014/open-problem-lemmas
+cd open-problem-lemmas &amp;&amp; lake exe cache get
+lake env lean OpenProblemLemmas/erdos_142/Erdos142Diagonal.lean</pre>
+<p>The copyable import line for all three theorems is <code>import OpenProblemLemmas.erdos_142.Erdos142Diagonal</code>. The published theorem name with its namespace is the one listed in INDEX.md.</p>
+
+<h2>How to cite</h2>
+<p>Jamar Johnson, <em>Open problem lemmas: checked Lean 4 lemmas</em>, version 1.3.0, Zenodo, 2026, DOI <a href="https://doi.org/10.5281/zenodo.25818720">10.5281/zenodo.25818720</a>, Apache-2.0.</p>
+<p>For a single result cite the declaration <code>Erdos142Diagonal.reversed_bound_fails</code> in <code>OpenProblemLemmas/erdos_142/Erdos142Diagonal.lean</code>, version 1.3.0, and keep the credit to the model that wrote the file, OpenAI Codex.</p>
+
+<h2>Related pages</h2>
+<ul class="plain">
+<li><a href="https://alchemist2014.github.io/problems/erdos-504.html">Erdős problem 504 (Sendov's conjecture)</a>, the other geometry page in this set.</li>
+<li><a href="https://alchemist2014.github.io/problems/erdos-827.html">Erdős problem 827</a>, five points with distinct circumradii.</li>
+<li><a href="https://alchemist2014.github.io/problems/erdos-950.html">Erdős problem 950</a>, the second moment of a prime reciprocal sum.</li>
+<li><a href="https://alchemist2014.github.io/problems/shift-ten-classification.html">Distinct subset sums modulo 2^n + 10</a> and <a href="https://alchemist2014.github.io/problems/deletion-counts.html">counting one-deletion obstructions for generalized Sidon sets</a>, the additive combinatorics pages of the library.</li>
+<li><a href="https://alchemist2014.github.io/lemmas.html">The lemma library</a>, with all 28 problem folders of version 1.3.0.</li>
+</ul>
+
+<h2>Source papers</h2>
+<ul class="plain">
+<li>Erdős problem 142, <a href="https://www.erdosproblems.com/142">erdosproblems.com/142</a>, with the Erdős references listed there ([Er80], [Er81], [Er97c], [Va99]).</li>
+<li>Left to Solve, <a href="https://lefttosolve.com/p/Erdos142.erdos_142">Erdos142.erdos_142</a>: the merged Lean proof of the mis-stated version by @richardsondx, PR 14031, merged 2026-11-28.</li>
+<li>Public reviews of the reduction, both of 2026-11-29: <a href="https://github.com/lefttosolve2/open-math-agents/issues/106755">issue 106755</a> by @jswiergo and <a href="https://github.com/lefttosolve2/open-math-agents/issues/90409">issue 90409</a> by @trnorga, in the lefttosolve2/open-math-agents repository.</li>
+<li>H. Gad-Allah, <em>Computational Construction and Deterministic Certificate for Erdos Problem #142 (4-AP Free Sets)</em>, Zenodo record <a href="https://zenodo.org/records/23630881">23630881</a>, 25 October 2026.</li>
+<li>The three theorems and their folder README: <a href="https://github.com/alchemist2014/open-problem-lemmas/tree/main/OpenProblemLemmas/erdos_142">erdos_142</a>. The library index is on the <a href="https://alchemist2014.github.io/lemmas.html">lemma library</a> page, and the wider record is on the <a href="https://alchemist2014.github.io/research.html">research</a> page.</li>
+</ul>
+</article>
+</main>
+<footer class="site">
+<p>Jamar Johnson, independent researcher. <a href="https://alchemist2014.github.io/privacy.html">Privacy</a> · <a href="https://alchemist2014.github.io/methodology.html">Methodology</a> · <a href="https://alchemist2014.github.io/transparency.html">AI contribution</a> · <a href="https://alchemist2014.github.io/media.html">Media</a> · <a href="https://alchemist2014.github.io/problems.html">Problems</a> · <a href="https://alchemist2014.github.io/mathematics.html">Mathematics</a> · <a href="https://alchemist2014.github.io/computational-mathematics.html">Computational mathematics</a> · <a href="https://alchemist2014.github.io/artificial-intelligence.html">Artificial intelligence</a> · <a href="https://alchemist2014.github.io/physics.html">Physics</a> · <a href="https://alchemist2014.github.io/major-programme-management.html">Program management</a></p>
+<p>Independent of any institution. No tracking, no cookies. Last updated 2026-12-31.</p>
+</footer>
+</body>
+</html>

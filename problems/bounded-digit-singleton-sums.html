@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unique pair sums in bounded sumsets of smooth numbers: four-slot rigidity in Lean 4 | Jamar Johnson</title>
+<meta name="description" content="Unique pair sums in bounded sumsets of smooth numbers: Sarkozy&#x27;s question, the four-slot rigidity lemmas checked in Lean 4, and what stays open.">
+<link rel="canonical" href="https://alchemist2014.github.io/problems/bounded-digit-singleton-sums.html">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Unique pair sums in bounded sumsets of smooth numbers: four-slot rigidity in Lean 4 | Jamar Johnson">
+<meta property="og:description" content="Unique pair sums in bounded sumsets of smooth numbers: Sarkozy&#x27;s question, the four-slot rigidity lemmas checked in Lean 4, and what stays open.">
+<meta property="og:url" content="https://alchemist2014.github.io/problems/bounded-digit-singleton-sums.html">
+<meta name="author" content="Jamar Johnson">
+<meta name="citation_author" content="Jamar Johnson">
+<link rel="stylesheet" href="https://alchemist2014.github.io/assets/style.css">
+<link rel="alternate" type="application/atom+xml" title="Jamar Johnson: research updates" href="https://alchemist2014.github.io/feed.xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <a class="brand" href="https://alchemist2014.github.io/">Jamar Johnson</a>
+  <nav aria-label="Primary"><ul>
+<li><a href="https://alchemist2014.github.io/index.html">Home</a></li><li><a href="https://alchemist2014.github.io/biography.html">Biography</a></li><li><a href="https://alchemist2014.github.io/research-profiles.html">Profiles</a></li><li><a href="https://alchemist2014.github.io/research.html">Research</a></li><li><a href="https://alchemist2014.github.io/topics/index.html">Topics</a></li><li><a href="https://alchemist2014.github.io/publications.html">Publications</a></li><li><a href="https://alchemist2014.github.io/citations.html">Citations</a></li><li><a href="https://alchemist2014.github.io/research-impact.html">Impact</a></li><li><a href="https://alchemist2014.github.io/verification.html">Verification</a></li><li><a href="https://alchemist2014.github.io/software.html">Software</a></li><li><a href="https://alchemist2014.github.io/education.html">Education</a></li><li><a href="https://alchemist2014.github.io/updates.html">Updates</a></li><li><a href="https://alchemist2014.github.io/contact.html">Contact</a></li>
+  </ul></nav>
+</header>
+<main id="main">
+<p class="crumbs"><a href="https://alchemist2014.github.io/">Home</a> / Problems / Bounded-digit singleton sums</p>
+<article class="prose">
+<h1>Unique pair sums in bounded sumsets of smooth numbers: four-slot rigidity</h1>
+<p>One Lean 4 file of the library (version 1.3.0) holds the parity rigidity lemmas of the bounded-digit singleton sums paper: two theorems are published in the library dataset, and the file has a third declaration, the power series version. All are unconditional. They are the machine-checked core of a written proof about representation functions, not a solution of Sárközy's question. A step is not a proof of the problem.</p>
+
+<h2>The question in plain words</h2>
+<p>Let A be an infinite set of nonnegative integers, and for an integer n let r(n) be the number of unordered representations of n as a sum of two members of A, the diagonal pair x + x counted once. Suppose every sufficiently large integer has at most two such representations, so r(n) &le; 2 for all large n. Must infinitely many integers then have exactly one representation, r(n) = 1?</p>
+<p>The question of A. Sárközy is asked for structured sets A: sets whose base B digit sums are bounded for a fixed base B, and more generally sets contained in the sums of boundedly many positive integers supported on one fixed finite set of primes, that is, sumsets of smooth numbers. The project's preprint proves the conclusion in these restricted cases. It proves, for an infinite set contained in such a bounded sumset of smooth numbers, that there is an infinite subset whose every sum of two distinct elements has exactly one representation in the ambient set. It also gives an elementary proof for bounded digit sum in every fixed base, and two examples showing why diagonals and containment in a prescribed infinite subset cannot be required. The unrestricted question of Sárközy remains open.</p>
+
+<h2>What is known and who proved it</h2>
+<p>The source of the question is A. Sárközy, <em>On the number of additive representations of integers</em>, in More Sets, Graphs and Numbers, Bolyai Society Mathematical Studies 15 (2006), 329-339, DOI <a href="https://doi.org/10.1007/978-3-540-32439-3_15">10.1007/978-3-540-32439-3_15</a>. The additive representation function has a long literature that the paper cites: C. Sándor, Period. Math. Hungar. 42 (2001) 169-177; J.-L. Nicolas, I. Z. Ruzsa and A. Sárközy, J. Number Theory 73 (1998) 292-317; Y.-G. Chen and H. Lv, Publ. Math. Debrecen 93 (2018) 205-213; J. Nešetřil and O. Serra, Acta Arith. 115 (2004) 245-254; P. Erdős, European J. Combin. 1 (1980) 43-46; J.-H. Evertse, H. P. Schlickewei and W. M. Schmidt, Ann. of Math. 155 (2002) 807-836; and work of K. Győry, L. Hajdu and A. Sárközy on smooth numbers. Related recent work includes S. Z. Kiss and C. Sándor, <em>Unique representations of integers by linear forms</em>, <a href="https://arxiv.org/abs/2303.09878">arXiv:2303.09878</a> (17 March 2023), Journal of Combinatorial Theory, Series A (2025), DOI <a href="https://doi.org/10.1016/j.jcta.2025.106007">10.1016/j.jcta.2025.106007</a>, and J. Rué and C. Spiegel, <a href="https://arxiv.org/abs/1802.07597">arXiv:1802.07597</a> (2018).</p>
+<p>The restricted answers are the project's own. The preprint is <em>Unique pair sums in bounded sumsets of smooth numbers</em>, version 2.0.0, Zenodo <a href="https://doi.org/10.5281/zenodo.24786749">10.5281/zenodo.24786749</a>, 3 December 2026; it records that OpenAI Codex developed the arguments and implementations under the author's direction and that it has not been peer reviewed. An earlier note of the same line is <em>Singleton sums for sets of integers with at most three binary ones</em>, Zenodo <a href="https://doi.org/10.5281/zenodo.24785298">10.5281/zenodo.24785298</a> (3 December 2026). A web search on 31 December 2026 found no earlier proof of the rigidity lemmas and no other Lean formalization of them; the four-slot rigidity is new technique written for this paper, while the question is Sárközy's.</p>
+
+<h2>What these files prove</h2>
+<p>The library is version 1.3.0 of <a href="https://github.com/alchemist2014/open-problem-lemmas">open-problem-lemmas</a> (89 checked Lean 4 files in 28 problem folders, Zenodo archive <a href="https://doi.org/10.5281/zenodo.25818720">10.5281/zenodo.25818720</a>, Apache-2.0). The file in this folder was written by OpenAI Codex under the project director's direction; correctness rests on the Lean kernel check. The file reports only the standard axioms propext, Classical.choice and Quot.sound.</p>
+<table>
+<tr><th>Theorem</th><th>What it says</th><th>Assumptions</th><th>Status</th><th>File</th></tr>
+<tr><td><code>BoundedDigitSlots.fourSlotRigidity</code></td><td>The four-slot parity condition on a two-variable parity table forces zero diagonal and symmetry: for a table E over a commutative ring of characteristic 2 with E x y * E z w + E x z * E y w + E x w * E y z = 0 for all x, y, z, w, one gets E a a = 0 for all a and E a b = E b a for all a, b.</td><td>the four-slot parity condition FourSlotParity E on the table E</td><td>Unconditional</td><td>FourSlots.lean</td></tr>
+<tr><td><code>BoundedDigitSlots.offsetMatchingRigidity</code></td><td>Offset version: if the three-term product identity holds at every degree n for the coefficient sequences e x y, then e a a n = 0 and e a b n = e b a n for all a, b and n.</td><td>for all x, y, z, w and n, the sum of the three offset products offsetProduct (e x y) (e z w) n + offsetProduct (e x z) (e y w) n + offsetProduct (e x w) (e y z) n is 0</td><td>Unconditional</td><td>FourSlots.lean</td></tr>
+</table>
+<p>The hypotheses are named one by one in the file: hp in fourSlotRigidity, the four-slot parity identity FourSlotParity E on the table E, which is the product identity E x y * E z w + E x z * E y w + E x w * E y z = 0; and h in offsetMatchingRigidity, the same identity stated degree by degree for coefficient sequences over ZMod 2. The file also contains the third declaration <code>seriesCoefficientRigidity</code>, which is the power series version of the same statement over ZMod 2 and which the dataset does not list as a separate row; both published rows and that declaration are unconditional, and none of the hypotheses is an open problem.</p>
+
+<h2>What stays open</h2>
+<ul class="plain">
+<li>The general case of the preprint, and Sárközy's question in full: the restricted cases for bounded digit sums and bounded smooth sumsets do not settle it.</li>
+<li>The written proof of the infinite-subset conclusion, its two examples and the elementary bounded digit sum argument are not formalized in this folder; the Lean file covers the four-slot parity rigidity only.</li>
+<li>The finite checkers mentioned in the preprint are separate programs, not Lean declarations.</li>
+</ul>
+
+<h2>How to check it</h2>
+<p>Lean 4.33.1 with Mathlib v4.33.1. From a clean directory:</p>
+<pre>git clone https://github.com/alchemist2014/open-problem-lemmas
+cd open-problem-lemmas &amp;&amp; lake exe cache get
+lake env lean OpenProblemLemmas/bounded_digit_singleton_sums/FourSlots.lean</pre>
+<p>The copyable import line for both theorems is <code>import OpenProblemLemmas.bounded_digit_singleton_sums.FourSlots</code>. The published theorem names with their namespace are the ones listed in INDEX.md.</p>
+
+<h2>How to cite</h2>
+<p>Jamar Johnson, <em>Open problem lemmas: checked Lean 4 lemmas</em>, version 1.3.0, Zenodo, 2026, DOI <a href="https://doi.org/10.5281/zenodo.25818720">10.5281/zenodo.25818720</a>, Apache-2.0.</p>
+<p>For a single result cite the declaration <code>BoundedDigitSlots.fourSlotRigidity</code> (or the one you use) in <code>OpenProblemLemmas/bounded_digit_singleton_sums/FourSlots.lean</code>, version 1.3.0, and keep the credit to the model that wrote the file, OpenAI Codex.</p>
+
+<h2>Related pages</h2>
+<ul class="plain">
+<li><a href="https://alchemist2014.github.io/problems/quasi-sidon-density.html">Quasi-Sidon density</a> and <a href="https://alchemist2014.github.io/problems/almost-distinct-modular.html">Almost distinct modular subset sums: carry lemmas</a>, the other additive combinatorics pages.</li>
+<li><a href="https://alchemist2014.github.io/problems/four-sum-exclusion.html">Excluding four sums in a one-deletion criterion for generalized Sidon sets</a> and <a href="https://alchemist2014.github.io/problems/deletion-counts.html">Counting one-deletion obstructions for generalized Sidon sets</a>, the representation-function pages on generalized Sidon sets.</li>
+<li><a href="https://alchemist2014.github.io/problems/last-marked-power.html">A sharp parity threshold for projected powers in distinct modular subset sums</a>, the subset-sum page.</li>
+<li>The lemma library index: <a href="https://alchemist2014.github.io/lemmas.html">https://alchemist2014.github.io/lemmas.html</a>.</li>
+</ul>
+
+<h2>Source papers</h2>
+<ul class="plain">
+<li>A. Sárközy, <em>On the number of additive representations of integers</em>, in More Sets, Graphs and Numbers, Bolyai Society Mathematical Studies 15 (2006), 329-339, DOI <a href="https://doi.org/10.1007/978-3-540-32439-3_15">10.1007/978-3-540-32439-3_15</a>.</li>
+<li>Jamar Johnson, <em>Unique pair sums in bounded sumsets of smooth numbers</em>, version 2, preprint, Zenodo, 3 December 2026, DOI <a href="https://doi.org/10.5281/zenodo.24786749">10.5281/zenodo.24786749</a>, <a href="https://alchemist2014.github.io/papers/unique-pair-sums-in-bounded-sumsets-of-smooth-numbers/">paper page</a>. Not peer reviewed.</li>
+<li>S. Z. Kiss and C. Sándor, <em>Unique representations of integers by linear forms</em>, <a href="https://arxiv.org/abs/2303.09878">arXiv:2303.09878</a>, Journal of Combinatorial Theory, Series A (2025); J. Rué and C. Spiegel, <a href="https://arxiv.org/abs/1802.07597">arXiv:1802.07597</a> (2018).</li>
+<li>The file and its folder README: <a href="https://github.com/alchemist2014/open-problem-lemmas/tree/main/OpenProblemLemmas/bounded_digit_singleton_sums">bounded_digit_singleton_sums</a>. The library index is on the <a href="https://alchemist2014.github.io/lemmas.html">lemma library</a> page, and the wider record is on the <a href="https://alchemist2014.github.io/research.html">research</a> page.</li>
+</ul>
+</article>
+</main>
+<footer class="site">
+<p>Jamar Johnson, independent researcher. <a href="https://alchemist2014.github.io/privacy.html">Privacy</a> · <a href="https://alchemist2014.github.io/methodology.html">Methodology</a> · <a href="https://alchemist2014.github.io/transparency.html">AI contribution</a> · <a href="https://alchemist2014.github.io/media.html">Media</a> · <a href="https://alchemist2014.github.io/problems.html">Problems</a> · <a href="https://alchemist2014.github.io/mathematics.html">Mathematics</a> · <a href="https://alchemist2014.github.io/computational-mathematics.html">Computational mathematics</a> · <a href="https://alchemist2014.github.io/artificial-intelligence.html">Artificial intelligence</a> · <a href="https://alchemist2014.github.io/physics.html">Physics</a> · <a href="https://alchemist2014.github.io/major-programme-management.html">Program management</a></p>
+<p>Independent of any institution. No tracking, no cookies. Last updated 2026-12-31.</p>
+</footer>
+</body>
+</html>
