@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Manhattan box problem (McNeil&#x27;s conjecture): Lean 4 bounds | Jamar Johnson</title>
+<meta name="description" content="McNeil&#x27;s conjecture on Manhattan boxes: the question, the planar case solved by Fried, Jiang and Yuan, the Lean 4 bounds in the library, and what stays open.">
+<link rel="canonical" href="https://alchemist2014.github.io/problems/manhattan-box.html">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="The Manhattan box problem (McNeil&#x27;s conjecture): Lean 4 bounds | Jamar Johnson">
+<meta property="og:description" content="McNeil&#x27;s conjecture on Manhattan boxes: the question, the planar case solved by Fried, Jiang and Yuan, the Lean 4 bounds in the library, and what stays open.">
+<meta property="og:url" content="https://alchemist2014.github.io/problems/manhattan-box.html">
+<meta name="author" content="Jamar Johnson">
+<meta name="citation_author" content="Jamar Johnson">
+<link rel="stylesheet" href="https://alchemist2014.github.io/assets/style.css">
+<link rel="alternate" type="application/atom+xml" title="Jamar Johnson: research updates" href="https://alchemist2014.github.io/feed.xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <a class="brand" href="https://alchemist2014.github.io/">Jamar Johnson</a>
+  <nav aria-label="Primary"><ul>
+<li><a href="https://alchemist2014.github.io/index.html">Home</a></li><li><a href="https://alchemist2014.github.io/biography.html">Biography</a></li><li><a href="https://alchemist2014.github.io/research-profiles.html">Profiles</a></li><li><a href="https://alchemist2014.github.io/research.html">Research</a></li><li><a href="https://alchemist2014.github.io/topics/index.html">Topics</a></li><li><a href="https://alchemist2014.github.io/publications.html">Publications</a></li><li><a href="https://alchemist2014.github.io/citations.html">Citations</a></li><li><a href="https://alchemist2014.github.io/research-impact.html">Impact</a></li><li><a href="https://alchemist2014.github.io/verification.html">Verification</a></li><li><a href="https://alchemist2014.github.io/software.html">Software</a></li><li><a href="https://alchemist2014.github.io/education.html">Education</a></li><li><a href="https://alchemist2014.github.io/updates.html">Updates</a></li><li><a href="https://alchemist2014.github.io/contact.html">Contact</a></li>
+  </ul></nav>
+</header>
+<main id="main">
+<p class="crumbs"><a href="https://alchemist2014.github.io/">Home</a> / Problems / Manhattan box</p>
+<article class="prose">
+<h1>The maximum Manhattan length of a vertex ordering of a box</h1>
+<p>One Lean 4 file of the library (version 1.3.0) holds two bounds used in the argument on the longest Manhattan path through a box of side lengths d_1, ..., d_r: a label-change bound for a sequence that visits k distinct labels, and a same-side loss bound for two nonzero integer coordinates of the same sign. They are small steps in a written proof of a higher-dimensional formula that has not been checked in Lean, and a step is not a proof of that formula. The planar case of the problem is settled in the literature.</p>
+
+<h2>The question in plain words</h2>
+<p>Let D = {0, ..., d_1 - 1} &times; ... &times; {0, ..., d_r - 1} be a box with N = d_1 ... d_r points, r &ge; 3 and every d_i &ge; 2. A path is an ordering of every point of D exactly once. Its length is the sum of the Manhattan distances between consecutive points, and jumps between arbitrary points are allowed. Write M(D) for the maximum length over all orderings. For r = 2 the box is the grid graph P_m &times; P_n, and McNeil conjectured, on the basis of computer evidence, that M(P_n &times; P_n) = n^3 - 3 for even n and n^3 - n - 1 for odd n. The question for r &ge; 3 is to determine M(D) for every box, or to bound how far it falls short of the per-coordinate maximum.</p>
+
+<h2>What is known and who proved it</h2>
+<p>The planar case is settled. S. Fried, <em>On a conjecture of McNeil</em>, <em>Math. Commun.</em> 31 (2026) 1-10, <a href="https://arxiv.org/abs/2208.03788">arXiv:2208.03788</a>, determined M(P_m &times; P_n) up to an additive factor of 1, which includes the values McNeil conjectured. T.-S. A. Jiang, <em>The radio number of grid graphs</em>, <a href="https://arxiv.org/abs/1401.6583">arXiv:1401.6583</a> (2014), Theorem 3.1 as Yuan cites it, determined M(P_m &times; P_n) exactly for m, n &gt; 2. J. Yuan, <em>The maximum length of a Hamiltonian path in the grid graph P_m &times; P_n</em>, <a href="https://arxiv.org/abs/2611.19908">arXiv:2611.19908</a> (version 1, 15 November 2026; version 2, 10 December 2026), settled the remaining case min(m, n) = 2 with M(P_2 &times; P_n) = (n + 1)^2 - 4, so that the two results cover every pair m, n and settle McNeil's conjecture.</p>
+<p>Yuan's Section 6.1 also treats higher dimensions. It gives the coordinate bound U_r(D) = sum over i of (N/d_i) floor(d_i^2/2) - 1[d_i even] - 1[N/d_i = 1 and d_i odd], and Proposition 6.1 shows that for r &ge; 2 with N/d_i &ge; 2 for every i the deficit U_r(D) - M(D) is at least 1 when at least two sides are even, and at least 1 when all sides are odd. Yuan records that Jiang conjectured the value of the upper traceable number on a box d_1 &times; ... &times; d_r: it would equal the sum of the per-coordinate maxima, provided the first and last vertices can be placed suitably and at least one d_i is odd.</p>
+<p>Ayre, in the LuminaBench repository of solved conjectures, has a Lean 4 proof of the single instance 2 &times; 3 &times; 4: <a href="https://github.com/LuminaBench/solved-conjectures/tree/940c54db9b4a2618f02073466224df326cd640c5/solves/manhattan-box-24">solves/manhattan-box-24</a> proves, with an explicit optimal ordering, that the 2 &times; 3 &times; 4 box has maximum length 101.</p>
+<p>The higher-dimensional formula is the project's own notebook draft, dated 1 December 2026 and not published: the maximum length is U(D) - delta, where delta = 1 if e = 0 and delta = 2^(e-1) - 1 if e &ge; 1, with e the number of even side lengths and U(D) = sum over i of (N/d_i) floor(d_i^2/2) - e. For r &ge; 3 and d_i &ge; 2 the third term of Yuan's bound vanishes, so the two bounds coincide. The draft recovers 101 on the 2 &times; 3 &times; 4 box and gives the deficits 1, 0, 1, 3 in dimension three for e = 0, 1, 2, 3. Its own statement is that priority for the general formula and the construction is unconfirmed; a web search on 31 December 2026 found no earlier statement of it.</p>
+
+<h2>What these files prove</h2>
+<p>The library is version 1.3.0 of <a href="https://github.com/alchemist2014/open-problem-lemmas">open-problem-lemmas</a> (89 checked Lean 4 files in 28 problem folders, Zenodo archive <a href="https://doi.org/10.5281/zenodo.25818720">10.5281/zenodo.25818720</a>, Apache-2.0). The Lean file in this folder was written by OpenAI Codex under the project director's direction; correctness rests on the Lean kernel check. It reports only the standard axioms propext, Classical.choice and Quot.sound.</p>
+<table>
+<tr><th>Theorem</th><th>What it says</th><th>Assumptions</th><th>Status</th><th>File</th></tr>
+<tr><td><code>ManhattanBox.distinct_le_changes</code></td><td>A sequence of length k that visits k distinct labels changes label at least k - 1 times: the number of distinct elements of a :: xs is at most 1 + changesFrom a xs.</td><td>none: a list xs and a label a over any type with decidable equality</td><td>Unconditional</td><td>ManhattanBoxBounds.lean</td></tr>
+<tr><td><code>ManhattanBox.same_side_loss</code></td><td>Two nonzero integer coordinates of the same sign lose at least two units: if x and y are both positive or both negative then |x - y| + 2 &le; |x| + |y|.</td><td>h : (0 &lt; x and 0 &lt; y) or (x &lt; 0 and y &lt; 0)</td><td>Unconditional</td><td>ManhattanBoxBounds.lean</td></tr>
+</table>
+<p>Both theorems are unconditional and neither hypothesis is an open problem. The file defines changesFrom, the number of label changes along a list starting from a given label, and proves only the two inequalities above. In the draft's argument the first is the counting step that makes a path pass through at least 2^(e-1) - 1 block changes, and the second is the edge-loss step at a block change, where the two sign vectors are not complementary and some even coordinate keeps its sign. The folder README records that the folder was not submitted to Left to Solve.</p>
+
+<h2>What stays open</h2>
+<ul class="plain">
+<li>The general theorem for r &ge; 3: the formula and both constructions (all sides odd, and the case of even sides) are written mathematics, as the folder README states.</li>
+<li>The formal proof of that theorem. Only the two bounds in the table are in Lean, and Ayre's Lean proof covers the single box 2 &times; 3 &times; 4.</li>
+<li>Priority for the general formula and its construction, which the draft itself calls unconfirmed.</li>
+<li>The relation of the formula to Jiang's conjecture on boxes, which Yuan's Proposition 6.1 only partly settles.</li>
+</ul>
+
+<h2>How to check it</h2>
+<p>Lean 4.33.1 with Mathlib v4.33.1. From a clean directory:</p>
+<pre>git clone https://github.com/alchemist2014/open-problem-lemmas
+cd open-problem-lemmas &amp;&amp; lake exe cache get
+lake env lean OpenProblemLemmas/manhattan_box/ManhattanBoxBounds.lean</pre>
+<p>The copyable import line of both theorems is <code>import OpenProblemLemmas.manhattan_box.ManhattanBoxBounds</code>. The published theorem names with their namespace are the ones in INDEX.md: ManhattanBox.distinct_le_changes and ManhattanBox.same_side_loss.</p>
+
+<h2>How to cite</h2>
+<p>Jamar Johnson, <em>Open problem lemmas: checked Lean 4 lemmas</em>, version 1.3.0, Zenodo, 2026, DOI <a href="https://doi.org/10.5281/zenodo.25818720">10.5281/zenodo.25818720</a>, Apache-2.0. For a single result cite the declaration <code>ManhattanBox.same_side_loss</code> (or the one you use) in <code>OpenProblemLemmas/manhattan_box/ManhattanBoxBounds.lean</code>, version 1.3.0, and keep the credit to the model that wrote the file, OpenAI Codex.</p>
+
+<h2>Related pages</h2>
+<ul class="plain">
+<li><a href="https://alchemist2014.github.io/problems/erdos-827.html">Erdős problem 827</a>, the other geometry page of the library.</li>
+<li><a href="https://alchemist2014.github.io/problems/erdos-504.html">Erdős problem 504 (Sendov's conjecture)</a>, two small checked Lean 4 lemmas.</li>
+<li><a href="https://alchemist2014.github.io/problems/wp-hodge-conjecture.html">The rational Hodge conjecture</a>, three small checked Lean 4 steps.</li>
+<li>The lemma library index: <a href="https://alchemist2014.github.io/lemmas.html">https://alchemist2014.github.io/lemmas.html</a>.</li>
+</ul>
+
+<h2>Source papers</h2>
+<ul class="plain">
+<li>S. Fried, <em>On a conjecture of McNeil</em>, <em>Math. Commun.</em> 31 (2026) 1-10, <a href="https://arxiv.org/abs/2208.03788">arXiv:2208.03788</a>: M(P_m &times; P_n) up to an additive factor of 1.</li>
+<li>T.-S. A. Jiang, <em>The radio number of grid graphs</em>, <a href="https://arxiv.org/abs/1401.6583">arXiv:1401.6583</a> (2014): the exact value for m, n &gt; 2 as Yuan cites it, and the conjecture on boxes.</li>
+<li>J. Yuan, <em>The maximum length of a Hamiltonian path in the grid graph P_m &times; P_n</em>, <a href="https://arxiv.org/abs/2611.19908">arXiv:2611.19908</a>: the case min(m, n) = 2, the coordinate bound U_r(D) and Proposition 6.1.</li>
+<li>Ayre, LuminaBench solved conjectures, <a href="https://github.com/LuminaBench/solved-conjectures/tree/940c54db9b4a2618f02073466224df326cd640c5/solves/manhattan-box-24">solves/manhattan-box-24</a>: a Lean 4 proof of the 2 &times; 3 &times; 4 instance.</li>
+<li>F. Okamoto, P. Zhang and V. Saenpholphat, <em>The upper traceable number of a graph</em>, <em>Czechoslovak Math. J.</em> 58 (2008) 271-287: the terminology of the upper traceable number.</li>
+<li>The file and its folder README: <a href="https://github.com/alchemist2014/open-problem-lemmas/tree/main/OpenProblemLemmas/manhattan_box">manhattan_box</a>. The library index is on the <a href="https://alchemist2014.github.io/lemmas.html">lemma library</a> page, and the wider record is on the <a href="https://alchemist2014.github.io/research.html">research</a> page.</li>
+</ul>
+</article>
+</main>
+<footer class="site">
+<p>Jamar Johnson, independent researcher. <a href="https://alchemist2014.github.io/privacy.html">Privacy</a> · <a href="https://alchemist2014.github.io/methodology.html">Methodology</a> · <a href="https://alchemist2014.github.io/transparency.html">AI contribution</a> · <a href="https://alchemist2014.github.io/media.html">Media</a> · <a href="https://alchemist2014.github.io/problems.html">Problems</a> · <a href="https://alchemist2014.github.io/mathematics.html">Mathematics</a> · <a href="https://alchemist2014.github.io/computational-mathematics.html">Computational mathematics</a> · <a href="https://alchemist2014.github.io/artificial-intelligence.html">Artificial intelligence</a> · <a href="https://alchemist2014.github.io/physics.html">Physics</a> · <a href="https://alchemist2014.github.io/major-programme-management.html">Program management</a></p>
+<p>Independent of any institution. No tracking, no cookies. Last updated 2026-12-31.</p>
+</footer>
+</body>
+</html>

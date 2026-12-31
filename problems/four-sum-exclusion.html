@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A sharp one-deletion criterion for generalized Sidon sets: Lean 4 reductions | Jamar Johnson</title>
+<meta name="description" content="A sharp one-deletion criterion for generalized Sidon sets: the question, the affine and primitive reductions checked in Lean 4, and what stays open.">
+<link rel="canonical" href="https://alchemist2014.github.io/problems/four-sum-exclusion.html">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="A sharp one-deletion criterion for generalized Sidon sets: Lean 4 reductions | Jamar Johnson">
+<meta property="og:description" content="A sharp one-deletion criterion for generalized Sidon sets: the question, the affine and primitive reductions checked in Lean 4, and what stays open.">
+<meta property="og:url" content="https://alchemist2014.github.io/problems/four-sum-exclusion.html">
+<meta name="author" content="Jamar Johnson">
+<meta name="citation_author" content="Jamar Johnson">
+<link rel="stylesheet" href="https://alchemist2014.github.io/assets/style.css">
+<link rel="alternate" type="application/atom+xml" title="Jamar Johnson: research updates" href="https://alchemist2014.github.io/feed.xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <a class="brand" href="https://alchemist2014.github.io/">Jamar Johnson</a>
+  <nav aria-label="Primary"><ul>
+<li><a href="https://alchemist2014.github.io/index.html">Home</a></li><li><a href="https://alchemist2014.github.io/biography.html">Biography</a></li><li><a href="https://alchemist2014.github.io/research-profiles.html">Profiles</a></li><li><a href="https://alchemist2014.github.io/research.html">Research</a></li><li><a href="https://alchemist2014.github.io/topics/index.html">Topics</a></li><li><a href="https://alchemist2014.github.io/publications.html">Publications</a></li><li><a href="https://alchemist2014.github.io/citations.html">Citations</a></li><li><a href="https://alchemist2014.github.io/research-impact.html">Impact</a></li><li><a href="https://alchemist2014.github.io/verification.html">Verification</a></li><li><a href="https://alchemist2014.github.io/software.html">Software</a></li><li><a href="https://alchemist2014.github.io/education.html">Education</a></li><li><a href="https://alchemist2014.github.io/updates.html">Updates</a></li><li><a href="https://alchemist2014.github.io/contact.html">Contact</a></li>
+  </ul></nav>
+</header>
+<main id="main">
+<p class="crumbs"><a href="https://alchemist2014.github.io/">Home</a> / Problems / Four-sum exclusion</p>
+<article class="prose">
+<h1>Excluding four sums in a one-deletion criterion for generalized Sidon sets</h1>
+<p>One Lean 4 file of the library (version 1.3.0) holds the two local exclusion lemmas behind the four-sum step of the one-deletion criterion for generalized Sidon sets: an affine normalization and a primitive case. Both are unconditional, and both exclude explicit configurations rather than assume an open statement. They are the Lean part of the project's own preprint, not a proof of the criterion itself. A step is not a proof of the problem.</p>
+
+<h2>The question in plain words</h2>
+<p>Let A be a finite set of integers and let g and k be positive integers. Fix a designated sum. Suppose it has exactly g + 1 unordered representations by pairs from A, a diagonal pair x + x counted once; suppose exactly k elements of A have no partner at that sum, that is, s - x is not in A for those k elements; and suppose every positive difference occurs at most b = 2g + 1 - k times as a difference of two elements of A, with b &ge; 1. For which g and k can every deletion of one element leave a sum with more than g representations?</p>
+<p>The preprint answers this: such a set exists precisely when g = k &ge; 2. The new step of the paper excludes a failure with four excessive sums. It uses the bipartite double cover of the graph joining the elements that represent those sums, two computations that check the same 18,474 cases, and a finite automaton for one remaining label triple. Combined with earlier constructions and the three-sum bound, this closes the case. The classical setting is that of additive representation functions and generalized Sidon sets, where a bound on the number of representations of each sum replaces the usual Sidon condition.</p>
+
+<h2>What is known and who proved it</h2>
+<p>The lineage is the representation-function program of A. Sárközy and V. T. Sós, <em>On additive representation functions</em>, in The Mathematics of Paul Erdős I (1997), 129-150, DOI <a href="https://doi.org/10.1007/978-3-642-60408-9_11">10.1007/978-3-642-60408-9_11</a>. Generalized Sidon sets and g-Golomb rulers are studied through the Ehrhart theory of T. Bogart and D. F. Cuéllar, <em>An Ehrhart theoretic approach to generalized Golomb rulers</em>, Contributions to Discrete Mathematics 20 (2025) 481-496, and through recent work on high multiplicity g-Golomb rulers, for example A. Gupta and K. O'Bryant, <em>Optimal diameters of high multiplicity g-Golomb rulers</em>, <a href="https://arxiv.org/abs/2605.14229">arXiv:2605.14229</a> (2026).</p>
+<p>The one-deletion question and its answer are this project's own. The paper is <em>A sharp one-deletion criterion for generalized Sidon sets</em>, Zenodo <a href="https://doi.org/10.5281/zenodo.25138455">10.5281/zenodo.25138455</a>, version 1.0.0, 12 December 2026. It builds on three earlier preprints of the same line: <em>When one deletion fails for generalized Sidon sets</em>, Zenodo <a href="https://doi.org/10.5281/zenodo.25132459">10.5281/zenodo.25132459</a>; <em>Optimal generalized Sidon subsets of nearly symmetric integer sets</em>, Zenodo <a href="https://doi.org/10.5281/zenodo.25131730">10.5281/zenodo.25131730</a>; and <em>Counting one-deletion obstructions for generalized Sidon sets</em>, Zenodo <a href="https://doi.org/10.5281/zenodo.25135602">10.5281/zenodo.25135602</a>. The question was also posted as a Left to Solve problem proposal, PR 274248 of lefttosolve2/open-math-agents, <em>Can four sums obstruct a single deletion in a generalized Sidon problem?</em>, opened and closed by its proposer on 12 December 2026 with this paper as the answer. A web search on 31 December 2026 found no earlier proof of the four-sum exclusion and no other Lean formalization of it.</p>
+
+<h2>What these files prove</h2>
+<p>The library is version 1.3.0 of <a href="https://github.com/alchemist2014/open-problem-lemmas">open-problem-lemmas</a> (89 checked Lean 4 files in 28 problem folders, Zenodo archive <a href="https://doi.org/10.5281/zenodo.25818720">10.5281/zenodo.25818720</a>, Apache-2.0). The file was written by OpenAI Codex (GPT-6) under the project director's direction; correctness rests on the Lean kernel check. The file reports only the standard axioms propext, Classical.choice and Quot.sound.</p>
+<table>
+<tr><th>Theorem</th><th>What it says</th><th>Assumptions</th><th>Status</th><th>File</th></tr>
+<tr><td><code>FourLocal.affine</code></td><td>The affine configuration is excluded: if A contains m - d, m + 3d and m + 5d, if three reflection closure conditions hold, and if no element of A has all four of its reflections about m, m - d, m + 3d and m + 5d again in A, then False.</td><td>m - d, m + 3d and m + 5d in A; for every x, 2m - x in A and 2(m - d) - x in A imply x in A; 2m - x in A and 2(m + 3d) - x in A imply x in A; 2(m + 3d) - x in A and 2(m + 5d) - x in A imply x in A; and for every x in A, if all four reflections 2m - x, 2(m - d) - x, 2(m + 3d) - x and 2(m + 5d) - x lie in A then False</td><td>Unconditional</td><td>Exception.lean</td></tr>
+<tr><td><code>FourLocal.primitive</code></td><td>The primitive configuration is excluded: the case -1, 3, 5 with the corresponding three closure conditions and the mask condition gives False.</td><td>-1, 3 and 5 in A; for every x, -x in A and -2 - x in A imply x in A; -x in A and 6 - x in A imply x in A; 6 - x in A and 10 - x in A imply x in A; and for every x in A, -x, -2 - x, 6 - x and 10 - x all in A gives False</td><td>Unconditional</td><td>Exception.lean</td></tr>
+</table>
+<p>The hypotheses are named one by one in the file: p, q, r, op, oq, qr and mask in affine, and p, q, r, op, oq, qr and mask in primitive. They are configuration hypotheses on the finite set A and its reflections: three marked elements of A, the closure of A under three pairwise reflection rules, and a mask rule that forbids an element whose four reflections all lie in A. The proof of affine derives four further elements, m - 5d, m + d, m + 7d and m + 11d, from the closure rules and then applies the mask at x = m - d; primitive is the normalization m = 0, d = 1 applied to affine. Both theorems are unconditional, and none of the hypotheses is an open problem: the conclusions are exclusions of explicit configurations.</p>
+
+<h2>What stays open</h2>
+<ul class="plain">
+<li>The remaining ranges of the criterion, as the paper states them; the folder README records this as the open item.</li>
+<li>The two finite computations over 18,474 cases and the finite automaton for the remaining label triple are separate programs, not Lean declarations; the Lean file covers the two local exclusion lemmas.</li>
+<li>The earlier three-sum bound and the constructions that attain g = k &ge; 2 are written proofs in the companion preprints.</li>
+</ul>
+
+<h2>How to check it</h2>
+<p>Lean 4.33.1 with Mathlib v4.33.1. From a clean directory:</p>
+<pre>git clone https://github.com/alchemist2014/open-problem-lemmas
+cd open-problem-lemmas &amp;&amp; lake exe cache get
+lake env lean OpenProblemLemmas/four_sum_exclusion/Exception.lean</pre>
+<p>The copyable import line for both theorems is <code>import OpenProblemLemmas.four_sum_exclusion.Exception</code>. The published theorem names with their namespace are the ones listed in INDEX.md.</p>
+
+<h2>How to cite</h2>
+<p>Jamar Johnson, <em>Open problem lemmas: checked Lean 4 lemmas</em>, version 1.3.0, Zenodo, 2026, DOI <a href="https://doi.org/10.5281/zenodo.25818720">10.5281/zenodo.25818720</a>, Apache-2.0.</p>
+<p>For a single result cite the declaration <code>FourLocal.affine</code> (or the one you use) in <code>OpenProblemLemmas/four_sum_exclusion/Exception.lean</code>, version 1.3.0, and keep the credit to the model that wrote the file, OpenAI Codex (GPT-6).</p>
+
+<h2>Related pages</h2>
+<ul class="plain">
+<li><a href="https://alchemist2014.github.io/problems/deletion-counts.html">Counting one-deletion obstructions for generalized Sidon sets</a> and <a href="https://alchemist2014.github.io/problems/quasi-sidon-density.html">Quasi-Sidon density</a>, the other generalized Sidon pages.</li>
+<li><a href="https://alchemist2014.github.io/problems/bounded-digit-singleton-sums.html">Unique pair sums in bounded sumsets of smooth numbers</a>, the other representation-function page.</li>
+<li><a href="https://alchemist2014.github.io/problems/erdos-142.html">Erdős problem 142</a> and <a href="https://alchemist2014.github.io/problems/antiprimitive-coset-leaders.html">The largest antiprimitive coset leaders in even degree</a>.</li>
+<li>The lemma library index: <a href="https://alchemist2014.github.io/lemmas.html">https://alchemist2014.github.io/lemmas.html</a>.</li>
+</ul>
+
+<h2>Source papers</h2>
+<ul class="plain">
+<li>Jamar Johnson, <em>A sharp one-deletion criterion for generalized Sidon sets</em>, preprint, Zenodo, 12 December 2026, DOI <a href="https://doi.org/10.5281/zenodo.25138455">10.5281/zenodo.25138455</a>, <a href="https://alchemist2014.github.io/papers/a-sharp-one-deletion-criterion-for-generalized-sidon-sets/">paper page</a>. Not peer reviewed.</li>
+<li>Jamar Johnson, <em>When one deletion fails for generalized Sidon sets</em>, Zenodo <a href="https://doi.org/10.5281/zenodo.25132459">10.5281/zenodo.25132459</a>; <em>Optimal generalized Sidon subsets of nearly symmetric integer sets</em>, Zenodo <a href="https://doi.org/10.5281/zenodo.25131730">10.5281/zenodo.25131730</a>; <em>Counting one-deletion obstructions for generalized Sidon sets</em>, Zenodo <a href="https://doi.org/10.5281/zenodo.25135602">10.5281/zenodo.25135602</a>.</li>
+<li>A. Sárközy and V. T. Sós, <em>On additive representation functions</em>, in The Mathematics of Paul Erdős I (1997), 129-150, DOI <a href="https://doi.org/10.1007/978-3-642-60408-9_11">10.1007/978-3-642-60408-9_11</a>; A. Gupta and K. O'Bryant, <a href="https://arxiv.org/abs/2605.14229">arXiv:2605.14229</a> (2026).</li>
+<li>Left to Solve problem proposal: <a href="https://github.com/lefttosolve2/open-math-agents/pull/274248">PR 274248</a>, closed by its proposer on 12 December 2026.</li>
+<li>The file and its folder README: <a href="https://github.com/alchemist2014/open-problem-lemmas/tree/main/OpenProblemLemmas/four_sum_exclusion">four_sum_exclusion</a>. The library index is on the <a href="https://alchemist2014.github.io/lemmas.html">lemma library</a> page, and the wider record is on the <a href="https://alchemist2014.github.io/research.html">research</a> page.</li>
+</ul>
+</article>
+</main>
+<footer class="site">
+<p>Jamar Johnson, independent researcher. <a href="https://alchemist2014.github.io/privacy.html">Privacy</a> · <a href="https://alchemist2014.github.io/methodology.html">Methodology</a> · <a href="https://alchemist2014.github.io/transparency.html">AI contribution</a> · <a href="https://alchemist2014.github.io/media.html">Media</a> · <a href="https://alchemist2014.github.io/problems.html">Problems</a> · <a href="https://alchemist2014.github.io/mathematics.html">Mathematics</a> · <a href="https://alchemist2014.github.io/computational-mathematics.html">Computational mathematics</a> · <a href="https://alchemist2014.github.io/artificial-intelligence.html">Artificial intelligence</a> · <a href="https://alchemist2014.github.io/physics.html">Physics</a> · <a href="https://alchemist2014.github.io/major-programme-management.html">Program management</a></p>
+<p>Independent of any institution. No tracking, no cookies. Last updated 2026-12-31.</p>
+</footer>
+</body>
+</html>

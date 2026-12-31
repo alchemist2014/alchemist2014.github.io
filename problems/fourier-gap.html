@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Fourier gap bound for the block count of nearly maximal sumsets: Lean 4 parts | Jamar Johnson</title>
+<meta name="description" content="A Fourier gap bound for the block count of nearly maximal sumsets: the question of Erdos-Sarkozy-Sos, the conditional Lean 4 parts, and what stays open.">
+<link rel="canonical" href="https://alchemist2014.github.io/problems/fourier-gap.html">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="A Fourier gap bound for the block count of nearly maximal sumsets: Lean 4 parts | Jamar Johnson">
+<meta property="og:description" content="A Fourier gap bound for the block count of nearly maximal sumsets: the question of Erdos-Sarkozy-Sos, the conditional Lean 4 parts, and what stays open.">
+<meta property="og:url" content="https://alchemist2014.github.io/problems/fourier-gap.html">
+<meta name="author" content="Jamar Johnson">
+<meta name="citation_author" content="Jamar Johnson">
+<link rel="stylesheet" href="https://alchemist2014.github.io/assets/style.css">
+<link rel="alternate" type="application/atom+xml" title="Jamar Johnson: research updates" href="https://alchemist2014.github.io/feed.xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <a class="brand" href="https://alchemist2014.github.io/">Jamar Johnson</a>
+  <nav aria-label="Primary"><ul>
+<li><a href="https://alchemist2014.github.io/index.html">Home</a></li><li><a href="https://alchemist2014.github.io/biography.html">Biography</a></li><li><a href="https://alchemist2014.github.io/research-profiles.html">Profiles</a></li><li><a href="https://alchemist2014.github.io/research.html">Research</a></li><li><a href="https://alchemist2014.github.io/topics/index.html">Topics</a></li><li><a href="https://alchemist2014.github.io/publications.html">Publications</a></li><li><a href="https://alchemist2014.github.io/citations.html">Citations</a></li><li><a href="https://alchemist2014.github.io/research-impact.html">Impact</a></li><li><a href="https://alchemist2014.github.io/verification.html">Verification</a></li><li><a href="https://alchemist2014.github.io/software.html">Software</a></li><li><a href="https://alchemist2014.github.io/education.html">Education</a></li><li><a href="https://alchemist2014.github.io/updates.html">Updates</a></li><li><a href="https://alchemist2014.github.io/contact.html">Contact</a></li>
+  </ul></nav>
+</header>
+<main id="main">
+<p class="crumbs"><a href="https://alchemist2014.github.io/">Home</a> / Problems / Fourier gap</p>
+<article class="prose">
+<h1>A Fourier gap bound for the block count of nearly maximal sumsets</h1>
+<p>Six Lean 4 files of the library (version 1.3.0) hold the machine-checked parts of the Fourier-gap paper on how many arithmetic progressions a nearly maximal sumset needs. The index names five theorems from this folder, three conditional on one named hypothesis, a cyclic planar difference set. Cinna Davis answered the qualitative question first; the bound under a power-saving deficit is the project's. A step is not a proof of the main bound.</p>
+
+<h2>The question in plain words</h2>
+<p>Let A be a set of n integers and let A + A be its pair sumset, whose counting maximum is C(n+1, 2), the number of unordered pairs with repetition. For a finite set S of integers and a positive integer d, write b_d(S) = |{x in S : x - d not in S}|; b_1 counts the maximal intervals of consecutive integers, called blocks here. Erdős, Sárközy and Sós, in <em>On sum sets of Sidon sets, I</em>, Problem 5 on p. 346, asked how large the block count of a nearly Sidon set must be, and suggested a quadratic bound. Sárközy and Sós repeated the question as Problem 6.1(a) in <em>On additive representation functions</em> (1997). The quantitative form is: if A + A falls short of its maximum by O(n^(2-eta)) for a fixed eta &gt; 0, how many arithmetic progressions, with steps that may all be different, are needed to cover A + A even after at most O(n^(2-eta)) insertions and deletions?</p>
+
+<h2>What is known and who proved it</h2>
+<p>The question is Erdős, Sárközy and Sós (1994), Problem 5, and Sárközy and Sós (1997), Problem 6.1(a). Earlier work of the project proved uniform divergence and examples with at most n f(n) blocks, leaving open whether a constant times n suffices (Zenodo 10.5281/zenodo.24808802, version 2, 4 December 2026).</p>
+<p>Cinna Davis's project <em>Arbitrarily slow growth of the block count in almost maximal sumsets</em> (1337isnot1337/solved-conjectures, path results/johnson-nearly-sidon-blocks) answered the qualitative question first: for every f(n) tending to infinity there are sets A_n with |A_n + A_n| asymptotic to n^2/2 and b_1 at most f(n). Davis also has a Lean 4 proof of his construction, JohnsonNearlySidonBlocks.nearly_sidon_long_blocks; his note records a deficit of order o(n^2) without a fixed power saving.</p>
+<p>The bound under a power-saving deficit is the project's, in <em>A Fourier gap bound for the block count of nearly maximal sumsets</em>, version 2, Zenodo <a href="https://doi.org/10.5281/zenodo.25173018">10.5281/zenodo.25173018</a> (14 December 2026); version 1 is Zenodo 10.5281/zenodo.25169535, and the earlier quantitative estimate is Zenodo 10.5281/zenodo.25168371. It proves that if A + A is within O(n^(2-eta)) of its maximum then, after at most O(n^(2-eta)) edits, at least a constant depending on eta times log n / log log n progressions are required, with arbitrary steps; version 2 adds V &le; 304 K^2 B for balanced signs including A - A. The method places a test function in a gap of a difference set: the Fourier pairing with a shifted squared characteristic function vanishes, and a fractional power of the frequency makes it strictly negative. The paper credits Davis's construction, and a web search on 31 December 2026 found no earlier proof of this bound.</p>
+
+<h2>What these files prove</h2>
+<p>The library is version 1.3.0 of <a href="https://github.com/alchemist2014/open-problem-lemmas">open-problem-lemmas</a> (89 checked Lean 4 files in 28 problem folders, Zenodo archive <a href="https://doi.org/10.5281/zenodo.25818720">10.5281/zenodo.25818720</a>, Apache-2.0). These files were written by OpenAI Codex (GPT-6) under the project director's direction; correctness rests on the Lean kernel check. Every file reports only the standard axioms propext, Classical.choice and Quot.sound. The folder holds six files with 44 declarations; the index names the five below.</p>
+<table>
+<tr><th>Theorem</th><th>What it says</th><th>Assumptions</th><th>Status</th><th>File</th></tr>
+<tr><td><code>Gap.gap</code></td><td>For a finite set s of reals and H &ge; 0 there is j &le; |s|^2 with 2 &le; |2(2H+2)j - (x - y)| whenever a, b are in s and |x - a| &le; H, |y - b| &le; H: the gap that places the test frequency.</td><td>hH : 0 &le; H</td><td>Unconditional</td><td>Gap.lean</td></tr>
+<tr><td><code>Repair.unroll_sidon</code></td><td>The unrolled set unroll A v c = {(x - c) mod v : x in A} is a Sidon set: y &lt; x and x - y = u - w in it force x = u and y = w.</td><td>hv : 0 &lt; v; seed : Perfect A v</td><td>Conditional on seed : Perfect A v</td><td>Repair.lean</td></tr>
+<tr><td><code>Repair.cut_and_repair</code></td><td>The cut-and-repair step: there is a Sidon set C of nonnegative integers hitting every k in E, with v |C| &le; v |A| + 2 sum of k over E.</td><td>seed : Perfect A v; rangeE : 0 &lt; k &lt; v for k in E</td><td>Conditional on seed : Perfect A v</td><td>Repair.lean</td></tr>
+<tr><td><code>Repair.arbitrary_targets</code></td><td>Repair reaches arbitrary positive targets: there is a Sidon set C of nonnegative integers hitting every k in E, with v |C| &le; v |A| + 2 sum of min(k, v) over E.</td><td>seed : Perfect A v; pos : 0 &lt; k for k in E</td><td>Conditional on seed : Perfect A v</td><td>Repair.lean</td></tr>
+<tr><td><code>Window.window</code></td><td>The window estimate: 17R/50 &le; c and c &le; 32 K B cannot both hold when R &ge; 100 K B and R &gt; 0.</td><td>hr : 0 &lt; R; big : 100 K B &le; R; mass : 17R/50 &le; c; cover : c &le; K (32 B)</td><td>Unconditional</td><td>Window.lean</td></tr>
+</table>
+<p>Repair.lean defines Perfect A v by: for every k with 0 &lt; k &lt; v there is a unique pair (p_1, p_2) in A &times; A with (p_1 - p_2) mod v = k, a cyclic planar difference set. Its existence is known when v = q^2 + q + 1 with q a prime power (Singer 1938) and is open in general, so the theorems that assume it are conditional. Six theorems of Repair.lean depend on seed : Perfect A v, and the folder README names them: unroll_sidon, row, rounded, cut_and_repair, arbitrary_targets and initial_run. The index lists three of the six as theorem rows, the three in the table; the other three are row (at most k.toNat shifts c miss k), rounded (the min(k, v) sum is divided by v) and initial_run (a Sidon set of size at most 2q + 1 hits every k &le; L when A has q + 1 elements and L^2 &le; q^3). Every other theorem in the folder is unconditional.</p>
+
+<h2>What stays open</h2>
+<ul class="plain">
+<li>Optimality of the improved estimate; the folder README points to the paper for what remains open.</li>
+<li>Existence of a planar difference set in general order v, which the six conditional theorems of Repair.lean assume; Singer's existence theorem, the diameter estimate and the asymptotic arguments stay outside the formalization.</li>
+<li>The sharp exponent for the initial interval of uniquely represented differences, which the paper states remains open.</li>
+</ul>
+
+<h2>How to check it</h2>
+<p>Lean 4.33.1 with Mathlib v4.33.1. From a clean directory:</p>
+<pre>git clone https://github.com/alchemist2014/open-problem-lemmas
+cd open-problem-lemmas &amp;&amp; lake exe cache get
+lake env lean OpenProblemLemmas/fourier_gap/Repair.lean</pre>
+<p>The copyable import lines are <code>import OpenProblemLemmas.fourier_gap.Gap</code>, <code>import OpenProblemLemmas.fourier_gap.Repair</code> and <code>import OpenProblemLemmas.fourier_gap.Window</code>. The published theorem names with their namespace are the ones in INDEX.md: Gap.gap, Repair.cut_and_repair, Repair.arbitrary_targets, Repair.unroll_sidon and Window.window.</p>
+
+<h2>How to cite</h2>
+<p>Jamar Johnson, <em>Open problem lemmas: checked Lean 4 lemmas</em>, version 1.3.0, Zenodo, 2026, DOI <a href="https://doi.org/10.5281/zenodo.25818720">10.5281/zenodo.25818720</a>, Apache-2.0. For a single result cite the declaration <code>Repair.cut_and_repair</code> (or the one you use) in <code>OpenProblemLemmas/fourier_gap/Repair.lean</code>, version 1.3.0, and keep the credit to the model that wrote the file, OpenAI Codex (GPT-6).</p>
+
+<h2>Related pages</h2>
+<ul class="plain">
+<li><a href="https://alchemist2014.github.io/problems/quasi-sidon-density.html">Erdős problem 840: an upper bound for the density of quasi-Sidon sets</a>.</li>
+
+<li><a href="https://alchemist2014.github.io/problems/prime-rectangle-blocks.html">Bounded unions of progressions cannot approximate nearly maximal sums of prime dilates</a>.</li>
+<li><a href="https://alchemist2014.github.io/problems/weighted-blocks.html">When nearly maximal weighted sumsets fill arithmetic progressions</a>.</li>
+<li><a href="https://alchemist2014.github.io/problems/deletion-counts.html">Counting one-deletion obstructions for generalized Sidon sets</a>.</li>
+<li>The lemma library index: <a href="https://alchemist2014.github.io/lemmas.html">https://alchemist2014.github.io/lemmas.html</a>.</li>
+</ul>
+
+<h2>Source papers</h2>
+<ul class="plain">
+<li>P. Erdős, A. Sárközy and V. T. Sós, <em>On sum sets of Sidon sets, I</em>, <em>J. Number Theory</em> 47 (1994) 329-347, Problem 5 on p. 346, DOI <a href="https://doi.org/10.1006/jnth.1994.1040">10.1006/jnth.1994.1040</a>.</li>
+<li>A. Sárközy and V. T. Sós, <em>On additive representation functions</em>, in The Mathematics of Paul Erdős I (1997) 129-150, Problem 6.1(a).</li>
+<li>J. Johnson, <em>A Fourier gap bound for the block count of nearly maximal sumsets</em>, version 2, Zenodo, 2026, DOI <a href="https://doi.org/10.5281/zenodo.25173018">10.5281/zenodo.25173018</a>; version 1, DOI <a href="https://doi.org/10.5281/zenodo.25169535">10.5281/zenodo.25169535</a>; prior quantitative estimate, DOI <a href="https://doi.org/10.5281/zenodo.25168371">10.5281/zenodo.25168371</a>. Preprint.</li>
+<li>C. Davis, <em>Arbitrarily slow growth of the block count in almost maximal sumsets</em>, <a href="https://github.com/1337isnot1337/solved-conjectures/tree/main/results/johnson-nearly-sidon-blocks">results/johnson-nearly-sidon-blocks</a>: the qualitative answer and a Lean 4 proof of the construction. J. Singer (1938): the existence of a perfect difference set for v = q^2 + q + 1 with q a prime power.</li>
+<li>The six files and their folder README: <a href="https://github.com/alchemist2014/open-problem-lemmas/tree/main/OpenProblemLemmas/fourier_gap">fourier_gap</a>. The library index is on the <a href="https://alchemist2014.github.io/lemmas.html">lemma library</a> page.</li>
+</ul>
+</article>
+</main>
+<footer class="site">
+<p>Jamar Johnson, independent researcher. <a href="https://alchemist2014.github.io/privacy.html">Privacy</a> · <a href="https://alchemist2014.github.io/methodology.html">Methodology</a> · <a href="https://alchemist2014.github.io/transparency.html">AI contribution</a> · <a href="https://alchemist2014.github.io/media.html">Media</a> · <a href="https://alchemist2014.github.io/problems.html">Problems</a> · <a href="https://alchemist2014.github.io/mathematics.html">Mathematics</a> · <a href="https://alchemist2014.github.io/computational-mathematics.html">Computational mathematics</a> · <a href="https://alchemist2014.github.io/artificial-intelligence.html">Artificial intelligence</a> · <a href="https://alchemist2014.github.io/physics.html">Physics</a> · <a href="https://alchemist2014.github.io/major-programme-management.html">Program management</a></p>
+<p>Independent of any institution. No tracking, no cookies. Last updated 2026-12-31.</p>
+</footer>
+</body>
+</html>

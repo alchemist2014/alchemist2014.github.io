@@ -18,7 +18,8 @@
    "year": "2026",
    "venue": "Zenodo",
    "cited_by_openalex": 0,
-   "note": "combines the two earlier preprints 24734897 and 24753023; no new result"
+   "note": "combines the two earlier preprints 24734897 and 24753023; no new result",
+   "arxiv": "2612.47194"
   },
   {
    "title": "Forbidden transitions and complete-support sectors in periodic diamond-lattice ice transfer matrices",
@@ -427,7 +428,8 @@
    "url": "https://doi.org/10.5281/zenodo.24734897",
    "year": "2026",
    "venue": "Zenodo",
-   "cited_by_openalex": 3
+   "cited_by_openalex": 3,
+   "continued_by_arxiv": "2612.47194"
   },
   {
    "title": "How many blocks can the sums of a nearly Sidon set form?",
@@ -763,7 +765,8 @@
    "url": "https://doi.org/10.5281/zenodo.24753023",
    "year": "2026",
    "venue": "Zenodo",
-   "cited_by_openalex": 2
+   "cited_by_openalex": 2,
+   "continued_by_arxiv": "2612.47194"
   },
   {
    "title": "A logarithmic gap between consecutive positive differences of a finite Sidon set",

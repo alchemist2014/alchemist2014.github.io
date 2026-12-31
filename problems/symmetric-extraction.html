@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A sharp difference threshold for generalized Sidon subsets of symmetric sets: Lean 4 theorem | Jamar Johnson</title>
+<meta name="description" content="A sharp difference threshold for generalized Sidon subsets of symmetric sets: the question, the Lean 4 theorem and its fiber bounds, and what stays open.">
+<link rel="canonical" href="https://alchemist2014.github.io/problems/symmetric-extraction.html">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="A sharp difference threshold for generalized Sidon subsets of symmetric sets: Lean 4 theorem | Jamar Johnson">
+<meta property="og:description" content="A sharp difference threshold for generalized Sidon subsets of symmetric sets: the question, the Lean 4 theorem and its fiber bounds, and what stays open.">
+<meta property="og:url" content="https://alchemist2014.github.io/problems/symmetric-extraction.html">
+<meta name="author" content="Jamar Johnson">
+<meta name="citation_author" content="Jamar Johnson">
+<link rel="stylesheet" href="https://alchemist2014.github.io/assets/style.css">
+<link rel="alternate" type="application/atom+xml" title="Jamar Johnson: research updates" href="https://alchemist2014.github.io/feed.xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <a class="brand" href="https://alchemist2014.github.io/">Jamar Johnson</a>
+  <nav aria-label="Primary"><ul>
+<li><a href="https://alchemist2014.github.io/index.html">Home</a></li><li><a href="https://alchemist2014.github.io/biography.html">Biography</a></li><li><a href="https://alchemist2014.github.io/research-profiles.html">Profiles</a></li><li><a href="https://alchemist2014.github.io/research.html">Research</a></li><li><a href="https://alchemist2014.github.io/topics/index.html">Topics</a></li><li><a href="https://alchemist2014.github.io/publications.html">Publications</a></li><li><a href="https://alchemist2014.github.io/citations.html">Citations</a></li><li><a href="https://alchemist2014.github.io/research-impact.html">Impact</a></li><li><a href="https://alchemist2014.github.io/verification.html">Verification</a></li><li><a href="https://alchemist2014.github.io/software.html">Software</a></li><li><a href="https://alchemist2014.github.io/education.html">Education</a></li><li><a href="https://alchemist2014.github.io/updates.html">Updates</a></li><li><a href="https://alchemist2014.github.io/contact.html">Contact</a></li>
+  </ul></nav>
+</header>
+<main id="main">
+<p class="crumbs"><a href="https://alchemist2014.github.io/">Home</a> / Problems / Symmetric extraction</p>
+<article class="prose">
+<h1>A sharp difference threshold for generalized Sidon subsets of symmetric sets</h1>
+<p>One Lean 4 file, with 34 theorem and lemma declarations, proving the sharp threshold for generalized Sidon subsets of a centrally symmetric integer set. The threshold itself, at difference cap 2g + 1, is a complete Lean theorem; the symmetric examples at cap 2g + 2 that show the threshold is sharp are a written argument of the preprint. A step is not a proof of the problem.</p>
+
+<h2>The question in plain words</h2>
+<p>Let F be a finite set of n integers that is symmetric about a sum s, meaning that s - x belongs to F for every x in F. Suppose every positive difference occurs at most 2g + 1 times in F, that is |{x in F : x + d in F}| &le; 2g + 1 for every d &gt; 0. How large can a subset B of F be if every sum is to have at most g unordered representations in B, with a diagonal counted once, that is |half B t| &le; g for every t? The answer proved here is exact: the largest such subset has min(n, floor(n/2) + g) elements. The second half of the question is whether the difference cap 2g + 1 is the sharp one: the preprint shows that at cap 2g + 2 there are symmetric n-element sets whose largest such subset is a vanishing fraction of n.</p>
+<p>The question is the project's preprint <em>A sharp difference threshold for generalized Sidon subsets of symmetric sets</em>, version 1.0.0, 2026-12-12, <a href="https://doi.org/10.5281/zenodo.25128416">10.5281/zenodo.25128416</a>; its abstract states that the formula is verified in Lean 4. The extraction question behind it is Problem 6.3 of Sárközy and Sós (1997).</p>
+
+<h2>What is known and who proved it</h2>
+<p>The additive representation function setting is that of A. Sárközy and V. T. Sós, <em>On additive representation functions</em>, The Mathematics of Paul Erdős I, Algorithms and Combinatorics 8, Springer, 1997, 129-150, <a href="https://doi.org/10.1007/978-3-642-60408-9_11">doi:10.1007/978-3-642-60408-9_11</a>. Two later papers shape the expectations for extracting a Sidon subset from a difference-bounded set: A. Lewko and M. Lewko, <em>On the structure of sets of large doubling</em>, <a href="https://arxiv.org/abs/1003.4561">arXiv:1003.4561</a> (2010), whose construction rules out a positive-proportion guarantee in the general extraction problem, and J. Cilleruelo and R. Tesoro, <em>On sets free of sumsets with summands of prescribed size</em>, <a href="https://arxiv.org/abs/1504.00137">arXiv:1504.00137</a> (2015), on subsets free of prescribed sumsets. In the symmetric case the preprint's threshold is exact, so no proportion is lost: the loss is the fixed term g against floor(n/2).</p>
+<p>For the exact statement of the threshold no earlier source was found, and no other Lean 4 formalization of it was found. A search of arXiv in December 2026 found one nearby new result, J. Ma and Q. Tang, <em>Largest Sidon subsets in weak Sidon sets</em>, <a href="https://arxiv.org/abs/2602.23282">arXiv:2602.23282</a> (February 2026), which determines the largest Sidon subset of a weak Sidon set as ceil((n + 1)/2); that is a different class and a different question. Earlier preprints by the author in this chain are Zenodo 10.5281/zenodo.24765948, 10.5281/zenodo.25128825 and 10.5281/zenodo.25131730.</p>
+
+<h2>What these files prove</h2>
+<p>The library holds one Lean 4 file for this folder, in version 1.3.0 of <a href="https://github.com/alchemist2014/open-problem-lemmas">open-problem-lemmas</a> (89 checked Lean 4 files in 28 problem folders, Zenodo archive <a href="https://doi.org/10.5281/zenodo.25818720">10.5281/zenodo.25818720</a>, Apache-2.0). The file was written by OpenAI Codex (GPT-6) under the project director's direction; correctness rests on the Lean kernel check. The file reports only the standard axioms propext, Classical.choice and Quot.sound.</p>
+<table>
+<tr><th>Theorem</th><th>What it says</th><th>Assumptions</th><th>Status</th><th>File</th></tr>
+<tr><td><code>SymmetricSidon.optimum</code></td><td>At difference cap 3, the sizes of subsets B of the symmetric set F with |half B t| &le; 1 for every t form a set whose greatest element is min(|F|, |F|/2 + 1). This is the cap-three case of the threshold.</td><td>F is symmetric about s: for every x in F, s - x is in F. Difference cap |starts F d| &le; 3 for every d &gt; 0.</td><td>Unconditional</td><td><code>OpenProblemLemmas/symmetric_extraction/SymmetricExtraction.lean</code></td></tr>
+<tr><td><code>SymmetricExtraction.optimum</code></td><td>For every g &ge; 1, at difference cap 2g + 1 the greatest size of a subset B of F with |half B t| &le; g for every t is min(|F|, |F|/2 + g). This is the sharp difference threshold of the preprint.</td><td>1 &le; g. F is symmetric about s. Difference cap |starts F d| &le; 2g + 1 for every d &gt; 0.</td><td>Unconditional</td><td><code>OpenProblemLemmas/symmetric_extraction/SymmetricExtraction.lean</code></td></tr>
+<tr><td><code>SymmetricExtraction.on_fiber</code></td><td>The same statement inside one fiber: the greatest size of a subset B of fiber A s with |half B t| &le; g for every t is min(|fiber A s|, |fiber A s|/2 + g).</td><td>1 &le; g. Difference cap |starts A d| &le; 2g + 1 for every d &gt; 0; the set is the fiber of A at s.</td><td>Unconditional</td><td><code>OpenProblemLemmas/symmetric_extraction/SymmetricExtraction.lean</code></td></tr>
+</table>
+<p>The hypotheses are the ones in the dataset. Symmetry, sym : for every x in F, s - x is in F, is assumed by SymmetricSidon.optimum and SymmetricExtraction.optimum. The difference cap, cap : |starts F d| &le; 2g + 1 for every d &gt; 0, is assumed by SymmetricExtraction.optimum and on_fiber, and specialized to cap 3 in SymmetricSidon.optimum. The parameter hypothesis hg : 1 &le; g is assumed by SymmetricExtraction.optimum and on_fiber. The supporting declarations include the count of a fiber by its half, the center bound, the upper bound min(|F|, |F|/2 + g) for any subset with |half B s| &le; g, and the construction showing the bound is attained. The README records that the file contains the Lean theorem of the preprint. None of the three theorems is conditional on a named open hypothesis.</p>
+
+<h2>What stays open</h2>
+<ul class="plain">
+<li>The sharpness cases stated in the preprint: the symmetric sets at difference cap 2g + 2 whose largest admissible subset is a vanishing fraction of n are built by a written argument, not by the Lean file.</li>
+<li>Generalization beyond the symmetric class. The near-symmetric extraction preprint (Zenodo 10.5281/zenodo.25131730) treats sets that are symmetric up to k unpaired marks, and the full general bound there is also written mathematics.</li>
+<li>The unrestricted extraction question of Sárközy and Sós, Problem 6.3, whose sharp asymptotic order remains open.</li>
+</ul>
+
+<h2>How to check it</h2>
+<p>Lean 4.33.1 with Mathlib v4.33.1.</p>
+<pre>git clone https://github.com/alchemist2014/open-problem-lemmas
+cd open-problem-lemmas &amp;&amp; lake exe cache get
+lake env lean OpenProblemLemmas/symmetric_extraction/SymmetricExtraction.lean</pre>
+<p>Import line, the same for all three theorems: <code>import OpenProblemLemmas.symmetric_extraction.SymmetricExtraction</code>. The published theorem names, with their namespaces, are the ones listed in the library index: <code>SymmetricSidon.optimum</code>, <code>SymmetricExtraction.optimum</code>, <code>SymmetricExtraction.on_fiber</code>.</p>
+
+<h2>How to cite</h2>
+<p>Jamar Johnson, <em>Open problem lemmas: checked Lean 4 lemmas</em>, version 1.3.0, Zenodo, 2026, DOI <a href="https://doi.org/10.5281/zenodo.25818720">10.5281/zenodo.25818720</a>, Apache-2.0. For a single result cite the declaration <code>SymmetricExtraction.optimum</code> in <code>OpenProblemLemmas/symmetric_extraction/SymmetricExtraction.lean</code>, version 1.3.0, and keep the credit to OpenAI Codex (GPT-6), which wrote the file.</p>
+
+<h2>Related pages</h2>
+<ul class="plain">
+<li><a href="https://alchemist2014.github.io/problems/near-symmetric-extraction.html">Optimal generalized Sidon subsets of nearly symmetric integer sets</a>: the same extraction problem when symmetry fails at k marks.</li>
+<li><a href="https://alchemist2014.github.io/problems/one-deletion.html">One deletion for generalized Sidon sets</a>, <a href="https://alchemist2014.github.io/problems/deletion-counts.html">Counting one-deletion obstructions</a> and <a href="https://alchemist2014.github.io/problems/four-sum-exclusion.html">A sharp one-deletion criterion</a>: the same difference cap 2g + 1 - k and the same fibers.</li>
+<li><a href="https://alchemist2014.github.io/problems/reflection-gain.html">Sidon transversals of reflection pairs</a> and <a href="https://alchemist2014.github.io/problems/quasi-sidon-density.html">Quasi-Sidon density</a>: neighboring Sidon extraction questions.</li>
+<li>The library index: <a href="https://alchemist2014.github.io/lemmas.html">lemma library</a>.</li>
+</ul>
+
+<h2>Source papers</h2>
+<ul class="plain">
+<li>J. Johnson, <em>A sharp difference threshold for generalized Sidon subsets of symmetric sets</em>, preprint, version 1.0.0, 2026-12-12, <a href="https://doi.org/10.5281/zenodo.25128416">10.5281/zenodo.25128416</a>; paper page <a href="https://alchemist2014.github.io/papers/a-sharp-difference-threshold-for-generalized-sidon-subsets-of/">alchemist2014.github.io/papers/a-sharp-difference-threshold-for-generalized-sidon-subsets-of</a>.</li>
+<li>A. Sárközy and V. T. Sós, <em>On additive representation functions</em>, The Mathematics of Paul Erdős I, Algorithms and Combinatorics 8, Springer, 1997, 129-150, <a href="https://doi.org/10.1007/978-3-642-60408-9_11">doi:10.1007/978-3-642-60408-9_11</a>.</li>
+<li>A. Lewko and M. Lewko, <em>On the structure of sets of large doubling</em>, <a href="https://arxiv.org/abs/1003.4561">arXiv:1003.4561</a> (2010).</li>
+<li>J. Cilleruelo and R. Tesoro, <em>On sets free of sumsets with summands of prescribed size</em>, <a href="https://arxiv.org/abs/1504.00137">arXiv:1504.00137</a> (2015).</li>
+<li>J. Ma and Q. Tang, <em>Largest Sidon subsets in weak Sidon sets</em>, <a href="https://arxiv.org/abs/2602.23282">arXiv:2602.23282</a> (2026).</li>
+<li>The file and its folder README: <a href="https://github.com/alchemist2014/open-problem-lemmas/tree/main/OpenProblemLemmas/symmetric_extraction">symmetric_extraction</a>.</li>
+</ul>
+</article>
+</main>
+<footer class="site">
+<p>Jamar Johnson, independent researcher. <a href="https://alchemist2014.github.io/privacy.html">Privacy</a> · <a href="https://alchemist2014.github.io/methodology.html">Methodology</a> · <a href="https://alchemist2014.github.io/transparency.html">AI contribution</a> · <a href="https://alchemist2014.github.io/media.html">Media</a> · <a href="https://alchemist2014.github.io/problems.html">Problems</a> · <a href="https://alchemist2014.github.io/mathematics.html">Mathematics</a> · <a href="https://alchemist2014.github.io/computational-mathematics.html">Computational mathematics</a> · <a href="https://alchemist2014.github.io/artificial-intelligence.html">Artificial intelligence</a> · <a href="https://alchemist2014.github.io/physics.html">Physics</a> · <a href="https://alchemist2014.github.io/major-programme-management.html">Program management</a></p>
+<p>Independent of any institution. No tracking, no cookies. Last updated 2026-12-31.</p>
+</footer>
+</body>
+</html>
