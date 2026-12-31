@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lemma library: Open problem lemmas 1.3.0 | Jamar Johnson</title>
+<meta name="description" content="Open problem lemmas 1.3.0: 89 checked Lean 4 files in 28 problem folders, the index by subject, how to import one file, how to cite it, and which steps rest on an unproved hypothesis.">
+<link rel="canonical" href="https://alchemist2014.github.io/lemmas.html">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Lemma library: Open problem lemmas 1.3.0 | Jamar Johnson">
+<meta property="og:description" content="Open problem lemmas 1.3.0: 89 checked Lean 4 files in 28 problem folders, the index by subject, how to import one file, how to cite it, and which steps rest on an unproved hypothesis.">
+<meta property="og:url" content="https://alchemist2014.github.io/lemmas.html">
+<meta name="author" content="Jamar Johnson">
+<meta name="citation_author" content="Jamar Johnson">
+<link rel="stylesheet" href="https://alchemist2014.github.io/assets/style.css">
+<link rel="alternate" type="application/atom+xml" title="Jamar Johnson: research updates" href="https://alchemist2014.github.io/feed.xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <a class="brand" href="https://alchemist2014.github.io/">Jamar Johnson</a>
+  <nav aria-label="Primary"><ul>
+<li><a href="https://alchemist2014.github.io/index.html">Home</a></li><li><a href="https://alchemist2014.github.io/biography.html">Biography</a></li><li><a href="https://alchemist2014.github.io/research-profiles.html">Profiles</a></li><li><a href="https://alchemist2014.github.io/research.html">Research</a></li><li><a href="https://alchemist2014.github.io/topics/index.html">Topics</a></li><li><a href="https://alchemist2014.github.io/publications.html">Publications</a></li><li><a href="https://alchemist2014.github.io/citations.html">Citations</a></li><li><a href="https://alchemist2014.github.io/research-impact.html">Impact</a></li><li><a href="https://alchemist2014.github.io/verification.html">Verification</a></li><li><a href="https://alchemist2014.github.io/software.html">Software</a></li><li><a href="https://alchemist2014.github.io/education.html">Education</a></li><li><a href="https://alchemist2014.github.io/updates.html">Updates</a></li><li><a href="https://alchemist2014.github.io/contact.html">Contact</a></li>
+  </ul></nav>
+</header>
+<main id="main">
+<p class="crumbs"><a href="https://alchemist2014.github.io/">Home</a> / Research / Lemma library</p>
+<article class="prose">
+<h1>Open problem lemmas</h1>
+<p><strong>Open problem lemmas</strong> is a library of checked Lean 4 files for steps, lemmas and partial bounds in open problems. Version 1.3.0 contains 89 checked Lean 4 files in 28 problem folders, released December 30, 2026, under the Apache-2.0 license. Every file imports Mathlib only and checks with the Lean kernel on the standard axioms <code>propext</code>, <code>Classical.choice</code> and <code>Quot.sound</code>. The toolchain is Lean 4.33.1 with Mathlib v4.33.1.</p>
+<p>The library lives at <a href="https://github.com/alchemist2014/open-problem-lemmas">github.com/alchemist2014/open-problem-lemmas</a> (release v1.3.0) and is archived on Zenodo at <a href="https://doi.org/10.5281/zenodo.25818720">10.5281/zenodo.25818720</a>. Each problem folder has a README that states the result in plain words, its status, what stays open, the axioms, the sources, and the AI model that wrote the files. Correctness rests on the Lean kernel check: a file is in the library because the kernel accepts it, and no step is offered as a proof of the problem it comes from. Partial results are called partial.</p>
+
+<h2>What you can reuse</h2>
+<ul class="plain">
+<li><strong>Individual Lean 4 theorems.</strong> Every file is self-contained and imports Mathlib only, so any one file can be copied into a project or added as a dependency. The published theorem names are declared with their namespaces and are not renamed.</li>
+<li><strong>Statements that can be cited as they stand.</strong> Theorems that are not marked CONDITIONAL are unconditional and rest only on the standard axioms. Theorems marked CONDITIONAL name their hypothesis in the same row of the index and in the folder README.</li>
+<li><strong>Proofs of named steps.</strong> A step closes one part of a longer argument, for example the residues and rectangle integrals that feed the explicit formula for the prime number theorem, or the first four steps P1 to P4 of the Erdos 827 bound n_5 &lt;= 37.</li>
+<li><strong>Helper lemmas with independent value.</strong> Several files prove small results that are useful on their own, such as a Mathlib-only proof of the prime number theorem in the theta form (<code>chebyshev_asymptotic</code>), a Borel-Caratheodory derivative estimate, a four-slot parity rigidity lemma and an unboundedness result for the Thue-Morse reduced abelian complexity.</li>
+<li><strong>Statements to attack.</strong> The CONDITIONAL theorems reduce a target to a named hypothesis, so a reader can work on the hypothesis alone. The folder READMEs list what stays open.</li>
+</ul>
+<p>One naming caution from the index: some helper names repeat across modules (for example <code>Closure</code>, <code>DeletionCounts</code> and <code>Odd</code> in <code>deletion_counts</code>, and <code>L5_lemma1</code> and <code>L5b_lemma1_ox</code> in <code>erdos_950</code>). Where two modules share a name, import them in separate files or separate import groups, not together.</p>
+
+<h2>Index by subject</h2>
+<p>The 28 problem folders of version 1.3.0 are grouped under the six subject headings of the index. The full list of theorems, with the copyable import line for each, is in <a href="https://github.com/alchemist2014/open-problem-lemmas/blob/main/INDEX.md">INDEX.md</a>.</p>
+
+<h2>Analytic number theory</h2>
+<ul class="plain">
+<li><code>erdos_950</code>: Erdos 950 (de Bruijn-Erdos-Turan second moment), lemmas L1 to L6 with unconditional o(x) bounds for L4 and L5, the Perron residues of L6j, and a self-contained Mathlib-only proof of the prime number theorem in theta form.</li>
+<li><code>powerful_density</code>: the 3-4-1 inequality, the 3-4-1 zeta inequality, a zero-free strip, the strip growth bound, the Borel-Caratheodory derivative estimate, a holomorphic logarithm of zeta on a rectangle, and the zero-free region with exponent 10.</li>
+<li><code>prime_rectangle_blocks</code>: bounded unions of arithmetic progressions cannot approximate nearly maximal sums of prime dilates, covering order inversion, periodicity, the mass argument, step ratios, packing, profile, ray, slack and transition bounds.</li>
+</ul>
+
+<h2>Number theory and digit problems</h2>
+<ul class="plain">
+<li><code>antiprimitive_coset_leaders</code>: exact values for small cases, a counterexample to the proposed third antiprimitive coset leader at (q, m) = (4, 12), and two further non-leaders at degree 24.</li>
+<li><code>oeis_a033093</code>: a finite classification of the value-one case for the total number of zero digits of n in bases 2 to n+1, conditional on a finite check over 5 &lt;= k &lt;= K coprime to 6 (verified by computation for K = 10^22).</li>
+<li><code>oeis_a113010</code>: fixed points of length raised to digit sum; for numbers with fewer than 10 decimal digits a(n) = n only for n = 1 and n = 32, and a fixed point at length d &gt;= 10 exists exactly when d^c is a d-digit number with digit sum c.</li>
+</ul>
+
+<h2>Additive combinatorics and Sidon sets</h2>
+<ul class="plain">
+<li><code>almost_distinct_modular</code>: carry lemmas for modular subset sums, namely fiber loss identities, the finite map loss bound, the carry telescoping identity and the cleared carry estimate.</li>
+<li><code>bounded_digit_singleton_sums</code>: four-slot parity rigidity on a two-variable parity table, forcing zero diagonal and symmetry, with the offset and series versions.</li>
+<li><code>deletion_counts</code>: counting one-deletion obstructions for generalized Sidon sets, including the missing-anchor bound, the no-common-partner and arithmetic-row restrictions, and the six-mark closure.</li>
+<li><code>erdos_142</code>: diagonal values of maxCard for the largest k-AP-free subset of {1, ..., n}, and a failure of the reversed inequality maxCard k N &lt;= maxCard 3 N.</li>
+<li><code>four_sum_exclusion</code>: affine normalization and primitivity reductions for a sharp one-deletion criterion for generalized Sidon sets.</li>
+<li><code>fourier_gap</code>: the dilate, parabola, repair, sieve, window and gap lemmas on shortfalls of pair sumsets and arithmetic-progression unions.</li>
+<li><code>last_marked_power</code>: a sharp parity threshold for projected powers in distinct modular subset sums modulo 2M omitting M, with supporting digit, pairing and projection lemmas.</li>
+<li><code>near_symmetric_extraction</code>: counting and structural lemmas for subsets of a finite integer set with a sum s, k unpaired marks and bounded difference multiplicity, leading to the paper's extraction bound.</li>
+<li><code>one_deletion</code>: structure and counting lemmas for when one deletion fails for generalized Sidon sets, including the cap-two case (difference cap b = 2) and the dichotomy.</li>
+<li><code>quasi_sidon_density</code>: deficit transfer for an upper bound on the density of quasi-Sidon sets, with the finite smoothing inequality, the ordered and diagonal excess identities, and the convolution bound.</li>
+<li><code>reflection_gain</code>: Sidon transversals of reflection pairs, with the Sidon half extraction at difference cap three, its failure at cap four, and two scalar inequalities.</li>
+<li><code>shift_ten_classification</code>: distinct subset sums modulo 2^n + 10, including the sharp spacing threshold, parity pairing for odd M and narrow rigidity.</li>
+<li><code>symmetric_extraction</code>: a sharp difference threshold for generalized Sidon subsets of a finite symmetric integer set.</li>
+<li><code>weighted_blocks</code>: when nearly maximal weighted sumsets fill arithmetic progressions, with the prefix recurrence and the splice argument.</li>
+</ul>
+
+<h2>Extremal, enumerative, and graph combinatorics</h2>
+<ul class="plain">
+<li><code>chord_matching</code>: the change of edge excess under graph inclusion, the number of new edges a connected induced set needs to pass the excess threshold, the minimum number of edge deletions that makes a connected graph acyclic, and sampling bounds for a random permutation mapping k fixed vertices into a set T.</li>
+<li><code>gao_huang</code>: the alternating sign pattern of the ordinary coefficients of the normalized walk polynomial of Gao and Huang, and nonnegativity of the coefficients of the positive walk polynomial.</li>
+<li><code>grid_step_laws</code>: grid step densities for sums of dilates of one probability law, with universal periods, the Cantor digit bound and the six-cell computation.</li>
+<li><code>thue_morse_rho</code>: the sign formula, closed form, recursion and unboundedness of the reduced abelian complexity of the Thue-Morse word.</li>
+</ul>
+
+<h2>Geometry and algebraic geometry</h2>
+<ul class="plain">
+<li><code>erdos_504</code>: Erdos 504 (Sendov), with the cycle independence bound (a 2-separated subset of Z/(2n-1) has at most n-1 elements) and the five-center profile bound.</li>
+<li><code>erdos_827</code>: four partial steps P1 to P4 of the Erdos 827 bound n_5 &lt;= 37 (Martinez and Roldan-Pensado), where P1 and P2 are unconditional and P3 and P4 are conditional on named hypotheses.</li>
+<li><code>manhattan_box</code>: a sequence of length k visiting k distinct labels changes label at least k-1 times, and two same-sign nonzero integer coordinates incur at least two units of loss in doubled coordinates.</li>
+</ul>
+
+<h2>Formal and algebraic lemmas</h2>
+<ul class="plain">
+<li><code>wp_hodge_conjecture</code>: three steps of a reduction of the rational Hodge conjecture, namely two Hausdorff dimension bounds for the bad set of projective points (H1 for n &lt;= 300, H2 for n &gt; 300) and a rational linear algebra lemma producing a bilinear form and a large isotropic subspace (H3). The ladder main theorems of H3 are conditional on the ladder hypotheses H1 to H4.</li>
+</ul>
+
+<h2>How to import one file</h2>
+<p>Each module is self-contained and imports Mathlib only, so a single theorem can be taken without the rest of the library. For example, to use the diagonal lemma of Erdos 950, the import line is:</p>
+<p><code>import OpenProblemLemmas.erdos_950.L1_diagonal</code></p>
+<p>There are two ways to make that line resolve:</p>
+<ul class="plain">
+<li>Add the repository as a dependency of your Lake project, so that <code>OpenProblemLemmas</code> is a library root of your package.</li>
+<li>Or copy the one file you need into your project under the matching path, for example <code>OpenProblemLemmas/erdos_950/L1_diagonal.lean</code>.</li>
+</ul>
+<p>Then open the namespace declared in the file, for example <code>open Erdos950L1</code> for <code>erdos950_L1_diagonal</code>, and check the file with <code>lake env lean &lt;file&gt;</code>. The published theorem name, with its namespace, is the one given in the index. The toolchain is Lean 4.33.1 with Mathlib v4.33.1, and the import line for every theorem is copyable from <a href="https://github.com/alchemist2014/open-problem-lemmas/blob/main/INDEX.md">INDEX.md</a>.</p>
+
+<h2>How to cite it</h2>
+<p>Cite the archive as a whole:</p>
+<p>Jamar Johnson, <em>Open problem lemmas: checked Lean 4 lemmas</em>, version 1.3.0, Zenodo, 2026, DOI <a href="https://doi.org/10.5281/zenodo.25818720">10.5281/zenodo.25818720</a>, Apache-2.0.</p>
+<p>For a single result, also name the Lean declaration and its file, for example <code>Erdos950L1.erdos950_L1_diagonal</code> in <code>OpenProblemLemmas/erdos_950/L1_diagonal.lean</code>, version 1.3.0. The folder READMEs name the AI model that wrote the files in that folder, and the library is released under the project director's direction; keep that credit when you reuse a file. The version 1.3.0 release page is <a href="https://github.com/alchemist2014/open-problem-lemmas/releases/tag/v1.3.0">v1.3.0 on GitHub</a>.</p>
+
+<h2>Which steps rest on an unproved hypothesis</h2>
+<p>A theorem marked CONDITIONAL takes a hypothesis that is not proved in this library. The hypothesis is named in the same row of the index and in the folder README. In version 1.3.0 the conditional theorems are:</p>
+<table>
+<tr><th>Folder</th><th>Theorem</th><th>Named hypothesis</th></tr>
+<tr><td>erdos_827</td><td><code>erdos827_P3_partial</code></td><td>H1 to H4 (H4, X.card = 37 and InGeneralPosition X are carried but unused)</td></tr>
+<tr><td>erdos_827</td><td><code>P3_combined_bound</code></td><td>H1 and H2</td></tr>
+<tr><td>erdos_827</td><td><code>P3_H3_dense_triangles</code></td><td>the H3 count</td></tr>
+<tr><td>erdos_827</td><td><code>H5Block.exists_rainbow_four</code></td><td>the H5 block</td></tr>
+<tr><td>erdos_827</td><td><code>erdos827_P4_last_step_from_H5</code></td><td>H1 to H5 and htwo</td></tr>
+<tr><td>erdos_827</td><td><code>platform_of_two_dense_radius_step</code></td><td>the named step TwoDenseRadiusStep</td></tr>
+<tr><td>erdos_950</td><td><code>L6_asymptotic_of_PNTReplacement</code> (L6c)</td><td>PNTReplacement</td></tr>
+<tr><td>erdos_950</td><td><code>PNTReplacement_of_inner</code> (L6d)</td><td>InnerReplacement</td></tr>
+<tr><td>erdos_950</td><td><code>thetaRatePow_inv11</code> (L6e)</td><td>ExplicitFormulaBound</td></tr>
+<tr><td>erdos_950</td><td><code>explicitFormulaBound_of_zeroCount_perron</code> (L6g)</td><td>ZeroCountBound and PerronTruncationBound</td></tr>
+<tr><td>fourier_gap</td><td><code>cut_and_repair</code>, <code>arbitrary_targets</code>, <code>unroll_sidon</code> (Repair)</td><td><code>seed : Perfect A v</code> (a cyclic planar difference set, known for prime powers and open in general)</td></tr>
+<tr><td>oeis_a033093</td><td><code>finite_classification</code>, <code>classification_from_coprime_check</code>, <code>classification_from_ternary_check</code></td><td><code>check</code></td></tr>
+<tr><td>wp_hodge_conjecture</td><td>the four ladder main theorems of H3</td><td>the ladder hypotheses H1 to H4</td></tr>
+</table>
+<p>Every other theorem in the library is unconditional and rests only on <code>propext</code>, <code>Classical.choice</code> and <code>Quot.sound</code>. A conditional theorem is a step, not a proof of the problem it comes from. The same holds for the unconditional ones: a step is never a proof of the problem, and partial results are called partial. The Erdos 827 folder states this in its README, and the Erdos 950 folder marks L6j as partial because the truncated Perron kernel estimates named in its docstring are not yet in Lean.</p>
+
+<h2>Erdos 827 and Erdos 950 problem pages</h2>
+<p>Two problem pages describe the targets these steps come from: <a href="/problems/erdos-827.html">Erdos 827</a> (the bound n_5 &lt;= 37, with the four partial steps P1 to P4) and <a href="/problems/erdos-950.html">Erdos 950</a> (the de Bruijn-Erdos-Turan second moment, with L1 to L6 and the prime number theorem in theta form). The library is part of the research record described on the <a href="/research.html">research page</a>.</p>
+</article>
+</main>
+<footer class="site">
+<p>Jamar Johnson, independent researcher. <a href="https://alchemist2014.github.io/privacy.html">Privacy</a> · <a href="https://alchemist2014.github.io/methodology.html">Methodology</a> · <a href="https://alchemist2014.github.io/transparency.html">AI contribution</a> · <a href="https://alchemist2014.github.io/media.html">Media</a> · <a href="https://alchemist2014.github.io/problems.html">Problems</a> · <a href="https://alchemist2014.github.io/mathematics.html">Mathematics</a> · <a href="https://alchemist2014.github.io/computational-mathematics.html">Computational mathematics</a> · <a href="https://alchemist2014.github.io/artificial-intelligence.html">Artificial intelligence</a> · <a href="https://alchemist2014.github.io/physics.html">Physics</a> · <a href="https://alchemist2014.github.io/major-programme-management.html">Program management</a></p>
+<p>Independent of any institution. No tracking, no cookies. Last updated 2026-12-30.</p>
+</footer>
+</body>
+</html>
